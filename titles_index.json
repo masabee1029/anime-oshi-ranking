@@ -5,76 +5,18 @@
   "alts": [
    "Die Tagebücher der Apothekerin",
    "Diários de uma Apotecária",
-   "Il monologo della Speziale",
+   "Il monologo della speziale",
    "Kusuriya no Hitorigoto",
+   "Kusuriya no hitorigoto",
    "Les Carnets de l'apothicaire",
    "Los diarios de la boticaria",
    "The Apothecary Diaries",
    "Zapiski zielarki",
-   "مذكرات الصيدلانية",
-   "药屋少女的呢喃",
    "薬屋のひとりごと",
+   "藥屋少女的呢喃",
    "약사의 혼잣말"
   ],
   "year": 2023
- },
- {
-  "key": "4161133a85",
-  "title": "無職転生 ～異世界行ったら本気だす～",
-  "alts": [
-   "Mushoku Tensei Jobless Reincarnation",
-   "Mushoku Tensei: Jobless Reincarnation",
-   "无职转生～到了异世界就拿出真本事～",
-   "無職転生 ～異世界行ったら本気だす～",
-   "무직전생 ~이세계에 갔으면 최선을 다한다~"
-  ],
-  "year": 2021
- },
- {
-  "key": "6fa2597525",
-  "title": "攻殻機動隊",
-  "alts": [
-   "Kôkaku Kidôtai",
-   "THE GHOST IN THE SHELL",
-   "The Ghost in the Shell",
-   "攻壳机动队",
-   "攻殻機動隊",
-   "공각기동대"
-  ],
-  "year": "2026"
- },
- {
-  "key": "ec5a269152",
-  "title": "ドラゴンボール超 ビルス",
-  "alts": [
-   "Dragon Ball Super : Beerus",
-   "Dragon Ball Super: Beerus",
-   "ドラゴンボール超 ビルス",
-   "龙珠超：比鲁斯",
-   "드래곤볼 슈퍼: 비루스"
-  ],
-  "year": 2026
- },
- {
-  "key": "edba5c3685",
-  "title": "名探偵コナン",
-  "alts": [
-   "Detective Conan",
-   "Detektiv Conan",
-   "Meitantei Conan",
-   "名探偵コナン",
-   "명탐정 코난"
-  ],
-  "year": 1996
- },
- {
-  "key": "1cdb87381d",
-  "title": "鑑定スキル",
-  "alts": [
-   "Tensei Kizoku, Kantei Skill de Nariagaru",
-   "鑑定スキル"
-  ],
-  "year": "2024"
  },
  {
   "key": "5524f46680",
@@ -89,58 +31,48 @@
   "year": 2021
  },
  {
-  "key": "1bf138749f",
-  "title": "FX戦士くるみちゃん",
-  "alts": [
-   "FX戦士くるみちゃん"
-  ],
-  "year": "2026"
- },
- {
   "key": "f394b9a2db",
   "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
   "alts": [
    "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
    "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-   "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
+   "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+   "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
   ],
   "year": "2026"
  },
  {
-  "key": "c4798f29c3",
-  "title": "追放された転生重騎士はゲーム知識で無双する",
+  "key": "77c3cad5c3",
+  "title": "フールナイト",
   "alts": [
-   "The Exiled Heavy Knight Knows How to Game the System",
-   "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-   "追放された転生重騎士はゲーム知識で無双する"
+   "Fool Night",
+   "Fool night",
+   "فول نايت",
+   "フールナイト",
+   "愚者之夜"
   ],
   "year": "2026"
  },
  {
-  "key": "207608d8e9",
-  "title": "響け！ユーフォニアム",
+  "key": "dc2ef16a5d",
+  "title": "アオのハコ",
   "alts": [
-   "響け！ユーフォニアム"
+   "Blue Box",
+   "アオのハコ",
+   "青之箱",
+   "푸른 상자"
   ],
-  "year": 2015
+  "year": 2024
  },
  {
-  "key": "64d45cf919",
-  "title": "チェンソーマン",
+  "key": "ec5a269152",
+  "title": "ドラゴンボール超 ビルス",
   "alts": [
-   "Chainsaw Man",
-   "チェンソーマン"
-  ],
-  "year": 2022
- },
- {
-  "key": "d28645db9f",
-  "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-  "alts": [
-   "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-   "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
-   "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-   "どうも、好きな人に惚れ薬を依頼された魔女です。"
+   "Dragon Ball Super : Beerus",
+   "Dragon Ball Super: Beerus",
+   "ドラゴンボール超 ビルス",
+   "龙珠超：比鲁斯",
+   "드래곤볼 슈퍼: 비루스"
   ],
   "year": "2026"
  },
@@ -156,30 +88,92 @@
    "L'attacco dei giganti",
    "Shingeki no Kyojin",
    "هجوم العمالقة",
+   "进击的巨人",
    "進撃の巨人",
-   "進擊的巨人",
    "진격의 거인"
   ],
   "year": 2013
  },
  {
-  "key": "a9a48897ef",
-  "title": "ホタルの嫁入り",
+  "key": "edba5c3685",
+  "title": "名探偵コナン",
   "alts": [
-   "Firefly Wedding",
-   "Hotaru no Yomeiri",
-   "ホタルの嫁入り",
-   "萤火虫的出嫁"
+   "Detective Conan",
+   "Detektiv Conan",
+   "Meitantei Conan",
+   "名探偵コナン",
+   "명탐정 코난"
   ],
-  "year": "2026"
+  "year": 1996
  },
  {
-  "key": "b553a1f1b8",
-  "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+  "key": "f9daff23bc",
+  "title": "魔都精兵のスレイブ",
   "alts": [
-   "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-   "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-   "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
+   "Mato Seihei no Slave",
+   "魔都精兵のスレイブ"
+  ],
+  "year": "2024"
+ },
+ {
+  "key": "acb2d2e142",
+  "title": "氷の城壁",
+  "alts": [
+   "Koori no Jouheki",
+   "Rompiendo el hielo",
+   "The Ramparts of Ice",
+   "氷の城壁"
+  ],
+  "year": 2026
+ },
+ {
+  "key": "373b128719",
+  "title": "呪術廻戦",
+  "alts": [
+   "Jujutsu Kaisen",
+   "Jujutsu kaisen",
+   "呪術廻戦",
+   "咒术回战"
+  ],
+  "year": 2020
+ },
+ {
+  "key": "342b649a31",
+  "title": "STEINS;GATE",
+  "alts": [
+   "STEINS;GATE",
+   "Steins;Gate"
+  ],
+  "year": 2011
+ },
+ {
+  "key": "a93f25b86e",
+  "title": "佐々木とピーちゃん",
+  "alts": [
+   "佐々木とピーちゃん"
+  ],
+  "year": "2024"
+ },
+ {
+  "key": "23dff05c38",
+  "title": "スティール・ボール・ラン ジョジョの奇妙な冒険",
+  "alts": [
+   "STEEL BALL RUN JoJo’s Bizarre Adventure",
+   "Steel Ball Run: JoJo's Bizarre Adventure",
+   "سباق الكرات الفولاذية: مغامرات جوجو العجيبة",
+   "スティール・ボール・ラン ジョジョの奇妙な冒険",
+   "飙马野郎 JOJO的奇妙冒险",
+   "스틸 볼 런: 죠죠의 기묘한 모험"
+  ],
+  "year": ""
+ },
+ {
+  "key": "f07746046b",
+  "title": "生徒会にも穴はある！",
+  "alts": [
+   "Even the Student Council Has Its Holes!",
+   "Seitokai ni mo Ana wa Aru!",
+   "生徒会にも穴はある！"
   ],
   "year": "2026"
  },
@@ -192,113 +186,39 @@
   "year": "2026"
  },
  {
-  "key": "6918f2b582",
-  "title": "転生した大聖女は、聖女であることをひた隠す",
+  "key": "1bf138749f",
+  "title": "FX戦士くるみちゃん",
   "alts": [
-   "Tensei Shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-   "転生した大聖女は、聖女であることをひた隠す"
+   "FX戦士くるみちゃん"
   ],
   "year": "2026"
  },
  {
-  "key": "a93f25b86e",
-  "title": "佐々木とピーちゃん",
+  "key": "c72a1e859c",
+  "title": "装甲騎兵ボトムズ",
   "alts": [
-   "佐々木とピーちゃん"
+   "装甲騎兵ボトムズ"
   ],
-  "year": "2024"
+  "year": "1983"
  },
  {
-  "key": "e77d4c3576",
-  "title": "彼女の友達",
+  "key": "820e5bcde8",
+  "title": "頭文字D",
   "alts": [
-   "彼女の友達"
-  ],
-  "year": "2026"
- },
- {
-  "key": "37a1ae30ad",
-  "title": "探偵はもう、死んでいる。",
-  "alts": [
-   "Tantei wa Mou, Shindeiru.",
-   "探偵はもう、死んでいる。"
-  ],
-  "year": "2021"
- },
- {
-  "key": "acb2d2e142",
-  "title": "氷の城壁",
-  "alts": [
-   "Koori no Jouheki",
-   "Koori no Jyouheki",
-   "Rompiendo el hielo",
-   "The Ramparts of Ice",
-   "氷の城壁"
-  ],
-  "year": 2026
- },
- {
-  "key": "c2ddb294e3",
-  "title": "桃源暗鬼",
-  "alts": [
-   "TOUGEN ANKI",
-   "Tougen Anki",
-   "桃源暗鬼",
-   "도원암귀"
-  ],
-  "year": "2025"
- },
- {
-  "key": "fafd71ffd2",
-  "title": "朱色の仮面",
-  "alts": [
-   "朱色の仮面"
-  ],
-  "year": "2026"
- },
- {
-  "key": "54f271dbc7",
-  "title": "serial experiments lain",
-  "alts": [
-   "serial experiments lain"
-  ],
-  "year": 1998
- },
- {
-  "key": "c4daa9e702",
-  "title": "おーばーふろぉ",
-  "alts": [
-   "Overflow",
-   "おーばーふろぉ"
+   "頭文字D"
   ],
   "year": ""
  },
  {
-  "key": "450877e542",
-  "title": "てつりょー！meet with 鉄道むすめ",
+  "key": "d286ba10bd",
+  "title": "HUNTER×HUNTER",
   "alts": [
-   "てつりょー！meet with 鉄道むすめ"
+   "HUNTER×HUNTER",
+   "Hunter x Hunter",
+   "القناص",
+   "全职猎人"
   ],
-  "year": ""
- },
- {
-  "key": "c79abf2946",
-  "title": "ワンピース",
-  "alts": [
-   "ワンピース"
-  ],
-  "year": ""
- },
- {
-  "key": "373b128719",
-  "title": "呪術廻戦",
-  "alts": [
-   "Jujutsu Kaisen",
-   "Jujutsu kaisen",
-   "呪術廻戦",
-   "咒術迴戰"
-  ],
-  "year": 2020
+  "year": 1999
  },
  {
   "key": "2a3b80caaf",
@@ -313,16 +233,97 @@
   "year": 2017
  },
  {
-  "key": "b11bfefa3c",
-  "title": "サイバーパンク: エッジランナーズ2",
+  "key": "f0586a38b7",
+  "title": "転生したら剣でした",
   "alts": [
-   "Cyberpunk: Edgerunners 2"
+   "転生したら剣でした"
   ],
-  "year": 2026
+  "year": "2022"
  },
  {
-  "key": "6430f44686",
-  "title": "LONA",
+  "key": "a9a48897ef",
+  "title": "ホタルの嫁入り",
+  "alts": [
+   "Firefly Wedding",
+   "Hotaru no Yomeiri",
+   "Les Noces des Lucioles",
+   "ホタルの嫁入り",
+   "萤火虫的出嫁",
+   "반딧불이의 혼례"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "6fa2597525",
+  "title": "攻殻機動隊",
+  "alts": [
+   "Kôkaku Kidôtai",
+   "THE GHOST IN THE SHELL",
+   "攻殻機動隊"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "c1b253baff",
+  "title": "SAKAMOTO DAYS",
+  "alts": [
+   "SAKAMOTO DAYS"
+  ],
+  "year": 2025
+ },
+ {
+  "key": "4161133a85",
+  "title": "無職転生 ～異世界行ったら本気だす～",
+  "alts": [
+   "Mushoku Tensei Jobless Reincarnation",
+   "Mushoku Tensei: Jobless Reincarnation",
+   "موشوكو تينسي",
+   "无职转生～到了异世界就拿出真本事～",
+   "無職転生 ～異世界行ったら本気だす～",
+   "무직전생 ~이세계에 갔으면 최선을 다한다~"
+  ],
+  "year": 2021
+ },
+ {
+  "key": "d28645db9f",
+  "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+  "alts": [
+   "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+   "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+   "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+   "どうも、好きな人に惚れ薬を依頼された魔女です。"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "9e72ece437",
+  "title": "Battle Spirits [Re] 絶界の空",
+  "alts": [
+   "Battle Spirits [Re] 絶界の空"
+  ],
+  "year": ""
+ },
+ {
+  "key": "4963fcbca8",
+  "title": "あしたのジョー",
+  "alts": [
+   "あしたのジョー"
+  ],
+  "year": 1970
+ },
+ {
+  "key": "7c9a29a15f",
+  "title": "信者ゼロの女神サマと始める異世界攻略",
+  "alts": [
+   "Full Clearing Another World under a Goddess with Zero Believers",
+   "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+   "信者ゼロの女神サマと始める異世界攻略"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "6b2e68d41f",
+  "title": "ようこそ実力至上主義の教室へ 5th Season 2年生編2学期＜前半＞",
   "alts": [],
   "year": ""
  },
@@ -333,128 +334,25 @@
   "year": 2023
  },
  {
-  "key": "65ee70cf2a",
-  "title": "サイバーパンク エッジランナーズ",
+  "key": "0d267e4996",
+  "title": "チ。 ―地球の運動について―",
+  "alts": [],
+  "year": ""
+ },
+ {
+  "key": "64d45cf919",
+  "title": "チェンソーマン",
   "alts": [
-   "Cyberpunk: Edgerunners"
+   "Chainsaw Man",
+   "チェンソーマン"
   ],
   "year": 2022
  },
  {
-  "key": "fde879dd6b",
-  "title": "黄泉のツガイ",
-  "alts": [
-   "Daemons do Reino das Sombras",
-   "Daemons of the Shadow Realm",
-   "Das Band der Unterwelt",
-   "Espíritus del Inframundo",
-   "Tsugai - Daemons of the Shadow Realm",
-   "Yomi no Tsugai",
-   "شياطين عالم الظلال",
-   "黄泉のツガイ",
-   "黄泉的使者"
-  ],
-  "year": 2026
- },
- {
-  "key": "a0567fdf90",
-  "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第2クール",
+  "key": "6430f44686",
+  "title": "LONA",
   "alts": [],
-  "year": 2026
- },
- {
-  "key": "b453c3ffbb",
-  "title": "正反対な君と僕 第2期",
-  "alts": [
-   "Seihantai na Kimi to Boku 2nd Season",
-   "You and I Are Polar Opposites Season 2"
-  ],
-  "year": 2026
- },
- {
-  "key": "7bd51cf413",
-  "title": "スーパーの裏でヤニ吸うふたり",
-  "alts": [
-   "Smoking Behind the Supermarket With You",
-   "Smoking Behind the Supermarket with You",
-   "Super no Ura de Yani Suu Futari",
-   "スーパーの裏でヤニ吸うふたり",
-   "躲在超市后门抽烟的两人",
-   "슈퍼 뒤에서 담배 피우는 두 사람"
-  ],
-  "year": 2026
- },
- {
-  "key": "880980b981",
-  "title": "薬屋のひとりごと 第1期",
-  "alts": [],
-  "year": 2023
- },
- {
-  "key": "d69de6a33b",
-  "title": "無職転生Ⅲ ～異世界行ったら本気だす～",
-  "alts": [
-   "Mushoku Tensei III: Isekai Ittara Honki Dasu",
-   "Mushoku Tensei: Jobless Reincarnation Season 3"
-  ],
-  "year": 2026
- },
- {
-  "key": "4909554d1f",
-  "title": "ヤニねこ",
-  "alts": [
-   "Chainsmoker Cat",
-   "Yani Neko",
-   "ヤニねこ"
-  ],
-  "year": "2026"
- },
- {
-  "key": "b0e5cca962",
-  "title": "日本三國",
-  "alts": [
-   "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
-   "Nippon Sangoku",
-   "日本三国",
-   "日本三國"
-  ],
-  "year": 2026
- },
- {
-  "key": "d286ba10bd",
-  "title": "HUNTER×HUNTER",
-  "alts": [
-   "HUNTER×HUNTER",
-   "Hunter x Hunter",
-   "Hunter × Hunter"
-  ],
-  "year": 1999
- },
- {
-  "key": "c2df3b7565",
-  "title": "わたしの幸せな結婚 特別篇",
-  "alts": [],
-  "year": "2026"
- },
- {
-  "key": "19718b8094",
-  "title": "葬送のフリーレン",
-  "alts": [
-   "Frieren: Beyond Journey's End",
-   "Frieren: Beyond Journey’s End",
-   "Sousou no Frieren",
-   "Sôsô no Furîren",
-   "Sōsō no Frieren",
-   "葬送のフリーレン",
-   "葬送者芙莉蓮"
-  ],
-  "year": 2023
- },
- {
-  "key": "e4e9730df9",
-  "title": "呪術廻戦 第3期 死滅回游 前編",
-  "alts": [],
-  "year": 2026
+  "year": ""
  },
  {
   "key": "6643c6d373",
@@ -466,14 +364,104 @@
   "year": 2026
  },
  {
-  "key": "f07746046b",
-  "title": "生徒会にも穴はある！",
+  "key": "65ee70cf2a",
+  "title": "サイバーパンク エッジランナーズ",
   "alts": [
-   "Even the Student Council Has Its Holes!",
-   "Seitokai ni mo Ana wa Aru!",
-   "生徒会にも穴はある！"
+   "Cyberpunk: Edgerunners"
   ],
-  "year": "2026"
+  "year": 2022
+ },
+ {
+  "key": "b11bfefa3c",
+  "title": "サイバーパンク: エッジランナーズ2",
+  "alts": [
+   "Cyberpunk: Edgerunners 2"
+  ],
+  "year": 2026
+ },
+ {
+  "key": "2f46d8cb15",
+  "title": "呪術廻戦 第1期",
+  "alts": [],
+  "year": 2020
+ },
+ {
+  "key": "fde879dd6b",
+  "title": "黄泉のツガイ",
+  "alts": [
+   "Daemons do Reino das Sombras",
+   "Daemons of the Shadow Realm",
+   "Das Band der Unterwelt",
+   "Espíritus del Inframundo",
+   "Kontraduety z zaświatów",
+   "Tsugai - Daemons of the Shadow Realm",
+   "Yomi no Tsugai",
+   "黄泉のツガイ",
+   "黄泉的使者"
+  ],
+  "year": 2026
+ },
+ {
+  "key": "e03e5b77f6",
+  "title": "DEATH NOTE",
+  "alts": [
+   "DEATH NOTE",
+   "Death Note",
+   "Notatnik śmierci",
+   "Ölüm Defteri",
+   "مذكرة الموت",
+   "死亡笔记"
+  ],
+  "year": 2006
+ },
+ {
+  "key": "d1c0e1f3cd",
+  "title": "サマータイムレンダ",
+  "alts": [
+   "サマータイムレンダ"
+  ],
+  "year": 2022
+ },
+ {
+  "key": "dcb1e29e78",
+  "title": "正反対な君と僕",
+  "alts": [
+   "Seihantai na Kimi to Boku",
+   "You and I Are Polar Opposites",
+   "正反対な君と僕"
+  ],
+  "year": 2026
+ },
+ {
+  "key": "7bd51cf413",
+  "title": "スーパーの裏でヤニ吸うふたり",
+  "alts": [
+   "Smoking Behind the Supermarket With You",
+   "Smoking Behind the Supermarket with You",
+   "Super no Ura de Yani Suu Futari"
+  ],
+  "year": 2026
+ },
+ {
+  "key": "e5c207227c",
+  "title": "スティール・ボール・ラン ジョジョの奇妙な冒険 2nd & 3rd STAGE",
+  "alts": [],
+  "year": ""
+ },
+ {
+  "key": "9a3a5e77ab",
+  "title": "呪術廻戦 第2期 懐玉・玉折／渋谷事変",
+  "alts": [],
+  "year": ""
+ },
+ {
+  "key": "260af58d9e",
+  "title": "進撃の巨人 The Final Season Part 2",
+  "alts": [
+   "Attack on Titan Final Season Part 2",
+   "Shingeki no Kyojin: The Final Season Part 2"
+  ],
+  "year": 2022
  },
  {
   "key": "e81502a921",
@@ -502,36 +490,22 @@
   "year": 1997
  },
  {
-  "key": "7c6f1fb2c2",
-  "title": "BLEACH 千年血戦篇",
+  "key": "19718b8094",
+  "title": "葬送のフリーレン",
   "alts": [
-   "BLEACH 千年血戦篇",
-   "BLEACH: Sennen Kessen-hen",
-   "BLEACH: Thousand-Year Blood War",
-   "BLEACH死神 千年血戰篇-訣別譚-",
-   "Bleach: Sennen Kessen-hen",
-   "Bleach: Thousand Year Blood War",
-   "Bleach: Thousand-Year Blood War",
-   "블리치: 천년혈전편"
+   "Frieren - Nach dem Ende der Reise",
+   "Frieren e a Jornada para o Além",
+   "Frieren: Beyond Journey's End",
+   "Frieren: Beyond Journey’s End",
+   "Frieren: Oltre la fine del viaggio",
+   "Sousou no Frieren",
+   "Sôsô No Furîren",
+   "Sôsô no Furîren",
+   "Sōsō no Frieren",
+   "葬送のフリーレン",
+   "葬送者芙莉蓮"
   ],
-  "year": 2022
- },
- {
-  "key": "b445df4d7d",
-  "title": "鬼滅の刃 遊郭編",
-  "alts": [
-   "Demon Slayer - Kimetsu no yaiba",
-   "Demon Slayer: Kimetsu no Yaiba",
-   "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
-   "Guardians de la nit: Kimetsu no Yaiba",
-   "Kimetsu no Yaiba",
-   "Kimetsu no Yaiba: Guardiões da Noite",
-   "Kimetsu no Yaiba: Yuukaku-hen",
-   "Miecz zabójcy demonów: Kimetsu no Yaiba",
-   "鬼滅の刃 遊郭編",
-   "鬼滅之刃 遊郭篇"
-  ],
-  "year": 2022
+  "year": 2023
  },
  {
   "key": "a09e0504f0",
@@ -540,7 +514,6 @@
    "I Level Up Alone",
    "Ore dake Reberu Appu na Ken",
    "Solo Leveling",
-   "Solo Leveling: Powstań z cienia",
    "سولو ليفلينغ",
    "俺だけレベルアップな件",
    "我獨自升級"
@@ -555,7 +528,8 @@
    "Naruto",
    "ناروتو",
    "ナルト",
-   "火影忍者"
+   "火影忍者",
+   "나루토"
   ],
   "year": 2002
  },
@@ -570,6 +544,34 @@
   "year": 2004
  },
  {
+  "key": "a3c773c529",
+  "title": "僕のヒーローアカデミア",
+  "alts": [
+   "Kahramanlık Akademim",
+   "My Hero Academia",
+   "僕のヒーローアカデミア",
+   "我的英雄学院"
+  ],
+  "year": 2016
+ },
+ {
+  "key": "b445df4d7d",
+  "title": "鬼滅の刃 遊郭編",
+  "alts": [
+   "Demon Slayer: Kimetsu no Yaiba",
+   "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+   "Guardians de la nit: Kimetsu no Yaiba",
+   "Kimetsu no Yaiba",
+   "Kimetsu no Yaiba: Guardiões da Noite",
+   "Kimetsu no Yaiba: Yuukaku-hen",
+   "Miecz zabójcy demonów: Kimetsu no Yaiba",
+   "قاتل الشياطين",
+   "鬼滅の刃 遊郭編",
+   "鬼灭之刃：锻刀村篇"
+  ],
+  "year": 2022
+ },
+ {
   "key": "d8d8ea1969",
   "title": "ドラゴンボール",
   "alts": [
@@ -578,33 +580,6 @@
    "七龍珠"
   ],
   "year": 1986
- },
- {
-  "key": "7c05a49116",
-  "title": "鋼の錬金術師",
-  "alts": [
-   "Fullmetal Alchemist: Brotherhood",
-   "Fullmetal Alchemist: Brödraskapet",
-   "Stalowy alchemik: Misja braci",
-   "鋼の錬金術師",
-   "鋼の錬金術師 FULLMETAL ALCHEMIST",
-   "钢之炼金术师 FA",
-   "강철의 연금술사 BROTHERHOOD"
-  ],
-  "year": 2003
- },
- {
-  "key": "7e89ecd3ac",
-  "title": "ドラゴンボール超",
-  "alts": [
-   "Dragon Ball Super",
-   "Dragonball Super",
-   "ドラゴンボール超",
-   "ドラゴンボール超（スーパー）",
-   "龙珠超",
-   "드래곤볼 슈퍼"
-  ],
-  "year": 2015
  },
  {
   "key": "ceec5d5034",
@@ -619,17 +594,16 @@
   "year": 1989
  },
  {
-  "key": "a3c773c529",
-  "title": "僕のヒーローアカデミア",
+  "key": "b8e173d3ce",
+  "title": "ヴィンランド・サガ",
   "alts": [
-   "Akademia bohaterów",
-   "Kahramanlık Akademim",
-   "My Hero Academia",
-   "أكاديمية بطلي",
-   "僕のヒーローアカデミア",
-   "我的英雄学院"
+   "VINLAND SAGA",
+   "Vinland Saga",
+   "ملحمة فينلاند",
+   "ヴィンランド・サガ",
+   "冰海战记"
   ],
-  "year": 2016
+  "year": 2019
  },
  {
   "key": "b518712e4f",
@@ -643,82 +617,84 @@
   "year": 2007
  },
  {
-  "key": "e03e5b77f6",
-  "title": "DEATH NOTE",
+  "key": "98c703e196",
+  "title": "Blade Runner: Black Lotus",
   "alts": [
-   "DEATH NOTE",
-   "Death Note",
-   "Notatnik śmierci",
-   "Ölüm Defteri",
-   "مذكرة الموت",
-   "死亡笔记"
-  ],
-  "year": 2006
- },
- {
-  "key": "465049d293",
-  "title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
-  "alts": [
-   "Demon Slayer : Kimetsu no Yaiba La Forteresse Infinie",
-   "Demon Slayer: Il Castello dell'Infinito - Parte 1",
-   "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
-   "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-   "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
-   "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
-   "Kimetsu no Yaiba: Mugenjou-hen Movie 1 - Akaza Sairai",
-   "قاتل الشياطين: قلعة اللانهاية – الفصل الأول: عودة أكازا",
-   "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来"
-  ],
-  "year": 2025
- },
- {
-  "key": "23dff05c38",
-  "title": "スティール・ボール・ラン ジョジョの奇妙な冒険",
-  "alts": [
-   "STEEL BALL RUN JoJo’s Bizarre Adventure",
-   "Steel Ball Run: JoJo's Bizarre Adventure",
-   "سباق الكرات الفولاذية: مغامرات جوجو العجيبة",
-   "スティール・ボール・ラン ジョジョの奇妙な冒険",
-   "飆馬野郎 JOJO的奇妙冒險",
-   "스틸 볼 런: 죠죠의 기묘한 모험"
+   "Blade Runner - Lótus Preto",
+   "Blade Runner: Black Lotus",
+   "Blade Runner: Czarny Lotos",
+   "Blade Runner: El Loto Negro",
+   "银翼杀手：黑莲花"
   ],
   "year": ""
+ },
+ {
+  "key": "7c05a49116",
+  "title": "鋼の錬金術師",
+  "alts": [
+   "Fullmetal Alchemist: Brotherhood",
+   "Fullmetal Alchemist: Brödraskapet",
+   "Stalowy alchemik: Misja braci",
+   "鋼の錬金術師",
+   "鋼の錬金術師 FULLMETAL ALCHEMIST",
+   "钢之炼金术师 FA"
+  ],
+  "year": 2003
+ },
+ {
+  "key": "7e89ecd3ac",
+  "title": "ドラゴンボール超",
+  "alts": [
+   "Dragon Ball Super",
+   "Dragon Ball Super: Doragon bôru cho",
+   "ドラゴンボール超",
+   "ドラゴンボール超（スーパー）"
+  ],
+  "year": 2015
+ },
+ {
+  "key": "90bd7de6a3",
+  "title": "らんま1/2",
+  "alts": [
+   "Ranma ½",
+   "Ranma1/2",
+   "らんま1/2",
+   "亂馬½"
+  ],
+  "year": "1989"
+ },
+ {
+  "key": "59b056a7f3",
+  "title": "新世紀エヴァンゲリオン",
+  "alts": [
+   "Neon Genesis Evangelion",
+   "新世紀エヴァンゲリオン",
+   "新世纪福音战士"
+  ],
+  "year": 1995
+ },
+ {
+  "key": "7c6f1fb2c2",
+  "title": "BLEACH 千年血戦篇",
+  "alts": [
+   "BLEACH 千年血戦篇",
+   "BLEACH: Sennen Kessen-hen",
+   "BLEACH: Thousand-Year Blood War",
+   "BLEACH死神 千年血戰篇-訣別譚-",
+   "Bleach: Sennen Kessen-hen",
+   "Bleach: Thousand-Year Blood War"
+  ],
+  "year": 2022
  },
  {
   "key": "d6c3c6499f",
   "title": "君の名は。",
   "alts": [
    "Kimi no Na wa.",
-   "O Teu Nome",
+   "Tu nombre",
    "Your Name.",
    "你的名字。",
    "君の名は。"
-  ],
-  "year": 2016
- },
- {
-  "key": "b8e173d3ce",
-  "title": "ヴィンランド・サガ",
-  "alts": [
-   "VINLAND SAGA",
-   "Vinland Saga",
-   "ヴィンランド・サガ",
-   "冰海战记"
-  ],
-  "year": 2019
- },
- {
-  "key": "2c228efbb4",
-  "title": "Re: ゼロから始める異世界生活",
-  "alts": [
-   "Re: Zero - Empezar de cero en un mundo diferente",
-   "Re: Zero - Starting Life in Another World",
-   "Re: Życie od zera w innym świecie",
-   "Re: ゼロから始める異世界生活",
-   "Re: 제로부터 시작하는 이세계 생활",
-   "Re:ZERO -Starting Life in Another World-",
-   "Re:Zero kara Hajimeru Isekai Seikatsu",
-   "Re：從零開始的異世界生活"
   ],
   "year": 2016
  },
@@ -874,13 +850,13 @@
   "year": 2022
  },
  {
-  "key": "1cc4b7182d",
-  "title": "BLEACH 千年血戦篇-禍進譚-",
+  "key": "fef6d9349e",
+  "title": "銀河英雄伝説",
   "alts": [
-   "BLEACH: Sennen Kessen-hen - Kashin-tan",
-   "BLEACH: Thousand-Year Blood War - The Calamity"
+   "Ginga Eiyuu Densetsu",
+   "Legend of the Galactic Heroes"
   ],
-  "year": 2026
+  "year": 1988
  },
  {
   "key": "287df4de48",
@@ -892,15 +868,6 @@
   "year": 2025
  },
  {
-  "key": "fef6d9349e",
-  "title": "銀河英雄伝説",
-  "alts": [
-   "Ginga Eiyuu Densetsu",
-   "Legend of the Galactic Heroes"
-  ],
-  "year": 1988
- },
- {
   "key": "a384795dcd",
   "title": "ヴィンランド・サガ SEASON2",
   "alts": [
@@ -910,14 +877,33 @@
   "year": 2023
  },
  {
+  "key": "1cc4b7182d",
+  "title": "BLEACH 千年血戦篇-禍進譚-",
+  "alts": [
+   "BLEACH: Sennen Kessen-hen - Kashin-tan",
+   "BLEACH: Thousand-Year Blood War - The Calamity"
+  ],
+  "year": 2026
+ },
+ {
   "key": "8bf4e6addd",
   "title": "MONSTER",
   "alts": [
    "MONSTER",
    "Monster",
-   "الوحش"
+   "الوحش",
+   "怪物"
   ],
   "year": 2004
+ },
+ {
+  "key": "338433f8ac",
+  "title": "ブラッククローバー 第2期",
+  "alts": [
+   "Black Clover 2nd Season",
+   "Black Clover Season 2"
+  ],
+  "year": 2026
  },
  {
   "key": "8b1b2a95be",
@@ -956,15 +942,6 @@
   "year": 2016
  },
  {
-  "key": "76c816b045",
-  "title": "銀魂. 銀ノ魂篇2",
-  "alts": [
-   "Gintama.: Shirogane no Tamashii-hen - Kouhan-sen",
-   "Gintama.: Silver Soul Arc - Second Half War"
-  ],
-  "year": 2018
- },
- {
   "key": "8ea2bf8da3",
   "title": "葬送のフリーレン 第2期",
   "alts": [
@@ -972,15 +949,6 @@
    "Sousou no Frieren 2nd Season"
   ],
   "year": 2026
- },
- {
-  "key": "b274342a47",
-  "title": "劇場版 銀魂 完結篇 万事屋よ永遠なれ",
-  "alts": [
-   "Gintama: Kanketsu-hen - Yorozuya yo Eien Nare",
-   "Gintama: The Final Chapter - Be Forever Yorozuya"
-  ],
-  "year": 2013
  },
  {
   "key": "cbcbb74a0f",
@@ -991,6 +959,15 @@
   "year": 2019
  },
  {
+  "key": "76c816b045",
+  "title": "銀魂. 銀ノ魂篇2",
+  "alts": [
+   "Gintama.: Shirogane no Tamashii-hen - Kouhan-sen",
+   "Gintama.: Silver Soul Arc - Second Half War"
+  ],
+  "year": 2018
+ },
+ {
   "key": "62ae2901c6",
   "title": "響け！ユーフォニアム３",
   "alts": [
@@ -998,6 +975,15 @@
    "Sound! Euphonium 3"
   ],
   "year": 2024
+ },
+ {
+  "key": "b274342a47",
+  "title": "劇場版 銀魂 完結篇 万事屋よ永遠なれ",
+  "alts": [
+   "Gintama: Kanketsu-hen - Yorozuya yo Eien Nare",
+   "Gintama: The Final Chapter - Be Forever Yorozuya"
+  ],
+  "year": 2013
  },
  {
   "key": "ff0afa1edb",
@@ -1080,6 +1066,15 @@
   "year": 2021
  },
  {
+  "key": "b691d9607e",
+  "title": "记忆管理局 (2026)",
+  "alts": [
+   "False Memory (2026)",
+   "Jiyi Guanli Ju (2026)"
+  ],
+  "year": 2026
+ },
+ {
   "key": "2c6d42e678",
   "title": "違国日記",
   "alts": [
@@ -1142,38 +1137,11 @@
   "year": 2021
  },
  {
-  "key": "b691d9607e",
-  "title": "记忆管理局 (2026)",
-  "alts": [
-   "False Memory (2026)",
-   "Jiyi Guanli Ju (2026)"
-  ],
-  "year": null
- },
- {
-  "key": "338433f8ac",
-  "title": "ブラッククローバー 第2期",
-  "alts": [
-   "Black Clover 2nd Season",
-   "Black Clover Season 2"
-  ],
-  "year": 2026
- },
- {
   "key": "923e8be718",
   "title": "ぼっち・ざ・ろっく！",
   "alts": [
    "BOCCHI THE ROCK!",
    "Bocchi the Rock!"
-  ],
-  "year": 2022
- },
- {
-  "key": "260af58d9e",
-  "title": "進撃の巨人 The Final Season Part 2",
-  "alts": [
-   "Attack on Titan Final Season Part 2",
-   "Shingeki no Kyojin: The Final Season Part 2"
   ],
   "year": 2022
  },
@@ -1187,22 +1155,22 @@
   "year": 2024
  },
  {
-  "key": "3d50a47928",
-  "title": "タコピーの原罪",
-  "alts": [
-   "Takopi's Original Sin",
-   "Takopii no Genzai"
-  ],
-  "year": 2025
- },
- {
   "key": "da2813a902",
   "title": "诡秘之主 特别篇",
   "alts": [
    "Guimi Zhi Zhu Specials",
    "Lord of Mysteries Specials"
   ],
-  "year": null
+  "year": 2026
+ },
+ {
+  "key": "a641e713fc",
+  "title": "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+  "alts": [
+   "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+   "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+  ],
+  "year": 2026
  },
  {
   "key": "291d0e503d",
@@ -1241,6 +1209,25 @@
   "year": 2024
  },
  {
+  "key": "465049d293",
+  "title": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+  "alts": [
+   "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+   "Kimetsu no Yaiba: Mugenjou-hen Movie 1 - Akaza Sairai",
+   "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来"
+  ],
+  "year": 2025
+ },
+ {
+  "key": "3d50a47928",
+  "title": "タコピーの原罪",
+  "alts": [
+   "Takopi's Original Sin",
+   "Takopii no Genzai"
+  ],
+  "year": 2025
+ },
+ {
   "key": "67afa5c398",
   "title": "昭和元禄落語心中～助六再び篇～",
   "alts": [
@@ -1268,13 +1255,22 @@
   "year": 2024
  },
  {
+  "key": "44cf4f601b",
+  "title": "罗小黑战记 2",
+  "alts": [
+   "Luo Xiaohei Zhan Ji 2",
+   "The Legend of Hei 2"
+  ],
+  "year": 2025
+ },
+ {
   "key": "1482a06246",
   "title": "时光代理人 第二季",
   "alts": [
    "Link Click Season 2",
    "Shiguang Dailiren II"
   ],
-  "year": null
+  "year": 2023
  },
  {
   "key": "44503124e4",
@@ -1295,15 +1291,6 @@
   "year": 2023
  },
  {
-  "key": "f1ed7d7b20",
-  "title": "僕の心のヤバイやつ 第2期",
-  "alts": [
-   "Boku no Kokoro no Yabai Yatsu 2nd Season",
-   "The Dangers in My Heart Season 2"
-  ],
-  "year": 2024
- },
- {
   "key": "7c1c4bb955",
   "title": "【推しの子】第3期",
   "alts": [
@@ -1322,13 +1309,13 @@
   "year": 2025
  },
  {
-  "key": "44cf4f601b",
-  "title": "罗小黑战记 2",
+  "key": "f1ed7d7b20",
+  "title": "僕の心のヤバイやつ 第2期",
   "alts": [
-   "Luo Xiaohei Zhan Ji 2",
-   "The Legend of Hei 2"
+   "Boku no Kokoro no Yabai Yatsu 2nd Season",
+   "The Dangers in My Heart Season 2"
   ],
-  "year": null
+  "year": 2024
  },
  {
   "key": "4905cbf96c",
@@ -1336,8 +1323,7 @@
   "alts": [
    "LOOK BACK",
    "Look Back",
-   "ルックバック",
-   "룩백"
+   "ルックバック"
   ],
   "year": 2024
  },
@@ -1348,7 +1334,7 @@
    "Link Click",
    "Shiguang Dailiren"
   ],
-  "year": null
+  "year": 2021
  },
  {
   "key": "d27e09bb89",
@@ -1358,6 +1344,15 @@
    "Monogatari Series: Off & Monster Season"
   ],
   "year": 2024
+ },
+ {
+  "key": "d69de6a33b",
+  "title": "無職転生Ⅲ ～異世界行ったら本気だす～",
+  "alts": [
+   "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+   "Mushoku Tensei: Jobless Reincarnation Season 3"
+  ],
+  "year": 2026
  },
  {
   "key": "b09622a65d",
@@ -1372,7 +1367,6 @@
   "key": "a19afb5ac4",
   "title": "千と千尋の神隠し",
   "alts": [
-   "El viaje de Chihiro",
    "Sen to Chihiro no Kamikakushi",
    "Spirited Away",
    "千と千尋の神隠し"
@@ -1406,15 +1400,6 @@
   "year": 2018
  },
  {
-  "key": "2b49018ec3",
-  "title": "呪術廻戦 死滅回游 前編",
-  "alts": [
-   "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
-   "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen"
-  ],
-  "year": 2026
- },
- {
   "key": "d35d4e4872",
   "title": "涼宮ハルヒの消失",
   "alts": [
@@ -1433,38 +1418,20 @@
   "year": 2014
  },
  {
-  "key": "e7c9ef30f2",
-  "title": "ハイキュー!! セカンドシーズン",
-  "alts": [
-   "HAIKYU!! 2nd Season",
-   "Haikyuu!! 2nd Season"
-  ],
-  "year": 2015
- },
- {
-  "key": "3526fd1fed",
-  "title": "魔道祖师 第三季",
-  "alts": [
-   "Modao Zushi 3",
-   "The Founder of Diabolism: Final Season"
-  ],
-  "year": null
- },
- {
   "key": "002d580981",
   "title": "天官赐福 第二季",
   "alts": [
    "Heaven Official's Blessing Season 2",
    "Tian Guan Ci Fu 2"
   ],
-  "year": null
+  "year": 2023
  },
  {
-  "key": "a641e713fc",
-  "title": "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+  "key": "2b49018ec3",
+  "title": "呪術廻戦 死滅回游 前編",
   "alts": [
-   "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
-   "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+   "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+   "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen"
   ],
   "year": 2026
  },
@@ -1485,6 +1452,24 @@
    "Hajime no Ippo: The Fighting! New Challenger"
   ],
   "year": 2009
+ },
+ {
+  "key": "e7c9ef30f2",
+  "title": "ハイキュー!! セカンドシーズン",
+  "alts": [
+   "HAIKYU!! 2nd Season",
+   "Haikyuu!! 2nd Season"
+  ],
+  "year": 2015
+ },
+ {
+  "key": "3526fd1fed",
+  "title": "魔道祖师 第三季",
+  "alts": [
+   "Modao Zushi 3",
+   "The Founder of Diabolism: Final Season"
+  ],
+  "year": 2021
  },
  {
   "key": "2116ccf696",
@@ -1521,31 +1506,22 @@
   "year": 2021
  },
  {
-  "key": "fe7ccab4c9",
-  "title": "メイドインアビス 深き魂の黎明",
+  "key": "48e95ab36c",
+  "title": "天元突破グレンラガン 螺巌篇",
   "alts": [
-   "Made in Abyss: Dawn of the Deep Soul",
-   "Made in Abyss: Fukaki Tamashii no Reimei"
+   "Gurren Lagann The Movie: The Lights in the Sky are Stars",
+   "Tengen Toppa Gurren Lagann: Lagann-hen"
   ],
-  "year": 2020
+  "year": 2009
  },
  {
   "key": "a571ddfed2",
   "title": "ダンダダン",
   "alts": [
    "DAN DA DAN",
-   "Dandadan",
-   "단다단"
+   "Dandadan"
   ],
   "year": 2024
- },
- {
-  "key": "c1b253baff",
-  "title": "SAKAMOTO DAYS",
-  "alts": [
-   "SAKAMOTO DAYS"
-  ],
-  "year": 2025
  },
  {
   "key": "8df9d46609",
@@ -1575,7 +1551,8 @@
   "key": "82de6cf69b",
   "title": "範馬刃牙",
   "alts": [
-   "Baki Hanma"
+   "Baki Hanma",
+   "範馬刃牙"
   ],
   "year": "2021"
  },
@@ -1588,21 +1565,22 @@
   "year": 2023
  },
  {
-  "key": "ffe0b88392",
-  "title": "終末のワルキューレ",
-  "alts": [
-   "Record of Ragnarok",
-   "終末のワルキューレ"
-  ],
-  "year": "2021"
- },
- {
   "key": "627bb5ff4d",
   "title": "劇場版「鬼滅の刃」無限城編 第一章",
   "alts": [
    "Demon Slayer: Kimetsu no Yaiba Infinity Castle I"
   ],
   "year": ""
+ },
+ {
+  "key": "ffe0b88392",
+  "title": "終末のワルキューレ",
+  "alts": [
+   "Record of Ragnarok",
+   "معركة راغناروك",
+   "終末のワルキューレ"
+  ],
+  "year": "2021"
  },
  {
   "key": "6387621a9b",
@@ -1640,20 +1618,11 @@
   "key": "c3cc5ce719",
   "title": "薫る花は凛と咲く",
   "alts": [
-   "The Fragrant Flower Blooms With Dignity"
+   "The Fragrant Flower Blooms With Dignity",
+   "The Fragrant Flower Blooms with Dignity",
+   "薫る花は凛と咲く"
   ],
   "year": 2025
- },
- {
-  "key": "90bd7de6a3",
-  "title": "らんま1/2",
-  "alts": [
-   "Ranma ½",
-   "Ranma1/2",
-   "らんま1/2",
-   "란마1/2"
-  ],
-  "year": "1989"
  },
  {
   "key": "f24151a2ee",
@@ -1694,7 +1663,6 @@
   "key": "11a27b77b9",
   "title": "ワンパンマン",
   "alts": [
-   "One Punch Man",
    "One Punch Man: Wanpanman",
    "One-Punch Man"
   ],
@@ -1707,6 +1675,17 @@
    "Pokémon Concierge"
   ],
   "year": ""
+ },
+ {
+  "key": "c2ddb294e3",
+  "title": "桃源暗鬼",
+  "alts": [
+   "TOUGEN ANKI",
+   "Tougen Anki",
+   "桃源暗鬼",
+   "도원암귀"
+  ],
+  "year": "2025"
  },
  {
   "key": "dc5e2bc560",
@@ -1734,22 +1713,12 @@
   "year": 2026
  },
  {
-  "key": "f2c47dac08",
-  "title": "ひゃくえむ。",
-  "alts": [
-   "100 Meters"
-  ],
-  "year": 2025
- },
- {
   "key": "16a35c18b6",
   "title": "転生したらスライムだった件",
   "alts": [
-   "Moi, quand je me réincarne en Slime",
    "Tensei Shitara Suraimu Datta Ken",
    "That Time I Got Reincarnated as a Slime",
-   "転生したらスライムだった件",
-   "關於我轉生變成史萊姆這檔事"
+   "転生したらスライムだった件"
   ],
   "year": 2018
  },
@@ -1765,6 +1734,7 @@
   "key": "c74191bdac",
   "title": "ブルーロック",
   "alts": [
+   "BLUELOCK",
    "Blue Lock",
    "ブルーロック"
   ],
@@ -1822,93 +1792,80 @@
   "key": "4792c7175c",
   "title": "ジョジョの奇妙な冒険",
   "alts": [
+   "JOJO 的奇妙冒险",
    "JoJo's Bizarre Adventure",
    "Le bizzarre avventure di JoJo",
    "مغامرات جوجو العجيبة",
-   "ジョジョの奇妙な冒険"
+   "ジョジョの奇妙な冒険",
+   "죠죠의 기묘한 모험"
   ],
   "year": "1993"
  },
  {
-  "key": "59b056a7f3",
-  "title": "新世紀エヴァンゲリオン",
+  "key": "f80077a7f9",
+  "title": "ソードアート・オンライン",
   "alts": [
-   "Neon Genesis Evangelion",
-   "新世紀エヴァンゲリオン",
-   "新世纪福音战士"
+   "Sword Art Online",
+   "ソードアート・オンライン",
+   "刀剑神域"
   ],
-  "year": 1995
+  "year": 2012
  },
  {
-  "key": "f0586a38b7",
-  "title": "転生したら剣でした",
+  "key": "d8118699d8",
+  "title": "パンどろぼう",
   "alts": [
-   "Reincarnated as a Sword",
-   "転生したら剣でした"
-  ],
-  "year": "2022"
- },
- {
-  "key": "dc2ef16a5d",
-  "title": "アオのハコ",
-  "alts": [
-   "Blue Box",
-   "アオのハコ",
-   "푸른 상자"
-  ],
-  "year": 2024
- },
- {
-  "key": "76cb12372b",
-  "title": "マジカル★エクスプローラー",
-  "alts": [
-   "マジカル★エクスプローラー"
+   "Pan Dorobou",
+   "パンどろぼう"
   ],
   "year": ""
  },
  {
-  "key": "0fad3cfcf0",
-  "title": "地球チ",
+  "key": "9d3008f90f",
+  "title": "けいおん!",
   "alts": [
-   "Chi. Chikyuu no Undou ni Tsuite",
-   "地球チ"
+   "けいおん!"
   ],
-  "year": 2024
+  "year": 2010
  },
  {
-  "key": "a2228945a4",
-  "title": "落第賢者の学院無双 ～二度目の転生、Ｓランクチート魔術師冒険録～",
+  "key": "f1596bf6b0",
+  "title": "メイドインアビス",
   "alts": [
-   "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
-   "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
-   "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Boukenroku",
-   "落第賢者の学院無双 ～二度目の転生、Ｓランクチート魔術師冒険録～"
+   "メイドインアビス"
+  ],
+  "year": 2017
+ },
+ {
+  "key": "c4798f29c3",
+  "title": "追放された転生重騎士はゲーム知識で無双する",
+  "alts": [
+   "The Exiled Heavy Knight Knows How to Game the System",
+   "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+   "追放された転生重騎士はゲーム知識で無双する"
   ],
   "year": "2026"
  },
  {
-  "key": "782567b8e0",
-  "title": "ぐらんぶる",
+  "key": "de28afde0f",
+  "title": "デモンズ・クレスト",
   "alts": [
-   "ぐらんぶる"
+   "Devils' Crest",
+   "عُرف الشيطان",
+   "デモンズ・クレスト",
+   "恶魔纹章"
   ],
-  "year": 2018
+  "year": "2026"
  },
  {
   "key": "30b326ea7f",
   "title": "Tank Chair",
   "alts": [
-   "Tank Chair"
+   "TANK CHAIR",
+   "Tank Chair",
+   "战车椅子-TANK CHAIR-"
   ],
   "year": ""
- },
- {
-  "key": "7a5970832d",
-  "title": "片田舎のおっさん、剣聖になる",
-  "alts": [
-   "片田舎のおっさん、剣聖になる"
-  ],
-  "year": "2025"
  },
  {
   "key": "f8faee467c",
@@ -1919,12 +1876,38 @@
   "year": 2019
  },
  {
+  "key": "9f32a4e1a6",
+  "title": "PSYCHO-PASS サイコパス",
+  "alts": [
+   "PSYCHO-PASS サイコパス"
+  ],
+  "year": 2012
+ },
+ {
+  "key": "7a5970832d",
+  "title": "片田舎のおっさん、剣聖になる",
+  "alts": [
+   "片田舎のおっさん、剣聖になる"
+  ],
+  "year": "2025"
+ },
+ {
   "key": "3c68d69144",
   "title": "マロニエ王国の七人の騎士",
   "alts": [
    "マロニエ王国の七人の騎士"
   ],
   "year": ""
+ },
+ {
+  "key": "b0e5cca962",
+  "title": "日本三國",
+  "alts": [
+   "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+   "Nippon Sangoku",
+   "日本三國"
+  ],
+  "year": 2026
  },
  {
   "key": "69e0ca0541",
@@ -1935,13 +1918,12 @@
   "year": "2018"
  },
  {
-  "key": "9f32a4e1a6",
-  "title": "PSYCHO-PASS サイコパス",
+  "key": "4abe50941e",
+  "title": "北斗の拳",
   "alts": [
-   "PSYCHO-PASS サイコパス",
-   "心理测量者"
+   "北斗の拳 -FIST OF THE NORTH STAR-"
   ],
-  "year": 2012
+  "year": "1984"
  },
  {
   "key": "55df618e91",
@@ -1950,14 +1932,6 @@
    "Kabushiki Gaisha Majirumie"
   ],
   "year": ""
- },
- {
-  "key": "4abe50941e",
-  "title": "北斗の拳",
-  "alts": [
-   "北斗の拳 -FIST OF THE NORTH STAR-"
-  ],
-  "year": "1984"
  },
  {
   "key": "78d91c7be3",
@@ -1992,14 +1966,6 @@
   "year": "2025"
  },
  {
-  "key": "f8b249c2de",
-  "title": "呪術廻戦 0",
-  "alts": [
-   "劇場版 呪術廻戦 0"
-  ],
-  "year": 2021
- },
- {
   "key": "182f9e0dd1",
   "title": "遊☆戯☆王",
   "alts": [
@@ -2008,10 +1974,17 @@
   "year": "1998"
  },
  {
+  "key": "f8b249c2de",
+  "title": "呪術廻戦 0",
+  "alts": [
+   "劇場版 呪術廻戦 0"
+  ],
+  "year": 2021
+ },
+ {
   "key": "683c44cd50",
   "title": "すずめの戸締まり",
   "alts": [
-   "Suzume",
    "すずめの戸締まり"
   ],
   "year": 2022
@@ -2025,42 +1998,35 @@
   "year": "2025"
  },
  {
-  "key": "78d5f655c7",
-  "title": "CITY THE ANIMATION",
+  "key": "8e7ab45214",
+  "title": "戦闘妖精雪風",
   "alts": [
-   "CITY THE ANIMATION"
+   "戦闘妖精雪風"
+  ],
+  "year": "2002"
+ },
+ {
+  "key": "541351182e",
+  "title": "劇場版 チェンソーマン レゼ篇",
+  "alts": [
+   "劇場版 チェンソーマン レゼ篇"
   ],
   "year": 2025
  },
  {
-  "key": "820e5bcde8",
-  "title": "頭文字D",
+  "key": "31875dd152",
+  "title": "ミラキュラス レディバグ＆シャノワール",
   "alts": [
-   "頭文字D"
+   "Miraculous: Les aventures de Ladybug et Chat Noir",
+   "ミラキュラス レディバグ＆シャノワール"
   ],
   "year": ""
- },
- {
-  "key": "2642185aab",
-  "title": "転生ゴブリンだけど質問ある？",
-  "alts": [
-   "転生ゴブリンだけど質問ある？"
-  ],
-  "year": "2026"
  },
  {
   "key": "c1a57efef7",
   "title": "Zootopia 2",
   "alts": [
    "Zootopia 2"
-  ],
-  "year": ""
- },
- {
-  "key": "b9c110c858",
-  "title": "Miraculous: Les aventures de Ladybug et Chat Noir",
-  "alts": [
-   "Miraculous: Les aventures de Ladybug et Chat Noir"
   ],
   "year": ""
  },
@@ -2090,12 +2056,32 @@
   "year": ""
  },
  {
-  "key": "d1c0e1f3cd",
-  "title": "サマータイムレンダ",
+  "key": "8f0360bd69",
+  "title": "アオアシ",
   "alts": [
-   "サマータイムレンダ"
+   "Ao Ashi",
+   "Aoashi",
+   "アオアシ",
+   "青之芦苇"
   ],
   "year": 2022
+ },
+ {
+  "key": "1fa61d3ed2",
+  "title": "Tron: Uprising",
+  "alts": [
+   "Tron: Uprising"
+  ],
+  "year": ""
+ },
+ {
+  "key": "a6dcc7f9ea",
+  "title": "夜桜さんちの大作戦",
+  "alts": [
+   "Yozakura-san Chi no Daisakusen",
+   "요자쿠라 일가의 대작전"
+  ],
+  "year": "2024"
  },
  {
   "key": "9344cde8fb",
@@ -2106,31 +2092,6 @@
   "year": "2021"
  },
  {
-  "key": "8f0360bd69",
-  "title": "アオアシ",
-  "alts": [
-   "Aoashi",
-   "アオアシ"
-  ],
-  "year": 2022
- },
- {
-  "key": "a6dcc7f9ea",
-  "title": "夜桜さんちの大作戦",
-  "alts": [
-   "Yozakura-san Chi no Daisakusen"
-  ],
-  "year": "2024"
- },
- {
-  "key": "06c19eb22f",
-  "title": "ガチアクタ",
-  "alts": [
-   "ガチアクタ"
-  ],
-  "year": 2025
- },
- {
   "key": "dc2f9cc33e",
   "title": "Elio",
   "alts": [
@@ -2139,58 +2100,86 @@
   "year": ""
  },
  {
-  "key": "6f34e180a0",
-  "title": "ダイヤのA",
+  "key": "0fc9bd4e38",
+  "title": "BLACK TORCH",
   "alts": [
-   "Ace of the Diamond",
-   "ダイヤのA"
-  ],
-  "year": "2013"
- },
- {
-  "key": "dcb1e29e78",
-  "title": "正反対な君と僕",
-  "alts": [
-   "Seihantai na Kimi to Boku",
-   "You and I Are Polar Opposites",
-   "正反対な君と僕"
-  ],
-  "year": 2026
- },
- {
-  "key": "dad5639777",
-  "title": "逃げ若",
-  "alts": [
-   "Nige jôzu no wakagimi",
-   "逃げ若"
-  ],
-  "year": ""
- },
- {
-  "key": "8bd8ce57b7",
-  "title": "塩対応の佐藤さんが俺にだけ甘い",
-  "alts": [
-   "塩対応の佐藤さんが俺にだけ甘い"
+   "BLACK TORCH"
   ],
   "year": "2026"
  },
  {
-  "key": "e7a4a1ae6d",
-  "title": "DARK MACHINE THE ANIMATION",
+  "key": "1cdb87381d",
+  "title": "鑑定スキル",
   "alts": [
-   "DARK MACHINE THE ANIMATION"
+   "Tensei Kizoku, Kantei Skill de Nariagaru",
+   "鑑定スキル"
+  ],
+  "year": "2024"
+ },
+ {
+  "key": "8a6520c409",
+  "title": "テムパル～アイテムの力～",
+  "alts": [
+   "Overgeared",
+   "Tempal: Item no Chikara",
+   "テムパル～アイテムの力～"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "055c63716a",
+  "title": "ようこそ実力至上主義の教室へ",
+  "alts": [
+   "Classroom of the Elite",
+   "ようこそ実力至上主義の教室へ"
+  ],
+  "year": 2017
+ },
+ {
+  "key": "2c228efbb4",
+  "title": "Re: ゼロから始める異世界生活",
+  "alts": [
+   "Re: ゼロから始める異世界生活",
+   "Re: 제로부터 시작하는 이세계 생활",
+   "Re:Zero kara Hajimeru Isekai Seikatsu"
+  ],
+  "year": 2016
+ },
+ {
+  "key": "c79abf2946",
+  "title": "ワンピース",
+  "alts": [
+   "ワンピース"
   ],
   "year": ""
  },
  {
-  "key": "a6d6c3a4dd",
-  "title": "美少女戦士セーラームーン",
+  "key": "76cb12372b",
+  "title": "マジカル★エクスプローラー",
   "alts": [
-   "Ay Savaşçısı",
-   "Sailor Moon",
-   "美少女戦士セーラームーン"
+   "マジカル★エクスプローラー"
   ],
-  "year": "1992"
+  "year": ""
+ },
+ {
+  "key": "2ab320e1ce",
+  "title": "その着せ替え人形は恋をする",
+  "alts": [
+   "Sono bisuku dôru wa koi o suru",
+   "その着せ替え人形は恋をする"
+  ],
+  "year": 2022
+ },
+ {
+  "key": "b553a1f1b8",
+  "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+  "alts": [
+   "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
+   "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+   "一觉醒来就有了最强装备跟太空船，决定以自家独栋建筑为目标当佣兵自由过活",
+   "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
+  ],
+  "year": "2026"
  },
  {
   "key": "2c3babc438",
@@ -2209,6 +2198,14 @@
   "year": ""
  },
  {
+  "key": "a957a395b9",
+  "title": "ラザロ",
+  "alts": [
+   "Lazarus"
+  ],
+  "year": "2025"
+ },
+ {
   "key": "b779701021",
   "title": "Ninja Kamui",
   "alts": [
@@ -2225,14 +2222,6 @@
   "year": "2024"
  },
  {
-  "key": "a957a395b9",
-  "title": "ラザロ",
-  "alts": [
-   "Lazarus"
-  ],
-  "year": "2025"
- },
- {
   "key": "966f810e16",
   "title": "フリクリ",
   "alts": [
@@ -2241,10 +2230,10 @@
   "year": 2000
  },
  {
-  "key": "704f845f64",
-  "title": "ロード・オブ・ザ・リング／ローハンの戦い",
+  "key": "a6fe9a6bf5",
+  "title": "Abominable",
   "alts": [
-   "The Lord of the Rings: The War of the Rohirrim"
+   "Abominable"
   ],
   "year": ""
  },
@@ -2257,11 +2246,19 @@
   "year": "2024"
  },
  {
+  "key": "704f845f64",
+  "title": "ロード・オブ・ザ・リング／ローハンの戦い",
+  "alts": [
+   "Sagan om ringen: Striden vid Rohan",
+   "The Lord of the Rings: The War of the Rohirrim"
+  ],
+  "year": ""
+ },
+ {
   "key": "f8e822535e",
   "title": "ALL YOU NEED IS KILL",
   "alts": [
-   "ALL YOU NEED IS KILL",
-   "All You Need Is Kill"
+   "ALL YOU NEED IS KILL"
   ],
   "year": ""
  },
@@ -2274,10 +2271,10 @@
   "year": "2022"
  },
  {
-  "key": "80392b265e",
-  "title": "Sôsô no Furîren",
+  "key": "a96779f2e2",
+  "title": "バットマン マスク・オブ・ファンタズム",
   "alts": [
-   "Sôsô no Furîren"
+   "Batman: Mask of the Phantasm"
   ],
   "year": ""
  },
@@ -2291,14 +2288,6 @@
   "year": "2009"
  },
  {
-  "key": "a96779f2e2",
-  "title": "バットマン マスク・オブ・ファンタズム",
-  "alts": [
-   "Batman: Mask of the Phantasm"
-  ],
-  "year": ""
- },
- {
   "key": "5214505e86",
   "title": "ハイキュー!!",
   "alts": [
@@ -2309,28 +2298,28 @@
   "year": 2014
  },
  {
-  "key": "cb5a4585f5",
-  "title": "ドラゴンボール改 (2014)",
+  "key": "06c19eb22f",
+  "title": "ガチアクタ",
   "alts": [
-   "Dragon Ball Z Kai: The Final Chapters"
+   "ガチアクタ"
   ],
-  "year": "2014"
+  "year": 2025
  },
  {
-  "key": "7c9a29a15f",
-  "title": "信者ゼロの女神サマと始める異世界攻略",
+  "key": "05c764ea85",
+  "title": "とある科学の超電磁砲",
   "alts": [
-   "信者ゼロの女神サマと始める異世界攻略"
+   "とある科学の超電磁砲"
   ],
-  "year": "2026"
+  "year": 2009
  },
  {
-  "key": "4deaa1c88c",
-  "title": "僕だけがいない街",
+  "key": "abe759ac7a",
+  "title": "あの日見た花の名前を僕達はまだ知らない。",
   "alts": [
-   "僕だけがいない街"
+   "あの日見た花の名前を僕達はまだ知らない。"
   ],
-  "year": 2016
+  "year": 2011
  },
  {
   "key": "4d76fa22e4",
@@ -2349,10 +2338,14 @@
   "title": "貸した魔力は【リボ払い】で強制徴収",
   "alts": [
    "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-   "Magic Repo Man: Dumped by My Party, I'll Cash In with a Cute Support Fairy to Become the Strongest!",
-   "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-   "貸した魔力は【リボ払い】で強制徴収"
+   "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!"
   ],
+  "year": "2026"
+ },
+ {
+  "key": "6918f2b582",
+  "title": "転生した大聖女は、聖女であることをひた隠す",
+  "alts": [],
   "year": "2026"
  },
  {
@@ -2389,7 +2382,7 @@
   "key": "fa88022374",
   "title": "クレヨンしんちゃん",
   "alts": [
-   "Shin Chan",
+   "Crayon Shin-chan",
    "クレヨンしんちゃん"
   ],
   "year": "1992"
@@ -2399,8 +2392,7 @@
   "title": "ドラえもん",
   "alts": [
    "Doraemon",
-   "ドラえもん",
-   "신 도라에몽"
+   "ドラえもん"
   ],
   "year": "1973"
  },
@@ -2462,7 +2454,7 @@
   "key": "28ed7c7a76",
   "title": "いびってこない義母と義姉",
   "alts": [],
-  "year": "2026"
+  "year": ""
  },
  {
   "key": "871d8f54f1",
@@ -2495,6 +2487,54 @@
   "year": ""
  },
  {
+  "key": "56c1252eef",
+  "title": "ベイブレードバースト",
+  "alts": [
+   "ベイブレードバースト",
+   "베이블레이드 버스트"
+  ],
+  "year": "2016"
+ },
+ {
+  "key": "313b596388",
+  "title": "Poketto monsutâ",
+  "alts": [
+   "Poketto monsutâ",
+   "포켓몬스터: 리코와 로드의 모험"
+  ],
+  "year": ""
+ },
+ {
+  "key": "16fbd39c7d",
+  "title": "トム・ソーヤーの冒険",
+  "alts": [
+   "Las aventuras de Tom Sawyer",
+   "Tom Sawyer'ın Maceraları",
+   "توم سوير",
+   "トム・ソーヤーの冒険",
+   "톰 소여의 모험"
+  ],
+  "year": "1980"
+ },
+ {
+  "key": "152caa0a02",
+  "title": "銀魂",
+  "alts": [
+   "銀魂",
+   "은혼"
+  ],
+  "year": 2006
+ },
+ {
+  "key": "b346e294ca",
+  "title": "回復術士のやり直し",
+  "alts": [
+   "回復術士のやり直し",
+   "회복술사의 재시작"
+  ],
+  "year": ""
+ },
+ {
   "key": "dcddcbd70e",
   "title": "ちいかわ",
   "alts": [
@@ -2504,89 +2544,51 @@
   "year": 2022
  },
  {
-  "key": "16fbd39c7d",
-  "title": "トム・ソーヤーの冒険",
+  "key": "ed39417185",
+  "title": "金田一少年の事件簿",
   "alts": [
-   "The Adventures of Tom Sawyer",
-   "Tom Sawyer",
-   "توم سوير",
-   "トム・ソーヤーの冒険",
-   "톰 소여의 모험"
+   "金田一少年の事件簿",
+   "소년탐정 김전일"
   ],
-  "year": "1980"
+  "year": "1996"
  },
  {
-  "key": "1ced4a5c1c",
-  "title": "新機動戦記ガンダムW",
+  "key": "31f65aadea",
+  "title": "魔法少女まどか☆マギカ",
   "alts": [
-   "新機動戦記ガンダムW",
-   "신기동전기 건담 W"
+   "魔法少女まどか☆マギカ",
+   "마법소녀 마도카☆마기카"
   ],
-  "year": "1995"
+  "year": 2011
  },
  {
-  "key": "4a23d01c9b",
-  "title": "デジモンアドベンチャー",
+  "key": "ef2ad400ac",
+  "title": "コードギアス 反逆のルルーシュ",
   "alts": [
-   "Digimon Adventure",
-   "Dijimon Eodeubencheo"
+   "أمير التمرّد",
+   "コードギアス 反逆のルルーシュ",
+   "코드 기아스: 반역의 를르슈"
   ],
-  "year": "1999"
+  "year": 2006
  },
  {
-  "key": "16fd7eebff",
-  "title": "도굴왕",
+  "key": "78ca311313",
+  "title": "１００％",
   "alts": [
-   "도굴왕"
+   "Mob Psycho 100",
+   "モブサイコ100",
+   "灵能百分百"
   ],
-  "year": ""
+  "year": "1990"
  },
  {
-  "key": "c335f277c1",
-  "title": "君のことが大大大大大好きな100人の彼女",
+  "key": "370a2b0602",
+  "title": "GREAT PRETENDER",
   "alts": [
-   "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo",
-   "너를 너무너무너무너무 좋아하는 100명의 그녀"
+   "GREAT PRETENDER",
+   "欺诈大师"
   ],
-  "year": "2023"
- },
- {
-  "key": "03de9f1aec",
-  "title": "異世界のんびり農家",
-  "alts": [
-   "异世界悠闲农家",
-   "異世界のんびり農家"
-  ],
-  "year": "2023"
- },
- {
-  "key": "26b25cb10a",
-  "title": "約束のネバーランド",
-  "alts": [
-   "約束のネバーランド",
-   "约定的梦幻岛"
-  ],
-  "year": 2019
- },
- {
-  "key": "c45375e73e",
-  "title": "天使のたまご",
-  "alts": [
-   "天使のたまご",
-   "天使之卵"
-  ],
-  "year": "1985"
- },
- {
-  "key": "d2821ffc78",
-  "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
-  "alts": [
-   "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den",
-   "Though I Am an Inept Villainess",
-   "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
-   "我是不才恶女～雏宫蝶鼠互换传～"
-  ],
-  "year": 2026
+  "year": 2020
  },
  {
   "key": "7bf067833e",
@@ -2598,160 +2600,78 @@
   "year": "2025"
  },
  {
-  "key": "419d5b4b13",
-  "title": "天元突破グレンラガン",
+  "key": "c45375e73e",
+  "title": "天使のたまご",
   "alts": [
-   "天元突破グレンラガン",
-   "天元突破：红莲螺岩"
+   "天使のたまご",
+   "天使之卵"
   ],
-  "year": 2007
+  "year": "1985"
  },
  {
-  "key": "31f65aadea",
-  "title": "魔法少女まどか☆マギカ",
+  "key": "9611b6e667",
+  "title": "鴨乃橋ロンの禁断推理",
   "alts": [
-   "魔法少女まどか☆マギカ",
-   "魔法少女小圆"
-  ],
-  "year": 2011
- },
- {
-  "key": "80f57b8daa",
-  "title": "デュラララ!!",
-  "alts": [
-   "デュラララ!!",
-   "无头骑士异闻录"
-  ],
-  "year": 2010
- },
- {
-  "key": "0212155112",
-  "title": "とんがり帽子のアトリエ",
-  "alts": [
-   "Tongari Boushi no Atelier",
-   "Witch Hat Atelier",
-   "とんがり帽子のアトリエ",
-   "尖帽子的魔法工房"
-  ],
-  "year": 2026
- },
- {
-  "key": "f1596bf6b0",
-  "title": "メイドインアビス",
-  "alts": [
-   "Made in Abyss",
-   "メイドインアビス"
-  ],
-  "year": 2017
- },
- {
-  "key": "73a5efcc8f",
-  "title": "春夏秋冬代行者 春の舞",
-  "alts": [
-   "Agents of the Four Seasons Dance of Spring",
-   "Agents of the Four Seasons: Dance of Spring",
-   "Shunkashuutou Daikousha: Haru no Mai",
-   "春夏秋冬代行者 春の舞"
-  ],
-  "year": "2026"
- },
- {
-  "key": "6d85a15f8d",
-  "title": "ぬきたし the Animation",
-  "alts": [
-   "Nukitashi: The Animation",
-   "ぬきたし the Animation"
-  ],
-  "year": ""
- },
- {
-  "key": "74505838a3",
-  "title": "帰還者の魔法は特別です",
-  "alts": [
-   "A Returner's Magic Should Be Special",
-   "帰還者の魔法は特別です"
+   "Ron Kamonohashi's Forbidden Deductions",
+   "鴨乃橋ロンの禁断推理"
   ],
   "year": "2023"
  },
  {
-  "key": "3169ff497d",
-  "title": "うちの弟どもがすみません",
+  "key": "6d85a15f8d",
+  "title": "ぬきたし THE ANIMATION",
   "alts": [
-   "Please Excuse My Younger Brothers",
-   "うちの弟どもがすみません"
+   "Nukitashi: The Animation",
+   "ぬきたし THE ANIMATION"
   ],
   "year": ""
  },
  {
-  "key": "579689b616",
-  "title": "終末のハーレム",
+  "key": "782567b8e0",
+  "title": "ぐらんぶる",
   "alts": [
-   "World's End Harem",
-   "終末のハーレム"
+   "Grand Blue Dreaming",
+   "ぐらんぶる"
   ],
-  "year": ""
+  "year": 2018
  },
  {
-  "key": "2623cb31cb",
-  "title": "Sono bisuku dôru wa koi o suru",
+  "key": "4a23d01c9b",
+  "title": "デジモンアドベンチャー",
   "alts": [
-   "Sono bisuku dôru wa koi o suru"
+   "Digimon",
+   "Digimon: Digital Monsters",
+   "デジモンアドベンチャー"
   ],
-  "year": ""
+  "year": "1999"
  },
  {
-  "key": "2ec2dc6a7d",
-  "title": "弱虫ペダル",
+  "key": "100ea9786c",
+  "title": "東京喰種 トーキョーグール",
   "alts": [
-   "Yowamushi Pedal",
-   "弱虫ペダル"
-  ],
-  "year": "2013"
- },
- {
-  "key": "89a86b3b06",
-  "title": "神様はじめました◎",
-  "alts": [
-   "Kamisama Kiss",
-   "神様はじめました"
-  ],
-  "year": 2015
- },
- {
-  "key": "f04bfd3f2d",
-  "title": "NANA-ナナ-",
-  "alts": [
-   "NANA",
-   "Nana"
-  ],
-  "year": 2006
- },
- {
-  "key": "cf7009048d",
-  "title": "BORUTO-ボルト- NARUTO NEXT GENERATIONS",
-  "alts": [
-   "BORUTO-ボルト- NARUTO NEXT GENERATIONS",
-   "Boruto: Naruto Next Generations"
-  ],
-  "year": 2017
- },
- {
-  "key": "2cacaf22a3",
-  "title": "七つの大罪",
-  "alts": [
-   "Nanatsu no Taizai (Los Siete Pecados Capitales)",
-   "Nanatsu no taizai"
+   "Tokyo Ghoul",
+   "東京喰種トーキョーグール"
   ],
   "year": 2014
  },
  {
-  "key": "a9ae784912",
-  "title": "映画ドラえもん 新・のび太の海底鬼岩城",
+  "key": "d2821ffc78",
+  "title": "ふつつかな悪女ではございますが ~雛宮蝶鼠とりかえ伝~",
   "alts": [
-   "Doraemon the Movie: New Nobita and the Castle of the Undersea Devil",
-   "映画ドラえもん 新・のび太の海底鬼岩城"
+   "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den",
+   "Though I Am an Inept Villainess",
+   "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～"
   ],
-  "year": ""
+  "year": 2026
+ },
+ {
+  "key": "6f34e180a0",
+  "title": "ダイヤのA",
+  "alts": [
+   "Ace of the Diamond",
+   "ダイヤのA"
+  ],
+  "year": "2013"
  },
  {
   "key": "56ffbe9c04",
@@ -2763,75 +2683,58 @@
   "year": 2022
  },
  {
-  "key": "055c63716a",
-  "title": "ようこそ実力至上主義の教室へ",
+  "key": "ef2f1339b2",
+  "title": "FAIRY TAIL",
   "alts": [
-   "Classroom of the Elite",
-   "ようこそ実力至上主義の教室へ"
+   "FAIRY TAIL",
+   "Fairy Tail"
   ],
-  "year": 2017
+  "year": 2009
  },
  {
-  "key": "5a21b16380",
-  "title": "爆転シュート　ベイブレード",
+  "key": "b1958380df",
+  "title": "食戟のソーマ",
   "alts": [
-   "Beyblade",
-   "爆転シュートベイブレード"
+   "Food Wars! Shokugeki no Soma",
+   "食戟のソーマ"
   ],
-  "year": "2001"
+  "year": 2015
  },
  {
-  "key": "bcaac9214a",
-  "title": "Mad Monster Party?",
+  "key": "c4daa9e702",
+  "title": "おーばーふろぉ",
   "alts": [
-   "Mad Monster Party?"
+   "Overflow",
+   "おーばーふろぉ"
   ],
   "year": ""
  },
  {
-  "key": "1d65a994a3",
-  "title": "スクービー・ドゥーの魔女の幽霊",
+  "key": "f9d29c4efa",
+  "title": "ラーマヤーナ ラーマ王子伝説",
   "alts": [
-   "Scooby-Doo! and the Witch's Ghost"
+   "Ramayana: The Legend of Prince Rama"
   ],
-  "year": ""
+  "year": "1992"
  },
  {
-  "key": "96eea1fa04",
-  "title": "AKIRA",
+  "key": "a6d6c3a4dd",
+  "title": "美少女戦士セーラームーン",
   "alts": [
-   "AKIRA",
-   "Akira"
+   "Ay Savaşçısı",
+   "Sailor Moon",
+   "美少女戦士セーラームーン"
   ],
-  "year": 1988
+  "year": "1992"
  },
  {
-  "key": "4399a6b810",
-  "title": "PERFECT BLUE",
+  "key": "2cacaf22a3",
+  "title": "七つの大罪",
   "alts": [
-   "PERFECT BLUE",
-   "Perfect Blue"
+   "Nanatsu no Taizai (Los Siete Pecados Capitales)",
+   "Nanatsu no taizai"
   ],
-  "year": 1998
- },
- {
-  "key": "a9a82a2ce0",
-  "title": "GHOST IN THE SHELL / 攻殻機動隊",
-  "alts": [
-   "GHOST IN THE SHELL",
-   "GHOST IN THE SHELL / 攻殻機動隊",
-   "Ghost in the Shell"
-  ],
-  "year": 1995
- },
- {
-  "key": "31cdc3e4d6",
-  "title": "攻殻機動隊 STAND ALONE COMPLEX",
-  "alts": [
-   "Ghost in the Shell: Stand Alone Complex",
-   "攻殻機動隊 STAND ALONE COMPLEX"
-  ],
-  "year": 2002
+  "year": 2014
  },
  {
   "key": "1a270688d7",
@@ -2845,6 +2748,33 @@
   "year": "1986"
  },
  {
+  "key": "f04bfd3f2d",
+  "title": "NANA-ナナ-",
+  "alts": [
+   "NANA",
+   "Nana"
+  ],
+  "year": 2006
+ },
+ {
+  "key": "4399a6b810",
+  "title": "PERFECT BLUE",
+  "alts": [
+   "PERFECT BLUE",
+   "Perfect Blue"
+  ],
+  "year": 1998
+ },
+ {
+  "key": "96eea1fa04",
+  "title": "AKIRA",
+  "alts": [
+   "AKIRA",
+   "Akira"
+  ],
+  "year": 1988
+ },
+ {
   "key": "fad269890a",
   "title": "となりのトトロ",
   "alts": [
@@ -2854,32 +2784,39 @@
   "year": 1988
  },
  {
-  "key": "caf439a976",
-  "title": "棺姫のチャイカ",
+  "key": "976aee8152",
+  "title": "ゴブリンスレイヤー",
   "alts": [
-   "Chaika - Die Sargprinzessin",
-   "棺姫のチャイカ"
+   "Goblin Slayer",
+   "ゴブリンスレイヤー"
   ],
-  "year": "2014"
+  "year": 2018
  },
  {
-  "key": "698ec539d5",
-  "title": "愛の若草物語",
+  "key": "fc32b574d6",
+  "title": "無職の英雄 別にスキルなんか要らなかったんだが",
   "alts": [
-   "Tales of Little Women",
-   "نساء صغيرات",
-   "愛の若草物語"
+   "Der Held ohne Klasse: Der Aufstieg eines Talentlosen",
+   "無職の英雄 別にスキルなんか要らなかったんだが"
   ],
-  "year": "1987"
+  "year": "2025"
  },
  {
-  "key": "6ac7a781ae",
-  "title": "８６―エイティシックス―",
+  "key": "e3afa00a96",
+  "title": "Starship Troopers: Invasion",
   "alts": [
-   "86",
-   "８６―エイティシックス―"
+   "Starship Troopers: Invasion"
   ],
   "year": ""
+ },
+ {
+  "key": "a9a82a2ce0",
+  "title": "GHOST IN THE SHELL / 攻殻機動隊",
+  "alts": [
+   "GHOST IN THE SHELL / 攻殻機動隊",
+   "Ghost in the Shell"
+  ],
+  "year": 1995
  },
  {
   "key": "e7990e91e8",
@@ -2891,31 +2828,13 @@
   "year": "1983"
  },
  {
-  "key": "0fc9bd4e38",
-  "title": "BLACK TORCH",
+  "key": "d35069b36a",
+  "title": "家族ロビンソン漂流記 ふしぎな島のフローネ",
   "alts": [
-   "BLACK TORCH",
-   "Black Torch"
+   "فلونة",
+   "家族ロビンソン漂流記 ふしぎな島のフローネ"
   ],
-  "year": "2026"
- },
- {
-  "key": "ef2ad400ac",
-  "title": "コードギアス 反逆のルルーシュ",
-  "alts": [
-   "أمير التمرّد",
-   "コードギアス 反逆のルルーシュ"
-  ],
-  "year": 2006
- },
- {
-  "key": "e7b3398217",
-  "title": "幼女戦記",
-  "alts": [
-   "يوجو سنكاي: ملحمة تانيا",
-   "幼女戦記"
-  ],
-  "year": 2017
+  "year": "1981"
  },
  {
   "key": "5e84996d9d",
@@ -2931,15 +2850,6 @@
   "alts": [
    "Reincarnated as a Sword Season 2",
    "Tensei Shitara Ken Deshita 2nd Season"
-  ],
-  "year": "2026"
- },
- {
-  "key": "8a6520c409",
-  "title": "テムパル～アイテムの力～",
-  "alts": [
-   "Overgeared",
-   "Tempal: Item no Chikara"
   ],
   "year": "2026"
  },
@@ -2970,6 +2880,15 @@
   "year": "2026"
  },
  {
+  "key": "624903e5af",
+  "title": "帰還者の魔法は特別です 第2期",
+  "alts": [
+   "A Returner's Magic Should be Special Season 2",
+   "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+  ],
+  "year": "2026"
+ },
+ {
   "key": "dd5057c322",
   "title": "青春ブタ野郎はディアフレンドの夢を見ない",
   "alts": [
@@ -2979,11 +2898,11 @@
   "year": 2026
  },
  {
-  "key": "624903e5af",
-  "title": "帰還者の魔法は特別です 第2期",
+  "key": "9281d5cc17",
+  "title": "凶乱令嬢ニア・リストン",
   "alts": [
-   "A Returner's Magic Should be Special Season 2",
-   "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+   "Kyouran Reijou Nia Liston",
+   "Nia Liston: The Merciless Maiden"
   ],
   "year": "2026"
  },
@@ -2997,29 +2916,20 @@
   "year": "2026"
  },
  {
-  "key": "6263da22fe",
-  "title": "転生貴族、鑑定スキルで成り上がる 第3期",
-  "alts": [
-   "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-   "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season"
-  ],
-  "year": "2026"
- },
- {
-  "key": "9281d5cc17",
-  "title": "凶乱令嬢ニア・リストン",
-  "alts": [
-   "Kyouran Reijou Nia Liston",
-   "Nia Liston: The Merciless Maiden"
-  ],
-  "year": "2026"
- },
- {
   "key": "3dc47a369f",
   "title": "ダークサモナーとデキている",
   "alts": [
    "Dark Summoner to Dekiteiru",
    "I'm Dating a Dark Summoner"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "6263da22fe",
+  "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+  "alts": [
+   "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+   "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season"
   ],
   "year": "2026"
  },
@@ -3030,24 +2940,7 @@
    "Aoashi 2nd Season",
    "Aoashi Season 2"
   ],
-  "year": "2026"
- },
- {
-  "key": "a977c53c3b",
-  "title": "探偵はもう、死んでいる。Season2",
-  "alts": [
-   "Tantei wa mou, Shindeiru. Season 2",
-   "The Detective Is Already Dead Season 2"
-  ],
-  "year": "2026"
- },
- {
-  "key": "77c3cad5c3",
-  "title": "フールナイト",
-  "alts": [
-   "Fool Night"
-  ],
-  "year": "2026"
+  "year": 2026
  },
  {
   "key": "de6c71ab0a",
@@ -3055,6 +2948,15 @@
   "alts": [
    "Magical Explorer",
    "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "a977c53c3b",
+  "title": "探偵はもう、死んでいる。Season2",
+  "alts": [
+   "Tantei wa Mou, Shindeiru. Season 2",
+   "The Detective Is Already Dead Season 2"
   ],
   "year": "2026"
  },
@@ -3068,22 +2970,31 @@
   "year": "2026"
  },
  {
-  "key": "8cd2faaade",
-  "title": "PSYREN -サイレン-",
-  "alts": [
-   "PSYREN",
-   "PSYЯEN"
-  ],
-  "year": "2026"
- },
- {
   "key": "dadd6d1239",
   "title": "幼女戦記Ⅱ",
   "alts": [
    "Saga of Tanya the Evil Season 2",
    "Youjo Senki II"
   ],
+  "year": 2026
+ },
+ {
+  "key": "4909554d1f",
+  "title": "ヤニねこ",
+  "alts": [
+   "Chainsmoker Cat",
+   "Yani Neko"
+  ],
   "year": "2026"
+ },
+ {
+  "key": "b453c3ffbb",
+  "title": "正反対な君と僕 第2期",
+  "alts": [
+   "Seihantai na Kimi to Boku 2nd Season",
+   "You and I Are Polar Opposites Season 2"
+  ],
+  "year": 2026
  },
  {
   "key": "795d956f2f",
@@ -3113,15 +3024,6 @@
   "year": "2026"
  },
  {
-  "key": "1c7e6f87af",
-  "title": "攻殻機動隊 THE GHOST IN THE SHELL",
-  "alts": [
-   "Koukaku Kidoutai: THE GHOST IN THE SHELL",
-   "THE GHOST IN THE SHELL"
-  ],
-  "year": "2026"
- },
- {
   "key": "ed85a57cc6",
   "title": "透明な夜に駆ける君と、目に見えない恋をした。",
   "alts": [
@@ -3129,6 +3031,24 @@
    "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita."
   ],
   "year": 2026
+ },
+ {
+  "key": "fde199be9d",
+  "title": "落第賢者の学院無双～二度目の転生、Sランクチート魔術師冒険録～",
+  "alts": [
+   "From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage",
+   "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "1c7e6f87af",
+  "title": "攻殻機動隊 THE GHOST IN THE SHELL",
+  "alts": [
+   "Koukaku Kidoutai: THE GHOST IN THE SHELL",
+   "THE GHOST IN THE SHELL"
+  ],
+  "year": "2026"
  },
  {
   "key": "aca9290de7",
@@ -3221,20 +3141,20 @@
   "year": "2026"
  },
  {
-  "key": "53841d86e4",
-  "title": "ここは俺に任せて先に行けと言ってから１０年がたったら伝説になっていた。",
-  "alts": [
-   "I Became a Legend After My 10 Year-Long Last Stand",
-   "Koko wa Ore ni Makasete Saki ni Ike to Ittekara 10-nen ga Tattara Densetsu ni Natteita."
-  ],
-  "year": "2026"
- },
- {
   "key": "e5196c841f",
   "title": "乙女怪獣キャラメリゼ",
   "alts": [
    "KAIJU GIRL CARAMELISE",
    "Otome Kaijuu Caraméliser"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "53841d86e4",
+  "title": "ここは俺に任せて先に行けと言ってから１０年がたったら伝説になっていた。",
+  "alts": [
+   "I Became a Legend After My 10 Year-Long Last Stand",
+   "Koko wa Ore ni Makasete Saki ni Ike to Ittekara 10-nen ga Tattara Densetsu ni Natteita."
   ],
   "year": "2026"
  },
@@ -3319,20 +3239,20 @@
   "year": "2026"
  },
  {
-  "key": "f8a2a10626",
-  "title": "魔都精兵のスレイブ2",
-  "alts": [
-   "Chained Soldier Season 2",
-   "Mato Seihei no Slave 2"
-  ],
-  "year": "2026"
- },
- {
   "key": "b156036dd8",
   "title": "真夜中ハートチューン",
   "alts": [
    "Mayonaka Heart Tune",
    "Tune In to the Midnight Heart"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "f8a2a10626",
+  "title": "魔都精兵のスレイブ2",
+  "alts": [
+   "Chained Soldier Season 2",
+   "Mato Seihei no Slave 2"
   ],
   "year": "2026"
  },
@@ -3355,20 +3275,20 @@
   "year": "2026"
  },
  {
-  "key": "83d61e9ccd",
-  "title": "劇場版 転生したらスライムだった件 蒼海の涙編",
-  "alts": [
-   "Tensei Shitara Slime Datta Ken: Soukai no Namida-hen",
-   "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea"
-  ],
-  "year": "2026"
- },
- {
   "key": "e32a2d9fe0",
   "title": "多聞くん今どっち！？",
   "alts": [
    "Tamon's B-Side",
    "Tamon-kun Ima Docchi!?"
+  ],
+  "year": "2026"
+ },
+ {
+  "key": "83d61e9ccd",
+  "title": "劇場版 転生したらスライムだった件 蒼海の涙編",
+  "alts": [
+   "Tensei Shitara Slime Datta Ken: Soukai no Namida-hen",
+   "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea"
   ],
   "year": "2026"
  },
@@ -3469,6 +3389,15 @@
    "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!"
   ],
   "year": "2026"
+ },
+ {
+  "key": "0212155112",
+  "title": "とんがり帽子のアトリエ",
+  "alts": [
+   "Tongari Boushi no Atelier",
+   "Witch Hat Atelier"
+  ],
+  "year": 2026
  },
  {
   "key": "5cb120c6bf",
@@ -3596,6 +3525,15 @@
   "year": "2026"
  },
  {
+  "key": "73a5efcc8f",
+  "title": "春夏秋冬代行者 春の舞",
+  "alts": [
+   "Agents of the Four Seasons: Dance of Spring",
+   "Shunkashuutou Daikousha: Haru no Mai"
+  ],
+  "year": "2026"
+ },
+ {
   "key": "b2ea4742bc",
   "title": "ドロヘドロ Season 2",
   "alts": [
@@ -3630,6 +3568,15 @@
   "year": "2026"
  },
  {
+  "key": "248ada862b",
+  "title": "僕のヒーローアカデミア No. 170+1 「More」",
+  "alts": [
+   "Boku no Hero Academia No. 170+1: More",
+   "My Hero Academia More"
+  ],
+  "year": 2026
+ },
+ {
   "key": "23ae06640a",
   "title": "NEEDY GIRL OVERDOSE",
   "alts": [
@@ -3644,15 +3591,6 @@
    "Akane-banashi"
   ],
   "year": "2026"
- },
- {
-  "key": "248ada862b",
-  "title": "僕のヒーローアカデミア No. 170+1 「More」",
-  "alts": [
-   "Boku no Hero Academia No. 170+1: More",
-   "My Hero Academia More"
-  ],
-  "year": 2026
  },
  {
   "key": "cd0b2da1bb",

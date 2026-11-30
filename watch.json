@@ -82,12 +82,16 @@
   "jw_year": 2016
  },
  "541351182e": {
-  "date": "2026-10-12",
+  "date": "2026-12-01",
   "flatrate": [
    "Prime Video"
   ],
   "free": [],
   "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.d7530880-bb5e-4a08-be79-6a2cece2e6af"
+  },
   "jw_title": "劇場版 チェンソーマン レゼ篇",
   "jw_year": 2025
  },
@@ -4644,21 +4648,31 @@
   "jw_year": 2026
  },
  "f80077a7f9": {
-  "date": "2026-10-12",
+  "date": "2026-12-01",
   "flatrate": [
    "Netflix",
    "Disney+",
    "Hulu",
    "FOD",
+   "Prime Video",
    "U-NEXT",
    "Prime Video チャンネル"
   ],
-  "free": [
-   "Prime Video"
-  ],
+  "free": [],
   "rent_buy": [
    "Amazon"
   ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/70302573",
+   "Disney+": "https://www.disneyplus.com/browse/entity-a6ec5ad2-0cdf-4012-bcd8-06188bf3217a",
+   "Hulu": "https://www.hulu.jp/watch/100023696",
+   "FOD": "https://fod.fujitv.co.jp/title/5769/5769110001/",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.58cd2dd5-4857-46b4-9c74-d4c84bfdab6c",
+   "U-NEXT": "https://video.unext.jp/episode/SID0011356/ED00066720",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.866a1833-d739-491b-be6d-42582578afad",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.58cd2dd5-4857-46b4-9c74-d4c84bfdab6c"
+  },
   "jw_title": "ソードアート・オンライン",
   "jw_year": 2012
  },
@@ -5633,7 +5647,7 @@
   "jw_year": 2020
  },
  "9d3008f90f": {
-  "date": "2026-10-12",
+  "date": "2026-12-01",
   "flatrate": [
    "Netflix",
    "U-NEXT",
@@ -5645,6 +5659,14 @@
   "rent_buy": [
    "Amazon"
   ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/80003477",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.72cb78ce-6156-4e22-9249-9937c217cfff",
+   "U-NEXT": "https://video.unext.jp/episode/SID0011113/ED00056538",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8ae55048-caa2-4802-8750-c0253ee7109e",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8ae55048-caa2-4802-8750-c0253ee7109e"
+  },
   "jw_title": "けいおん!",
   "jw_year": 2009
  },
@@ -5949,7 +5971,7 @@
   "jw_year": 2013
  },
  "b1958380df": {
-  "date": "2026-10-12",
+  "date": "2026-12-01",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -5962,6 +5984,15 @@
   "rent_buy": [
    "Amazon"
   ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/80182054",
+   "Hulu": "https://www.hulu.jp/watch/100002975",
+   "FOD": "https://fod.fujitv.co.jp/title/5523/5523110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2fe01fc3-21da-4732-9404-bc189a143fec",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4ea9f511-4450-11eb-d7dd-17722d60a97a",
+   "U-NEXT": "https://video.unext.jp/episode/SID0031011/ED00170980"
+  },
   "jw_title": "食戟のソーマ",
   "jw_year": 2015
  },
@@ -6269,7 +6300,7 @@
   "jw_year": 1995
  },
  "d35069b36a": {
-  "date": "2026-10-12",
+  "date": "2026-12-01",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル",
@@ -6277,6 +6308,12 @@
   ],
   "free": [],
   "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "U-NEXT": "https://video.unext.jp/episode/SID0002522/ED00008960",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.387f7747-e306-47d5-93f9-4ab3a2cf6c74",
+   "FOD": "https://fod.fujitv.co.jp/title/5450/5450110001/"
+  },
   "jw_title": "家族ロビンソン漂流記 ふしぎな島のフローネ",
   "jw_year": 1981
  },
@@ -6997,7 +7034,7 @@
   "jw_year": 2026
  },
  "fde199be9d": {
-  "date": "2026-10-13",
+  "date": "2026-12-01",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7011,6 +7048,15 @@
    "Amazon"
   ],
   "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/83006415",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.67ccf362-d3d2-4aaa-930e-9425b89ed04b",
+   "Hulu": "https://www.hulu.jp/watch/100266640",
+   "U-NEXT": "https://video.unext.jp/episode/SID0305814/ED00824657",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.67ccf362-d3d2-4aaa-930e-9425b89ed04b",
+   "FOD": "https://fod.fujitv.co.jp/title/71ck/71ck110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1b3521a4-9c38-429d-8e15-f6ef385fdf33"
+  },
   "jw_title": "落第賢者の学院無双 ～二度目の転生、Ｓランクチート魔術師冒険録～",
   "jw_year": 2026
  },
@@ -10097,5 +10143,728 @@
   "rent_buy": [],
   "series_tried": true,
   "urls": {}
+ },
+ "f9daff23bc": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video",
+   "Hulu",
+   "Prime Video チャンネル",
+   "FOD",
+   "U-NEXT"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.ff34ca42-77bd-4e40-a108-a1bb562965e4",
+   "Hulu": "https://www.hulu.jp/watch/100170449",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.85d98ccb-1a90-43c9-917c-e4f2070cfe10",
+   "FOD": "https://fod.fujitv.co.jp/title/70lq/70lq110002/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.517fc711-bc68-4dbe-9920-eeac952554a2",
+   "U-NEXT": "https://video.unext.jp/episode/SID0251559/ED00753330"
+  },
+  "jw_title": "魔都精兵のスレイブ",
+  "jw_year": 2024
+ },
+ "342b649a31": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/80005874",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.5bc7227c-9307-4a74-84c2-b7865af892a4",
+   "Hulu": "https://www.hulu.jp/watch/100101856",
+   "U-NEXT": "https://video.unext.jp/episode/SID0013069/ED00095438",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.5bc7227c-9307-4a74-84c2-b7865af892a4",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.5bc7227c-9307-4a74-84c2-b7865af892a4"
+  },
+  "jw_title": "STEINS;GATE",
+  "jw_year": 2011
+ },
+ "c72a1e859c": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [
+   "Prime Video"
+  ],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3e3e2c5e-6d08-4122-8258-00cb201f1d12",
+   "U-NEXT": "https://video.unext.jp/episode/SID0013152/ED00053779",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3e3e2c5e-6d08-4122-8258-00cb201f1d12",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3e3e2c5e-6d08-4122-8258-00cb201f1d12"
+  },
+  "jw_title": "装甲騎兵ボトムズ",
+  "jw_year": 1983
+ },
+ "9e72ece437": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.80ddeb80-05f6-4985-aa6c-6b9790cc365d",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.80ddeb80-05f6-4985-aa6c-6b9790cc365d",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.80ddeb80-05f6-4985-aa6c-6b9790cc365d"
+  },
+  "jw_title": "Battle Spirits [Re] 絶界の空",
+  "jw_year": 2026
+ },
+ "4963fcbca8": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "U-NEXT": "https://video.unext.jp/episode/SID0002434/ED00006815",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.b314671b-ee05-4adb-9a39-124941956988",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.b314671b-ee05-4adb-9a39-124941956988"
+  },
+  "jw_title": "あしたのジョー",
+  "jw_year": 1970
+ },
+ "6b2e68d41f": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Disney+",
+   "Prime Video チャンネル",
+   "FOD",
+   "Hulu",
+   "U-NEXT"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/80193178",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.c5f61f6f-14d0-4f3d-af71-c0a5e1bcf75b",
+   "Disney+": "https://www.disneyplus.com/browse/entity-40d3aba2-35f5-4abf-8a55-bc13cd2bdc88",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.6d285cfa-1c25-4c86-94f3-a2c2d03175ed",
+   "FOD": "https://fod.fujitv.co.jp/title/5560/5560110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.c5f61f6f-14d0-4f3d-af71-c0a5e1bcf75b",
+   "Hulu": "https://www.hulu.jp/watch/100004378",
+   "U-NEXT": "https://video.unext.jp/episode/SID0030221/ED00165699"
+  },
+  "series": "ようこそ実力至上主義の教室へ",
+  "jw_title": "ようこそ実力至上主義の教室へ",
+  "jw_year": 2017
+ },
+ "0d267e4996": {
+  "date": "2026-12-01",
+  "flatrate": [],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {}
+ },
+ "2f46d8cb15": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video",
+   "Disney+",
+   "Prime Video チャンネル",
+   "Hulu",
+   "Netflix",
+   "U-NEXT",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
+   "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
+   "Netflix": "https://www.netflix.com/title/81278456",
+   "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
+   "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2"
+  },
+  "jw_title": "呪術廻戦",
+  "jw_year": 2020
+ },
+ "e5c207227c": {
+  "date": "2026-12-01",
+  "flatrate": [],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {}
+ },
+ "9a3a5e77ab": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video",
+   "Disney+",
+   "Prime Video チャンネル",
+   "Hulu",
+   "Netflix",
+   "U-NEXT",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
+   "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
+   "Netflix": "https://www.netflix.com/title/81278456",
+   "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
+   "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2"
+  },
+  "series": "呪術廻戦",
+  "jw_title": "呪術廻戦",
+  "jw_year": 2020
+ },
+ "98c703e196": {
+  "date": "2026-12-01",
+  "flatrate": [],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {},
+  "jw_title": "ブレードランナー：ブラックロータス",
+  "jw_year": 2021
+ },
+ "48e95ab36c": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Hulu",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "FOD",
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Hulu": "https://www.hulu.jp/watch/100162149",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f0dc5f4-7073-4207-930f-935b5d393e76",
+   "FOD": "https://fod.fujitv.co.jp/title/11jd/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f0dc5f4-7073-4207-930f-935b5d393e76"
+  },
+  "jw_title": "劇場版 天元突破グレンラガン 螺巌篇",
+  "jw_year": 2009
+ },
+ "d8118699d8": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/83137790",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3670c4fc-29cd-4000-9845-d40666b9355c",
+   "Hulu": "https://www.hulu.jp/watch/100276362",
+   "U-NEXT": "https://video.unext.jp/episode/SID0316395/ED00851494",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3670c4fc-29cd-4000-9845-d40666b9355c",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3670c4fc-29cd-4000-9845-d40666b9355c"
+  },
+  "jw_title": "パンどろぼう",
+  "jw_year": 2026
+ },
+ "de28afde0f": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.ecd9cd5f-7635-438a-9c8d-73e2ae8d9739"
+  },
+  "jw_title": "デモンズ・クレスト",
+  "jw_year": 2026
+ },
+ "8e7ab45214": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.65be91c3-d018-4355-804b-81d6c43d93c7",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e75fa249-0342-4073-aebd-dffe97f25e64",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.65be91c3-d018-4355-804b-81d6c43d93c7"
+  },
+  "jw_title": "戦闘妖精雪風",
+  "jw_year": 2002
+ },
+ "31875dd152": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Disney+",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Disney+": "https://www.disneyplus.com/browse/entity-0f26256f-9975-4153-9399-c7be4a2041f7",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a100b7fa-2d7a-497a-a0bb-3581a81d904d"
+  },
+  "jw_title": "ミラキュラス レディバグ＆シャノワール",
+  "jw_year": 2015
+ },
+ "1fa61d3ed2": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Disney+"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Disney+": "https://www.disneyplus.com/browse/entity-1798d2b0-6786-443b-86ea-a68c4c0fb8b3"
+  },
+  "jw_title": "トロン: アップライジング",
+  "jw_year": 2012
+ },
+ "2ab320e1ce": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Disney+",
+   "Hulu",
+   "Prime Video チャンネル",
+   "U-NEXT",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/81569754",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.c057a0df-bb21-4080-a308-c6faeecac19c",
+   "Disney+": "https://www.disneyplus.com/browse/entity-2f6d138f-90f5-445e-a5d4-0484ef5b5b40",
+   "Hulu": "https://www.hulu.jp/watch/100100210",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.c057a0df-bb21-4080-a308-c6faeecac19c",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.36058446-0356-44ff-8d6b-1ffe05f22de3",
+   "U-NEXT": "https://video.unext.jp/episode/SID0063366/ED00351443",
+   "FOD": "https://fod.fujitv.co.jp/title/5i76/5i76130001/"
+  },
+  "jw_title": "その着せ替え人形は恋をする",
+  "jw_year": 2022
+ },
+ "a6fe9a6bf5": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "U-NEXT"
+  ],
+  "free": [],
+  "rent_buy": [
+   "FOD",
+   "Amazon",
+   "Apple TV"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/81088173",
+   "U-NEXT": "https://video.unext.jp/title/SID0047253",
+   "FOD": "https://fod.fujitv.co.jp/title/b438/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.66b6a295-4bcb-14a1-2fbf-d466fd3ef947",
+   "Apple TV": "https://tv.apple.com/jp/movie/%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%98%E3%82%A4%E3%83%92%E3%83%BC/umc.cmc.6jrpb1ce9hpllxklhnomuiipz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1502175309"
+  },
+  "jw_title": "スノーベイビー",
+  "jw_year": 2019
+ },
+ "05c764ea85": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [
+   "Prime Video"
+  ],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/70308190",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.de1e6711-21c7-46fd-9b9f-9bd7a1bb1d12",
+   "Hulu": "https://www.hulu.jp/watch/100105174",
+   "U-NEXT": "https://video.unext.jp/episode/SID0045117/ED00264280",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.de1e6711-21c7-46fd-9b9f-9bd7a1bb1d12",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.02bce14d-e9dd-4322-9369-c5196538472f"
+  },
+  "jw_title": "とある科学の超電磁砲",
+  "jw_year": 2009
+ },
+ "abe759ac7a": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Hulu": "https://www.hulu.jp/watch/100151574",
+   "U-NEXT": "https://video.unext.jp/episode/SID0002144/ED00000233",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.819a89f2-6802-4666-90a2-93640b0fdbcf",
+   "FOD": "https://fod.fujitv.co.jp/title/4715/4715110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.819a89f2-6802-4666-90a2-93640b0fdbcf"
+  },
+  "jw_title": "あの日見た花の名前を僕達はまだ知らない。",
+  "jw_year": 2011
+ },
+ "56c1252eef": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.ea44a9ac-1281-4418-95e5-815bc3429cde"
+  },
+  "jw_title": "ベイブレードバースト",
+  "jw_year": 2016
+ },
+ "313b596388": {
+  "date": "2026-12-01",
+  "flatrate": [],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {},
+  "jw_title": "ポケモンモンスター",
+  "jw_year": 1997
+ },
+ "152caa0a02": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Prime Video チャンネル",
+   "Hulu",
+   "Disney+",
+   "U-NEXT"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/82147615",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
+   "Hulu": "https://www.hulu.jp/watch/60541354",
+   "Disney+": "https://www.disneyplus.com/browse/entity-a429b5ca-e1f9-4cd5-b170-7c75429edc14",
+   "U-NEXT": "https://video.unext.jp/episode/SID0013600/ED00060198"
+  },
+  "jw_title": "銀魂",
+  "jw_year": 2006
+ },
+ "b346e294ca": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Hulu": "https://www.hulu.jp/watch/100073586",
+   "U-NEXT": "https://video.unext.jp/episode/SID0053833/ED00303982",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.34d6b7ae-08db-445b-9eb5-b520a6b176fc",
+   "FOD": "https://fod.fujitv.co.jp/title/5g29/5g29130001/"
+  },
+  "jw_title": "回復術士のやり直し",
+  "jw_year": 2021
+ },
+ "ed39417185": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "FOD",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "FOD": "https://fod.fujitv.co.jp/title/5j60/5j60110001/",
+   "Hulu": "https://www.hulu.jp/watch/100108485",
+   "U-NEXT": "https://video.unext.jp/episode/SID0011081/ED00064633",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.dfb9f810-de07-468b-b289-a7b8bb2144f4"
+  },
+  "jw_title": "金田一少年の事件簿",
+  "jw_year": 1997
+ },
+ "78ca311313": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "FOD",
+   "Hulu"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/80179798",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.66c3ac06-d6ba-42fd-9ac5-1a3807bb6420",
+   "FOD": "https://fod.fujitv.co.jp/title/5522/5522110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7475973b-6882-4740-8b3a-4dfb9327ff4a",
+   "Hulu": "https://www.hulu.jp/watch/100166003"
+  },
+  "jw_title": "モブサイコ100",
+  "jw_year": 2016
+ },
+ "370a2b0602": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/81220435",
+   "Hulu": "https://www.hulu.jp/watch/100213627",
+   "U-NEXT": "https://video.unext.jp/episode/SID0049159/ED00313155",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1922f69e-55a4-4be4-9b95-9e9b4e2b0a4f",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.0fd1eb34-4426-4ec5-a7ad-5565128c5fa9"
+  },
+  "jw_title": "GREAT PRETENDER",
+  "jw_year": 2020
+ },
+ "9611b6e667": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Prime Video チャンネル",
+   "Netflix",
+   "Hulu",
+   "U-NEXT"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1616001f-ec96-4a0e-a41b-d36313250f2c",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.bc8a717f-7188-4a4d-8263-5253566e744c",
+   "Netflix": "https://www.netflix.com/title/81726765",
+   "Hulu": "https://www.hulu.jp/watch/100160813",
+   "U-NEXT": "https://video.unext.jp/episode/SID0091729/ED00480439"
+  },
+  "jw_title": "鴨乃橋ロンの禁断推理",
+  "jw_year": 2023
+ },
+ "100ea9786c": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "FOD",
+   "Netflix",
+   "Prime Video チャンネル",
+   "Hulu",
+   "U-NEXT"
+  ],
+  "free": [
+   "Prime Video"
+  ],
+  "rent_buy": [
+   "Amazon"
+  ],
+  "series_tried": true,
+  "urls": {
+   "FOD": "https://fod.fujitv.co.jp/title/5603/5603120001/",
+   "Netflix": "https://www.netflix.com/title/80023687",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3e9bccf5-9487-42b0-a268-69d5b7d3ca06",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3e9bccf5-9487-42b0-a268-69d5b7d3ca06",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3e9bccf5-9487-42b0-a268-69d5b7d3ca06",
+   "Hulu": "https://www.hulu.jp/watch/60804809",
+   "U-NEXT": "https://video.unext.jp/episode/SID0012582/ED00074566"
+  },
+  "jw_title": "東京喰種トーキョーグール",
+  "jw_year": 2014
+ },
+ "ef2f1339b2": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル"
+  ],
+  "free": [],
+  "rent_buy": [
+   "Amazon",
+   "FOD"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/70266998",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2f6a61be-5dc3-477a-882c-452757a56185",
+   "Hulu": "https://www.hulu.jp/watch/100079648",
+   "U-NEXT": "https://video.unext.jp/episode/SID0011692/ED00036474",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1b435976-58e7-4bf0-ad12-4aeb489be61e",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1b435976-58e7-4bf0-ad12-4aeb489be61e",
+   "FOD": "https://fod.fujitv.co.jp/title/b26w/b26w110083/"
+  },
+  "jw_title": "FAIRY TAIL",
+  "jw_year": 2009
+ },
+ "f9d29c4efa": {
+  "date": "2026-12-01",
+  "flatrate": [],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {}
+ },
+ "976aee8152": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "U-NEXT",
+   "Hulu",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "U-NEXT": "https://video.unext.jp/freeword/video?query=%E3%82%B4%E3%83%96%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC&td=SID0037156",
+   "Hulu": "https://www.hulu.jp/watch/100161805",
+   "FOD": "https://fod.fujitv.co.jp/title/5737/5737120002/"
+  },
+  "jw_title": "ゴブリンスレイヤー",
+  "jw_year": 2018
+ },
+ "fc32b574d6": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "Prime Video",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル",
+   "FOD"
+  ],
+  "free": [],
+  "rent_buy": [],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/82662122",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.86dccac4-5ef9-4578-a273-06a6684b5b81",
+   "Hulu": "https://www.hulu.jp/watch/100239497",
+   "U-NEXT": "https://video.unext.jp/episode/SID0232892/ED00716462",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.86dccac4-5ef9-4578-a273-06a6684b5b81",
+   "FOD": "https://fod.fujitv.co.jp/title/914u/914u110001/"
+  },
+  "jw_title": "無職の英雄 別にスキルなんか要らなかったんだが",
+  "jw_year": 2025
+ },
+ "e3afa00a96": {
+  "date": "2026-12-01",
+  "flatrate": [
+   "Netflix",
+   "U-NEXT"
+  ],
+  "free": [],
+  "rent_buy": [
+   "FOD",
+   "Amazon",
+   "Apple TV"
+  ],
+  "series_tried": true,
+  "urls": {
+   "Netflix": "https://www.netflix.com/title/70229182",
+   "U-NEXT": "https://video.unext.jp/title/SID0023120",
+   "FOD": "https://fod.fujitv.co.jp/title/c28r/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7e7fea62-2a13-4cf3-b855-ea005f88a0b8",
+   "Apple TV": "https://tv.apple.com/jp/movie/%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%83%E3%83%95%E3%83%88%E3%82%A5%E3%83%AB%E3%83%BC%E3%83%8F%E3%83%BC%E3%82%B9-%E3%82%A4%E3%83%B3%E3%83%98%E3%82%A4%E3%82%B7%E3%83%A7%E3%83%B3/umc.cmc.2hydk5he6kf6gdois0wqzj2nt?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A576181909"
+  },
+  "jw_title": "スターシップ・トゥルーパーズ インベイジョン",
+  "jw_year": 2012
  }
 }
