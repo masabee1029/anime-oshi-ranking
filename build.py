@@ -284,6 +284,8 @@ def page(title, body, desc="", path_depth=0, banner=None, hero=False):
     og_img = ("banner/%s.jpg" % banner) if banner in BANNERS else "thumbnail.jpg"
     if hero and banner in BANNERS:
         body = ('<p class="page-hero"><img src="%sbanner/%s.jpg" alt="%s" width="1200" height="630"></p>' % (rel, banner, esc(title))) + body
+    elif hero and banner:   # 専用の画像がまだ無いページは、トップの画像を仮に出す（画像ができれば自動で差し替わる）
+        body = ('<p class="page-hero"><img src="%sthumbnail.jpg" alt="%s" width="1200" height="630"></p>' % (rel, esc(title))) + body
     nav = "".join('<a href="%s%s">%s</a>' % (rel, h, t) for h, t in NAV)
     site = CFG["site_name"]
     is_top = title == "トップ"
@@ -994,7 +996,7 @@ for y, c in ARCHIVE:
         ('<a href="%s.html">%d年%s →</a>' % (season_slug(*ARCHIVE[i + 1]), ARCHIVE[i + 1][0], ARCHIVE[i + 1][1])) if i + 1 < len(ARCHIVE) else "")
     body = ('<p class="crumb"><a href="../seasons.html">シーズン別</a> › %d年%s</p>' % (y, c)) + pn + season_body(y, c, kind) + pn + nav_cards("../")
     write("season/%s.html" % season_slug(y, c), page("%s 人気ランキング" % lab, body, "%sの人気ランキングTOP30" % lab, 1,
-                                                     banner="season-" + season_slug(y, c), hero=True))
+                                                     banner=("season-" + season_slug(y, c)) if ("season-" + season_slug(y, c)) in BANNERS else "seasons", hero=True))
 # 年まとめページ（2026-11-03 追加）: 年が終わったら、その年の冬・春・夏・秋を 1 ページにまとめる。季節のページはそのまま残す
 def year_rows(y):
     seen = {}
@@ -1019,7 +1021,7 @@ for y in DONE_YEARS:
             + cards + pop_chart(rows, "%d年いちばん注目の10本" % y)
             + rank_list(items, label=lab if y >= TITLE_PAGES_FROM else None, href=("season/%d.html" % y) if y >= TITLE_PAGES_FROM else None)
             + pn + nav_cards("../"))
-    write("season/%d.html" % y, page("%s 人気ランキング" % lab, body, "%d年の冬・春・夏・秋のアニメをまとめた人気ランキングTOP%d" % (y, len(items)), 1, banner="seasons", hero=False))
+    write("season/%d.html" % y, page("%s 人気ランキング" % lab, body, "%d年の冬・春・夏・秋のアニメをまとめた人気ランキングTOP%d" % (y, len(items)), 1, banner="seasons", hero=True))
 
 # まとめページ
 by_y = collections.OrderedDict()
