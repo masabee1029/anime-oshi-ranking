@@ -241,6 +241,9 @@ SISTER_SITES = [("AIデザイン実践ラボ", "ai-design-lab"), ("推し活グ�
 PROFILE = ("見に来てくださって、ありがとうございます。あなたが「次に観る1本」を迷わず選べるように、Netflix 公式 Top10・JustWatch・AniList・Filmarks のデータを"
            "毎月集計してランキングにまとめています。運営者もアニメ好きで、歌い手やボカロなど音楽の推し活もしています。")
 
+# 2026-12-04 本人指示: 配信サービスの正規バナー画像（A8.net の広告リンクコードそのまま）をボタンの下に 1 枚
+SVC_BANNER = ('<div class="adimg">%s</div>' % CFG["streaming_banner_html"]) if CFG.get("streaming_banner_html") else ""
+
 def sidebar(rel):
     rank = "".join('<li><a href="%s%s">%s</a></li>' % (rel, h, t) for h, t in NAV[1:])
     svc = "".join('<a class="sbtn" rel="nofollow sponsored noopener" target="_blank" href="%s" style="--bc:%s">%s</a>'
@@ -254,7 +257,7 @@ def sidebar(rel):
             '<div class="sbox"><div class="sh">姉妹サイト</div><ul class="slist">%s</ul></div>'
             '</aside>') % (esc(PROFILE), rel,
                            ('<div class="sbox sticky"><div class="sh">アニメを観るなら <span class="prc">PR</span></div>%s'
-                            '<p class="note">配信作品・料金・無料期間の最新は、各サービスの公式サイトでご確認いただけます。</p></div>' % svc) if svc else "",
+                            '<p class="note">配信作品・料金・無料期間の最新は、各サービスの公式サイトでご確認いただけます。</p></div>' % (svc + SVC_BANNER)) if svc else "",
                            vc_box(), rank, sis)
 
 # バリューコマースの提携広告（affiliate.json の vc_ads。審査中は vc_ads_pending に置いて出さない。2026-10-25 追加）
@@ -1367,7 +1370,7 @@ a.tl{color:var(--tx);text-decoration:none;border-bottom:1px dotted #555}a.tl:hov
 .info{border-collapse:collapse;width:100%;font-size:.9rem}.info th{text-align:left;color:var(--mu);font-weight:400;width:7em;padding:6px 0;vertical-align:top}.info td{padding:6px 0}.info tr{border-bottom:1px solid var(--line)}
 .wrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0}.wlb{flex:0 0 8em;font-size:.8rem;color:var(--mu)}.chip{font-size:.82rem;padding:3px 12px;border-radius:999px;border:1px solid #3a8f63;color:#bfe6cf}
 .note{font-size:.75rem;color:var(--mu)}
-.vcad{display:flex;flex-direction:column;gap:4px;padding:8px 0;border-top:1px solid var(--line)}.vcad span{font-size:.85rem;color:var(--mu)}.vcad .sbtn{align-self:flex-start}
+.adimg{text-align:center;margin:10px 0 4px;line-height:0}.adimg img{max-width:100%;height:auto;border-radius:8px}.adimg img[width="1"]{display:none}.vcad{display:flex;flex-direction:column;gap:4px;padding:8px 0;border-top:1px solid var(--line)}.vcad span{font-size:.85rem;color:var(--mu)}.vcad .sbtn{align-self:flex-start}
 .rchart{margin:8px 0 24px}.rc-svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}.rc-g{stroke:var(--line);stroke-width:1}.rc-y{fill:var(--mu);font-size:11px;text-anchor:end}.rc-x{fill:var(--mu);font-size:11px;text-anchor:middle}.rc-lg{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;font-size:.88rem}@media(max-width:640px){.rc-lg{grid-template-columns:1fr}}.rc-lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}.rc-lg b{margin-right:6px;color:var(--mu);font-weight:600}.rc-d{font-size:.78rem;font-weight:700}.rc-d.up{color:#7bd88f}.rc-d.dn{color:#ff8a65}
 .trend{margin:8px 0 24px}.tr-list{list-style:none;padding:0;margin:0}.tr-list li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}.tr-rk{min-width:1.6em;font-weight:700;color:var(--ac);text-align:right}.tr-main{flex:1;min-width:0}.tr-nm{font-size:.95rem;margin-bottom:4px}.tr-bar{position:relative;height:14px;background:var(--line);border-radius:9px;overflow:hidden}.tr-bar span{display:block;height:100%;background:linear-gradient(90deg,#ff6b9d,#ffb36b);border-radius:9px;transform-origin:left;animation:trg .9s ease-out both}.tr-row{display:flex;align-items:center;gap:8px}.tr-row .tr-bar{flex:1}.tr-row em{font-size:.75rem;font-style:normal;color:var(--mu);white-space:nowrap;min-width:6.5em;text-align:right}@keyframes trg{from{transform:scaleX(0)}to{transform:scaleX(1)}}.pl-a{fill:#ff6b9d;opacity:.12}.sc{display:flex;align-items:baseline;gap:6px;margin:4px 0 2px;flex-wrap:wrap}.sc-l{font-size:.78rem;color:var(--mu)}.sc-n{font-size:1.9rem;line-height:1;font-weight:800;color:#ffd166;letter-spacing:.01em}.sc-u{font-size:.85rem;color:var(--mu);margin-right:6px}.sc-m{align-self:center;display:inline-block;width:120px;height:8px;border-radius:6px;background:var(--line);overflow:hidden}.sc-m i{display:block;height:100%;background:linear-gradient(90deg,#ffb36b,#ffd166);border-radius:6px}.wait .tr-bar span{animation-play-state:paused}.wait.go .tr-bar span{animation-play-state:running}.tr-list.nr li{align-items:center}@media(prefers-reduced-motion:reduce){.tr-bar span{animation:none}}.nx{padding-left:1.4em}.nx li{margin:8px 0}.nx li a{font-weight:700}.nx-s{display:block;font-size:.82rem;color:var(--mu)}
 .goods{background:var(--card,#1a1d29);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:10px;padding:12px 16px;margin:8px 0}.goods-n{font-weight:700;font-size:1.05rem;margin:0 0 4px}.goods-w{margin:0;color:var(--mu);font-size:.92rem}
