@@ -1,10 +1,51 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "items": [
   {
-   "url": "https://abema.tv/video/title/26-273",
+   "url": "https://abema.tv/video/title/149-36",
    "names": [
-    "生徒会にも穴はある！"
+    "転生した大聖女は、聖女であることをひた隠す"
+   ],
+   "episodes": 11,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/11-76",
+   "names": [
+    "野生のラスボスが現れた！",
+    "野生のラスボスが現れた！ 第2期"
+   ],
+   "episodes": 12,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/149-37",
+   "names": [
+    "信者ゼロの女神サマと始める異世界攻略"
+   ],
+   "episodes": 8,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/199-61",
+   "names": [
+    "とある暗部の少女共棲"
+   ],
+   "episodes": 9,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/210-18",
+   "names": [
+    "追放された転生重騎士はゲーム知識で無双する"
+   ],
+   "episodes": 20,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/54-126",
+   "names": [
+    "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
    ],
    "episodes": 9,
    "ok": true
@@ -15,7 +56,7 @@
     "マジカル★エクスプローラー",
     "マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる"
    ],
-   "episodes": 1,
+   "episodes": 11,
    "ok": true
   },
   {
@@ -23,7 +64,7 @@
    "names": [
     "貸した魔力は【リボ払い】で強制徴収"
    ],
-   "episodes": 11,
+   "episodes": 10,
    "ok": true
   },
   {
@@ -31,7 +72,15 @@
    "names": [
     "塩対応の佐藤さんが俺にだけ甘い"
    ],
-   "episodes": 8,
+   "episodes": 9,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/26-273",
+   "names": [
+    "生徒会にも穴はある！"
+   ],
+   "episodes": 9,
    "ok": true
   },
   {
@@ -111,15 +160,7 @@
     "薬屋のひとりごと 第2期",
     "薬屋のひとりごと 第3期"
    ],
-   "episodes": 21,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/54-126",
-   "names": [
-    "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
-   ],
-   "episodes": 10,
+   "episodes": 20,
    "ok": true
   },
   {
@@ -129,47 +170,6 @@
     "薬屋のひとりごと"
    ],
    "episodes": 3,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/199-61",
-   "names": [
-    "とある暗部の少女共棲"
-   ],
-   "episodes": 1,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/210-18",
-   "names": [
-    "追放された転生重騎士はゲーム知識で無双する"
-   ],
-   "episodes": 1,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/149-36",
-   "names": [
-    "転生した大聖女は、聖女であることをひた隠す"
-   ],
-   "episodes": 12,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/11-76",
-   "names": [
-    "野生のラスボスが現れた！",
-    "野生のラスボスが現れた！ 第2期"
-   ],
-   "episodes": 13,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/149-37",
-   "names": [
-    "信者ゼロの女神サマと始める異世界攻略"
-   ],
-   "episodes": 9,
    "ok": true
   },
   {
