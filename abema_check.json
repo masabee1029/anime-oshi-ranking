@@ -1,6 +1,32 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "items": [
+  {
+   "url": "https://abema.tv/video/title/194-35",
+   "names": [
+    "デキる猫は今日も憂鬱"
+   ],
+   "episodes": 13,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/149-37",
+   "names": [
+    "信者ゼロの女神サマと始める異世界攻略"
+   ],
+   "episodes": 8,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/19-174",
+   "names": [
+    "薬屋のひとりごと",
+    "薬屋のひとりごと 第2期",
+    "薬屋のひとりごと 第3期"
+   ],
+   "episodes": 20,
+   "ok": true
+  },
   {
    "url": "https://abema.tv/video/title/149-36",
    "names": [
@@ -16,14 +42,6 @@
     "野生のラスボスが現れた！ 第2期"
    ],
    "episodes": 12,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/149-37",
-   "names": [
-    "信者ゼロの女神サマと始める異世界攻略"
-   ],
-   "episodes": 8,
    "ok": true
   },
   {
@@ -88,7 +106,7 @@
    "names": [
     "転生ゴブリンだけど質問ある？"
    ],
-   "episodes": 10,
+   "episodes": 12,
    "ok": true
   },
   {
@@ -97,7 +115,7 @@
     "佐々木とピーちゃん",
     "佐々木とピーちゃん シーズン２"
    ],
-   "episodes": 12,
+   "episodes": 13,
    "ok": true
   },
   {
@@ -151,16 +169,6 @@
     "冰剣の魔術師が世界を統べるⅡ"
    ],
    "episodes": 12,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/19-174",
-   "names": [
-    "薬屋のひとりごと",
-    "薬屋のひとりごと 第2期",
-    "薬屋のひとりごと 第3期"
-   ],
-   "episodes": 20,
    "ok": true
   },
   {
@@ -292,7 +300,7 @@
    "names": [
     "PSYREN -サイレン-"
    ],
-   "episodes": 6,
+   "episodes": 7,
    "ok": true
   }
  ]
