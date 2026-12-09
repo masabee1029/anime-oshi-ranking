@@ -1,6 +1,14 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "items": [
+  {
+   "url": "https://abema.tv/video/title/675-14",
+   "names": [
+    "PSYREN -サイレン-"
+   ],
+   "episodes": 7,
+   "ok": true
+  },
   {
    "url": "https://abema.tv/video/title/194-35",
    "names": [
@@ -98,7 +106,7 @@
    "names": [
     "生徒会にも穴はある！"
    ],
-   "episodes": 9,
+   "episodes": 10,
    "ok": true
   },
   {
@@ -124,7 +132,7 @@
     "凶乱令嬢ニア・リストン",
     "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
    ],
-   "episodes": 9,
+   "episodes": 11,
    "ok": true
   },
   {
@@ -133,7 +141,7 @@
     "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
     "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
    ],
-   "episodes": 9,
+   "episodes": 1,
    "ok": true
   },
   {
@@ -168,7 +176,7 @@
     "冰剣の魔術師が世界を統べる",
     "冰剣の魔術師が世界を統べるⅡ"
    ],
-   "episodes": 12,
+   "episodes": 13,
    "ok": true
   },
   {
@@ -293,14 +301,6 @@
     "空の境界 終章"
    ],
    "episodes": 10,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/675-14",
-   "names": [
-    "PSYREN -サイレン-"
-   ],
-   "episodes": 7,
    "ok": true
   }
  ]
