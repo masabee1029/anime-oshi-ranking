@@ -1,6 +1,57 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "items": [
+  {
+   "url": "https://abema.tv/video/title/54-83",
+   "names": [
+    "自動販売機に生まれ変わった俺は迷宮を彷徨う"
+   ],
+   "episodes": 13,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/25-254",
+   "names": [
+    "佐々木とピーちゃん",
+    "佐々木とピーちゃん シーズン２"
+   ],
+   "episodes": 12,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/149-35",
+   "names": [
+    "転生ゴブリンだけど質問ある？"
+   ],
+   "episodes": 11,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/593-18",
+   "names": [
+    "凶乱令嬢ニア・リストン",
+    "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
+   ],
+   "episodes": 10,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/210-21",
+   "names": [
+    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
+   ],
+   "episodes": 10,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/210-18",
+   "names": [
+    "追放された転生重騎士はゲーム知識で無双する"
+   ],
+   "episodes": 20,
+   "ok": true
+  },
   {
    "url": "https://abema.tv/video/title/194-30",
    "names": [
@@ -67,7 +118,7 @@
     "薬屋のひとりごと 第2期",
     "薬屋のひとりごと 第3期"
    ],
-   "episodes": 20,
+   "episodes": 21,
    "ok": true
   },
   {
@@ -96,19 +147,11 @@
    "ok": true
   },
   {
-   "url": "https://abema.tv/video/title/210-18",
-   "names": [
-    "追放された転生重騎士はゲーム知識で無双する"
-   ],
-   "episodes": 20,
-   "ok": true
-  },
-  {
    "url": "https://abema.tv/video/title/54-126",
    "names": [
     "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
    ],
-   "episodes": 9,
+   "episodes": 11,
    "ok": true
   },
   {
@@ -141,41 +184,6 @@
    "names": [
     "生徒会にも穴はある！"
    ],
-   "episodes": 1,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/149-35",
-   "names": [
-    "転生ゴブリンだけど質問ある？"
-   ],
-   "episodes": 11,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/25-254",
-   "names": [
-    "佐々木とピーちゃん",
-    "佐々木とピーちゃん シーズン２"
-   ],
-   "episodes": 12,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/593-18",
-   "names": [
-    "凶乱令嬢ニア・リストン",
-    "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-   ],
-   "episodes": 10,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/210-21",
-   "names": [
-    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
-    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
-   ],
    "episodes": 10,
    "ok": true
   },
@@ -185,7 +193,7 @@
     "総集編 薬屋のひとりごと",
     "薬屋のひとりごと"
    ],
-   "episodes": 3,
+   "episodes": 4,
    "ok": true
   },
   {
