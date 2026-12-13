@@ -1,6 +1,6 @@
 {
  "6fa2597525": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -24,7 +24,7 @@
   "jw_year": 2026
  },
  "4161133a85": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -53,7 +53,7 @@
   "jw_year": 2021
  },
  "2c228efbb4": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -82,7 +82,7 @@
   "jw_year": 2016
  },
  "541351182e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -125,7 +125,7 @@
   "jw_year": 2024
  },
  "c4798f29c3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -154,7 +154,7 @@
   "jw_year": 2026
  },
  "1d995a663e": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -179,7 +179,7 @@
   "jw_year": 2026
  },
  "d2821ffc78": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -240,7 +240,7 @@
   "jw_year": 2022
  },
  "86bc2208f1": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -269,7 +269,7 @@
   "jw_year": 2023
  },
  "19718b8094": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -325,7 +325,7 @@
   "jw_year": 2017
  },
  "4909554d1f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -354,7 +354,7 @@
   "jw_year": 2026
  },
  "7bd51cf413": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -396,7 +396,7 @@
   "jw_year": 2026
  },
  "dcddcbd70e": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -422,7 +422,7 @@
   "jw_year": 2022
  },
  "1cdb87381d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -467,7 +467,7 @@
   "jw_year": 2026
  },
  "edba5c3685": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -492,7 +492,7 @@
   "jw_year": 1996
  },
  "7a5970832d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -514,7 +514,7 @@
   "jw_year": 2025
  },
  "4905cbf96c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -556,7 +556,7 @@
   "jw_year": 2019
  },
  "64d45cf919": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -582,7 +582,7 @@
   "jw_year": 2022
  },
  "782567b8e0": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -602,14 +602,14 @@
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1b9e83e2-e449-4d45-8073-9a6e3a6e9824",
    "FOD": "https://fod.fujitv.co.jp/title/5a34/5a34120001/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a273321e-974e-4f23-aa58-a814cf68115b",
-   "Hulu": "https://www.hulu.jp/watch/100232544",
+   "Hulu": "https://www.hulu.jp/watch/100044015",
    "U-NEXT": "https://video.unext.jp/episode/SID0038892/ED00221582"
   },
   "jw_title": "ぐらんぶる",
   "jw_year": 2018
  },
  "16a35c18b6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -628,11 +628,11 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/81028712",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.9e0a3003-95cc-43d1-b6bb-3b88752447be",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.046e0429-989d-47a3-9b14-293eda3f2376",
    "Disney+": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3",
    "U-NEXT": "https://video.unext.jp/episode/SID0094541/ED00482153",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4d06d9df-d0f6-4bee-a006-6d17bdb7e1d3",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.9e0a3003-95cc-43d1-b6bb-3b88752447be",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.146c7689-cef9-4524-b8f5-b048410a7991",
    "Hulu": "https://www.hulu.jp/watch/100025814",
    "FOD": "https://fod.fujitv.co.jp/title/d4kd/d4kd110018/"
   },
@@ -667,7 +667,7 @@
   "jw_year": 2026
  },
  "4792c7175c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -684,15 +684,15 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e363bd5a-c966-454c-9b97-efa2bb13abdd",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e363bd5a-c966-454c-9b97-efa2bb13abdd",
    "Netflix": "https://www.netflix.com/title/80179831",
-   "Hulu": "https://www.hulu.jp/watch/100002810",
+   "Hulu": "https://www.hulu.jp/watch/100136247",
    "FOD": "https://fod.fujitv.co.jp/title/5369/5369120001/",
-   "U-NEXT": "https://video.unext.jp/episode/SID0013083/ED00087646"
+   "U-NEXT": "https://video.unext.jp/episode/SID0023540/ED00113651"
   },
   "jw_title": "ジョジョの奇妙な冒険",
   "jw_year": 2012
  },
  "fde879dd6b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -721,7 +721,7 @@
   "jw_year": 2026
  },
  "b453c3ffbb": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -750,7 +750,7 @@
   "jw_year": 2026
  },
  "18687351ab": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -796,7 +796,7 @@
   "jw_year": 2018
  },
  "f07746046b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Hulu",
@@ -818,7 +818,7 @@
   "jw_year": 2026
  },
  "1bf138749f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -886,7 +886,7 @@
   "jw_year": 2024
  },
  "dcb1e29e78": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -915,7 +915,7 @@
   "jw_year": 2026
  },
  "6643c6d373": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -944,7 +944,7 @@
   "jw_year": 2026
  },
  "f394b9a2db": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -994,7 +994,7 @@
   "jw_year": 2026
  },
  "d28645db9f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -1019,7 +1019,7 @@
   "jw_year": 2026
  },
  "e81502a921": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Prime Video",
@@ -1046,7 +1046,7 @@
   "jw_year": 1999
  },
  "33a6f959e8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1073,7 +1073,7 @@
   "jw_year": 2013
  },
  "373b128719": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1092,7 +1092,7 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
    "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
-   "Hulu": "https://www.hulu.jp/watch/100256654",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
    "Netflix": "https://www.netflix.com/title/81278456",
    "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
    "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
@@ -1102,7 +1102,7 @@
   "jw_year": 2020
  },
  "4c73413176": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -1114,15 +1114,15 @@
   "series_tried": true,
   "urls": {
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8c844b14-60f3-49be-827d-682a1562b116",
-   "Netflix": "https://www.netflix.com/title/81275355",
-   "U-NEXT": "https://video.unext.jp/episode/SID0028806/ED00155059",
+   "Netflix": "https://www.netflix.com/title/70297439",
+   "U-NEXT": "https://video.unext.jp/episode/SID0159289/ED00597388",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7e129371-c8cd-4463-a03a-2d602792dd08"
   },
   "jw_title": "ポケットモンスター",
   "jw_year": 1997
  },
  "2a3b80caaf": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "Prime Video チャンネル"
@@ -1144,7 +1144,7 @@
   "jw_year": 2017
  },
  "e03e5b77f6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -1167,7 +1167,7 @@
   "jw_year": 2006
  },
  "5629500575": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -1194,7 +1194,7 @@
   "jw_year": 2004
  },
  "a3c773c529": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1212,7 +1212,7 @@
   "urls": {
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2dda2e72-2bac-48dc-9407-5eada55f424e",
    "Disney+": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2ee760d1-d7c1-46d1-bc34-72f1db880c99",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3c9438ed-dd3d-4475-958c-d8ce02b85958",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2dda2e72-2bac-48dc-9407-5eada55f424e",
    "Netflix": "https://www.netflix.com/title/80135674",
    "Hulu": "https://www.hulu.jp/watch/60844984",
@@ -1223,7 +1223,7 @@
   "jw_year": 2016
  },
  "7c6f1fb2c2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1250,7 +1250,7 @@
   "jw_year": 2022
  },
  "a09e0504f0": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1279,7 +1279,7 @@
   "jw_year": 2024
  },
  "8df9d46609": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "FOD",
@@ -1298,8 +1298,8 @@
    "Netflix": "https://www.netflix.com/title/81091393",
    "FOD": "https://fod.fujitv.co.jp/title/5850/5850110001/",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a21fb024-b946-479b-9c83-5441b80b8549",
-   "Disney+": "https://www.disneyplus.com/browse/entity-556ff383-5b3e-40b7-b9d6-846ea8c865ae",
-   "Hulu": "https://www.hulu.jp/watch/100142805",
+   "Disney+": "https://www.disneyplus.com/browse/entity-b93ccc0a-2aae-42fb-b598-b1d98f33d751",
+   "Hulu": "https://www.hulu.jp/watch/100184289",
    "U-NEXT": "https://video.unext.jp/title/SID0061983",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a21fb024-b946-479b-9c83-5441b80b8549",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2a60ef0c-ae46-42d2-a0cc-36230cd43d73"
@@ -1308,7 +1308,7 @@
   "jw_year": 2019
  },
  "9aa160c416": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -1333,7 +1333,7 @@
   "jw_year": 2002
  },
  "7c05a49116": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -1358,7 +1358,7 @@
   "jw_year": 2003
  },
  "d8d8ea1969": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "FOD",
@@ -1376,7 +1376,7 @@
    "Netflix": "https://www.netflix.com/title/81945093",
    "FOD": "https://fod.fujitv.co.jp/title/5184/5184120001/",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.5d3d0a0f-9eb3-4002-9f64-6e8954225167",
-   "Hulu": "https://www.hulu.jp/watch/100104722",
+   "Hulu": "https://www.hulu.jp/watch/100104724",
    "U-NEXT": "https://video.unext.jp/episode/SID0011497/ED00069284",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.5d3d0a0f-9eb3-4002-9f64-6e8954225167",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.5d3d0a0f-9eb3-4002-9f64-6e8954225167"
@@ -1385,7 +1385,7 @@
   "jw_year": 1986
  },
  "d6c3c6499f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT"
@@ -1408,7 +1408,7 @@
   "jw_year": 2016
  },
  "b518712e4f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -1423,7 +1423,7 @@
   "series_tried": true,
   "urls": {
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.387a92dd-58f5-4148-bc8d-8173ae20a356",
-   "Hulu": "https://www.hulu.jp/watch/60470977",
+   "Hulu": "https://www.hulu.jp/watch/100003729",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.aaab63fb-688b-e366-9700-07885c500dfe",
    "Netflix": "https://www.netflix.com/title/80000603",
    "U-NEXT": "https://video.unext.jp/episode/SID0025866/ED00130875",
@@ -1433,7 +1433,7 @@
   "jw_year": 2007
  },
  "16fbd39c7d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル",
@@ -1451,7 +1451,7 @@
   "jw_year": 1980
  },
  "96eea1fa04": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -1472,7 +1472,7 @@
   "jw_year": 1988
  },
  "ceec5d5034": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -1489,7 +1489,7 @@
   "jw_year": 1989
  },
  "5524f46680": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Netflix",
@@ -1518,7 +1518,7 @@
   "jw_year": 2021
  },
  "859b4e9321": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -1543,7 +1543,7 @@
   "jw_year": 2021
  },
  "b01035044b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1572,7 +1572,7 @@
   "jw_year": 2016
  },
  "bee74d6d4d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -1586,7 +1586,7 @@
   "jw_year": 2025
  },
  "c3f77a9d01": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -1611,7 +1611,7 @@
   "jw_year": 2009
  },
  "1cc4b7182d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -1639,7 +1639,7 @@
   "jw_year": 2004
  },
  "7189f5a679": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video"
@@ -1658,7 +1658,7 @@
   "jw_year": 2024
  },
  "f81bf16c98": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -1683,8 +1683,9 @@
   "jw_year": 2011
  },
  "b8da305fc7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
+   "Prime Video",
    "Hulu",
    "U-NEXT",
    "Prime Video チャンネル"
@@ -1695,6 +1696,7 @@
   ],
   "series_tried": true,
   "urls": {
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.c237c850-2657-4a58-9585-c51139459a50",
    "Hulu": "https://www.hulu.jp/watch/100024721",
    "U-NEXT": "https://video.unext.jp/episode/SID0019862/ED00092834",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.c237c850-2657-4a58-9585-c51139459a50",
@@ -1704,7 +1706,7 @@
   "jw_year": 2015
  },
  "8bcd03fb33": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "FOD",
    "Prime Video",
@@ -1723,14 +1725,14 @@
    "Hulu": "https://www.hulu.jp/watch/100033574",
    "U-NEXT": "https://video.unext.jp/episode/SID0047140/ED00275883",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.d4d577d9-2dec-42ad-b966-029b7c60c5bf",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.d94cc487-ae46-4369-9c38-df25ba364d16"
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.444ab66d-c074-4439-a8b4-a6d5e8fd0f05"
   },
   "series": "フルーツバスケット",
   "jw_title": "フルーツバスケット",
   "jw_year": 2019
  },
  "db50ef5fe4": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Netflix",
@@ -1755,7 +1757,7 @@
   "jw_year": 2011
  },
  "88f0bf3e02": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -1770,7 +1772,7 @@
   ],
   "series_tried": true,
   "urls": {
-   "Netflix": "https://www.netflix.com/title/82147615",
+   "Netflix": "https://www.netflix.com/title/80018959",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
@@ -1783,7 +1785,7 @@
   "jw_year": 2006
  },
  "c9671acac5": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -1798,7 +1800,7 @@
   ],
   "series_tried": true,
   "urls": {
-   "Netflix": "https://www.netflix.com/title/82147615",
+   "Netflix": "https://www.netflix.com/title/80018959",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
@@ -1811,7 +1813,7 @@
   "jw_year": 2006
  },
  "1965d9953b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -1838,7 +1840,7 @@
   "jw_year": 2016
  },
  "e893ae5f8f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -1853,7 +1855,7 @@
   ],
   "series_tried": true,
   "urls": {
-   "Netflix": "https://www.netflix.com/title/82147615",
+   "Netflix": "https://www.netflix.com/title/80018959",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
@@ -1866,7 +1868,7 @@
   "jw_year": 2006
  },
  "287df4de48": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -1895,7 +1897,7 @@
   "jw_year": 2023
  },
  "fef6d9349e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "U-NEXT"
@@ -1904,14 +1906,14 @@
   "rent_buy": [],
   "series_tried": true,
   "urls": {
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4cb96028-e7b1-41cb-dccc-4c1dd758acf6",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3eba7abd-4620-e77e-c32c-7b4ab42183f3",
    "U-NEXT": "https://video.unext.jp/episode/SID0002546/ED00030801"
   },
   "jw_title": "銀河英雄伝説",
   "jw_year": 1988
  },
  "8bf4e6addd": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -1932,7 +1934,7 @@
   "jw_year": 2004
  },
  "5da53581b9": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -1952,7 +1954,7 @@
   "jw_year": 2007
  },
  "a1765c083c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "Prime Video チャンネル"
@@ -1971,7 +1973,7 @@
   "jw_year": 2013
  },
  "26e58f4088": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -1990,7 +1992,7 @@
   "jw_year": 2016
  },
  "ff0afa1edb": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -2007,16 +2009,16 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e363bd5a-c966-454c-9b97-efa2bb13abdd",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e363bd5a-c966-454c-9b97-efa2bb13abdd",
    "Netflix": "https://www.netflix.com/title/80179831",
-   "Hulu": "https://www.hulu.jp/watch/100002810",
+   "Hulu": "https://www.hulu.jp/watch/100136247",
    "FOD": "https://fod.fujitv.co.jp/title/5369/5369120001/",
-   "U-NEXT": "https://video.unext.jp/episode/SID0013083/ED00087646"
+   "U-NEXT": "https://video.unext.jp/episode/SID0023540/ED00113651"
   },
   "series": "ジョジョの奇妙な冒険",
   "jw_title": "ジョジョの奇妙な冒険",
   "jw_year": 2012
  },
  "8b1b2a95be": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -2037,7 +2039,7 @@
   "jw_year": 2026
  },
  "b8e173d3ce": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2061,7 +2063,7 @@
   "jw_year": 2019
  },
  "b274342a47": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -2084,7 +2086,7 @@
   "jw_year": 2013
  },
  "3702416044": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [
@@ -2100,7 +2102,7 @@
   "jw_year": 2017
  },
  "83f8267f4d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2118,7 +2120,7 @@
   "urls": {
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2dda2e72-2bac-48dc-9407-5eada55f424e",
    "Disney+": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2ee760d1-d7c1-46d1-bc34-72f1db880c99",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.3c9438ed-dd3d-4475-958c-d8ce02b85958",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2dda2e72-2bac-48dc-9407-5eada55f424e",
    "Netflix": "https://www.netflix.com/title/80135674",
    "Hulu": "https://www.hulu.jp/watch/60844984",
@@ -2130,7 +2132,7 @@
   "jw_year": 2016
  },
  "fc19f56a61": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2158,7 +2160,7 @@
   "jw_year": 2013
  },
  "1ec57ed4da": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2186,7 +2188,7 @@
   "jw_year": 2013
  },
  "af089645d3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2202,9 +2204,9 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/80090673",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.15c13ca3-cbdc-42f2-bc26-6e6a4edac3aa",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8d44f100-4775-4e84-8426-fc8541003453",
    "Disney+": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.15c13ca3-cbdc-42f2-bc26-6e6a4edac3aa",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8d44f100-4775-4e84-8426-fc8541003453",
    "FOD": "https://fod.fujitv.co.jp/title/5415/5415120002/",
    "Hulu": "https://www.hulu.jp/watch/100054121",
    "U-NEXT": "https://video.unext.jp/episode/SID0045516/ED00266886"
@@ -2214,7 +2216,7 @@
   "jw_year": 2014
  },
  "53c91611dd": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -2228,7 +2230,7 @@
   "jw_year": 2020
  },
  "2c6d42e678": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2255,7 +2257,7 @@
   "jw_year": 2026
  },
  "a10cb1be2f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -2276,7 +2278,7 @@
   "jw_year": 2021
  },
  "7e57c5a568": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -2286,7 +2288,7 @@
   "jw_year": 2022
  },
  "ae32ecc99b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル",
    "Netflix",
@@ -2310,7 +2312,7 @@
   "jw_year": 2000
  },
  "264c8789a2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2338,7 +2340,7 @@
   "jw_year": 2013
  },
  "338433f8ac": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "Prime Video チャンネル"
@@ -2360,7 +2362,7 @@
   "jw_year": 2017
  },
  "923e8be718": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2389,7 +2391,7 @@
   "jw_year": 2022
  },
  "4890668c6d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "U-NEXT"
@@ -2405,7 +2407,7 @@
   "jw_year": 2024
  },
  "4ca61e98da": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -2433,7 +2435,7 @@
   "jw_year": 2004
  },
  "3d50a47928": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2462,7 +2464,7 @@
   "jw_year": 2025
  },
  "620b182377": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -2476,7 +2478,7 @@
   "jw_year": 2014
  },
  "67afa5c398": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "FOD",
@@ -2496,7 +2498,7 @@
   "jw_year": 2016
  },
  "fa763dc460": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2511,7 +2513,7 @@
   ],
   "series_tried": true,
   "urls": {
-   "Netflix": "https://www.netflix.com/title/82147615",
+   "Netflix": "https://www.netflix.com/title/80018959",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
@@ -2524,7 +2526,7 @@
   "jw_year": 2006
  },
  "257510bfe3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2543,7 +2545,7 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
    "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
-   "Hulu": "https://www.hulu.jp/watch/100256654",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
    "Netflix": "https://www.netflix.com/title/81278456",
    "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
    "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
@@ -2553,7 +2555,7 @@
   "jw_year": 2020
  },
  "006c2fef5e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2584,7 +2586,7 @@
   "jw_year": 2024
  },
  "1482a06246": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Hulu",
@@ -2605,14 +2607,14 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f69d6def-3acb-45b1-910d-62fa81a6911a",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f69d6def-3acb-45b1-910d-62fa81a6911a",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.ec6688d6-6e4d-438d-9613-d9c7af1d2074",
-   "U-NEXT": "https://video.unext.jp/episode/SID0327527/ED00863243"
+   "U-NEXT": "https://video.unext.jp/episode/SID0063365/ED00351409"
   },
   "series": "时光代理人",
   "jw_title": "時光代理人 -LINK CLICK-",
   "jw_year": 2021
  },
  "44503124e4": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2639,7 +2641,7 @@
   "jw_year": 2024
  },
  "10f1e7afd7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2666,7 +2668,7 @@
   "jw_year": 2022
  },
  "f1ed7d7b20": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2689,7 +2691,7 @@
   "jw_year": 2023
  },
  "7c1c4bb955": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2716,7 +2718,7 @@
   "jw_year": 2023
  },
  "61c80c11ec": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2741,7 +2743,7 @@
   "jw_year": 2025
  },
  "ce76733bde": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Hulu",
@@ -2762,13 +2764,13 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f69d6def-3acb-45b1-910d-62fa81a6911a",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f69d6def-3acb-45b1-910d-62fa81a6911a",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.ec6688d6-6e4d-438d-9613-d9c7af1d2074",
-   "U-NEXT": "https://video.unext.jp/episode/SID0327527/ED00863243"
+   "U-NEXT": "https://video.unext.jp/episode/SID0063365/ED00351409"
   },
   "jw_title": "時光代理人 -LINK CLICK-",
   "jw_year": 2021
  },
  "b09622a65d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT",
@@ -2795,7 +2797,7 @@
   "jw_year": 1998
  },
  "2b49018ec3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2814,7 +2816,7 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
    "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
-   "Hulu": "https://www.hulu.jp/watch/100256654",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
    "Netflix": "https://www.netflix.com/title/81278456",
    "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
    "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
@@ -2825,7 +2827,7 @@
   "jw_year": 2020
  },
  "a19afb5ac4": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -2835,7 +2837,7 @@
   "jw_year": 2001
  },
  "9354b19315": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -2859,7 +2861,7 @@
   "jw_year": 2005
  },
  "d35d4e4872": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -2882,7 +2884,7 @@
   "jw_year": 2010
  },
  "45321fdba6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -2905,7 +2907,7 @@
   "jw_year": 2005
  },
  "11e4b2b8b9": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -2923,7 +2925,7 @@
   "jw_year": 2014
  },
  "ee0b962ffe": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -2950,7 +2952,7 @@
   "jw_year": 2013
  },
  "002d580981": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "Prime Video チャンネル",
@@ -2975,7 +2977,7 @@
   "jw_year": 2020
  },
  "e7c9ef30f2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -2991,9 +2993,9 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/80090673",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.15c13ca3-cbdc-42f2-bc26-6e6a4edac3aa",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8d44f100-4775-4e84-8426-fc8541003453",
    "Disney+": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.15c13ca3-cbdc-42f2-bc26-6e6a4edac3aa",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8d44f100-4775-4e84-8426-fc8541003453",
    "FOD": "https://fod.fujitv.co.jp/title/5415/5415120002/",
    "Hulu": "https://www.hulu.jp/watch/100054121",
    "U-NEXT": "https://video.unext.jp/episode/SID0045516/ED00266886"
@@ -3002,7 +3004,7 @@
   "jw_year": 2014
  },
  "3526fd1fed": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -3023,7 +3025,7 @@
   "jw_year": 2018
  },
  "b445df4d7d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "FOD",
@@ -3042,8 +3044,8 @@
    "Netflix": "https://www.netflix.com/title/81091393",
    "FOD": "https://fod.fujitv.co.jp/title/5850/5850110001/",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a21fb024-b946-479b-9c83-5441b80b8549",
-   "Disney+": "https://www.disneyplus.com/browse/entity-556ff383-5b3e-40b7-b9d6-846ea8c865ae",
-   "Hulu": "https://www.hulu.jp/watch/100142805",
+   "Disney+": "https://www.disneyplus.com/browse/entity-b93ccc0a-2aae-42fb-b598-b1d98f33d751",
+   "Hulu": "https://www.hulu.jp/watch/100184289",
    "U-NEXT": "https://video.unext.jp/title/SID0061983",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a21fb024-b946-479b-9c83-5441b80b8549",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2a60ef0c-ae46-42d2-a0cc-36230cd43d73"
@@ -3052,7 +3054,7 @@
   "jw_year": 2019
  },
  "2116ccf696": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -3060,7 +3062,7 @@
   "urls": {}
  },
  "afe1b8ea17": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -3070,7 +3072,7 @@
   "jw_year": 2009
  },
  "cb331e5b6c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3100,7 +3102,7 @@
   "jw_year": 2019
  },
  "65ee70cf2a": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3114,7 +3116,7 @@
   "jw_year": 2022
  },
  "44cf4f601b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT"
   ],
@@ -3128,7 +3130,7 @@
   "jw_year": 2025
  },
  "21b50aa478": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -3174,7 +3176,7 @@
   "jw_year": 2020
  },
  "a571ddfed2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -3200,7 +3202,7 @@
   "jw_year": 2024
  },
  "c1b253baff": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3229,7 +3231,7 @@
   "jw_year": 2025
  },
  "9f5e7cc203": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -3250,7 +3252,7 @@
   "jw_year": 2023
  },
  "0fb743e3d7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル"
@@ -3271,7 +3273,7 @@
   "jw_year": 2007
  },
  "82de6cf69b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3292,7 +3294,7 @@
   "jw_year": 2021
  },
  "135f42b604": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3321,7 +3323,7 @@
   "jw_year": 2023
  },
  "ffe0b88392": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3340,7 +3342,7 @@
   "jw_year": 2021
  },
  "6387621a9b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3354,7 +3356,7 @@
   "jw_year": 2023
  },
  "10755814d7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3368,7 +3370,7 @@
   "jw_year": 2024
  },
  "16ef0d96fb": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3382,7 +3384,7 @@
   "jw_year": 2026
  },
  "e5931a24ba": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -3413,7 +3415,7 @@
   "jw_year": 2024
  },
  "c3cc5ce719": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3442,7 +3444,7 @@
   "jw_year": 2025
  },
  "90bd7de6a3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル",
    "Prime Video",
@@ -3467,7 +3469,7 @@
   "jw_year": 1989
  },
  "f24151a2ee": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3489,7 +3491,7 @@
   "jw_year": 2024
  },
  "ce6b340479": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3503,7 +3505,7 @@
   "jw_year": 2019
  },
  "1c105d1483": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -3530,7 +3532,7 @@
   "jw_year": 2022
  },
  "8b3c947afb": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3557,7 +3559,7 @@
   "jw_year": 2023
  },
  "11a27b77b9": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -3588,7 +3590,7 @@
   "jw_year": 2015
  },
  "594767fe54": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3602,7 +3604,7 @@
   "jw_year": 2023
  },
  "c2ddb294e3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3631,7 +3633,7 @@
   "jw_year": 2025
  },
  "dc5e2bc560": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT",
@@ -3654,7 +3656,7 @@
   "jw_year": 2024
  },
  "1565aff193": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3681,7 +3683,7 @@
   "jw_year": 2025
  },
  "e7df6d1573": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3726,7 +3728,7 @@
   "jw_year": 2023
  },
  "683c44cd50": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -3751,7 +3753,7 @@
   "jw_year": 2022
  },
  "c74191bdac": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3778,7 +3780,7 @@
   "jw_year": 2022
  },
  "383e2423f3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル",
@@ -3805,7 +3807,7 @@
   "jw_year": 2024
  },
  "d76f30a0a8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -3835,7 +3837,7 @@
   "jw_year": 2024
  },
  "8aec39995c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -3860,7 +3862,7 @@
   "jw_year": 2023
  },
  "3a32930935": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -3887,7 +3889,7 @@
   "jw_year": 2021
  },
  "d3d7cca707": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -3913,7 +3915,7 @@
   "jw_year": 2023
  },
  "35822834e7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -3942,7 +3944,7 @@
   "jw_year": 2024
  },
  "795d956f2f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3956,7 +3958,7 @@
   "jw_year": 2026
  },
  "d286ba10bd": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -3966,7 +3968,7 @@
   "jw_year": 1999
  },
  "23dff05c38": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -3980,7 +3982,7 @@
   "jw_year": 2026
  },
  "c79abf2946": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Prime Video",
@@ -4024,7 +4026,7 @@
   "jw_year": 2026
  },
  "be0fb289d3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4048,7 +4050,7 @@
   "jw_year": 2025
  },
  "7dc80c71f6": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4073,7 +4075,7 @@
   "jw_year": 2026
  },
  "f8faee467c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -4095,7 +4097,7 @@
   "jw_year": 2019
  },
  "69e0ca0541": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル",
@@ -4113,7 +4115,7 @@
   "jw_year": 2018
  },
  "b0e5cca962": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -4127,7 +4129,7 @@
   "jw_year": 2026
  },
  "3c68d69144": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -4141,7 +4143,7 @@
   "jw_year": 2026
  },
  "9f32a4e1a6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "FOD",
    "Netflix",
@@ -4158,18 +4160,18 @@
   "series_tried": true,
   "urls": {
    "FOD": "https://fod.fujitv.co.jp/title/5174/5174120001/",
-   "Netflix": "https://www.netflix.com/title/81442561",
+   "Netflix": "https://www.netflix.com/title/81227462",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4b1e6c34-6ce3-4ef1-af86-f56ba59e0973",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.b99d3a99-7da7-48da-b78d-d8219f94f278",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.b99d3a99-7da7-48da-b78d-d8219f94f278",
-   "Hulu": "https://www.hulu.jp/watch/100140584",
+   "Hulu": "https://www.hulu.jp/watch/100140617",
    "U-NEXT": "https://video.unext.jp/episode/SID0049037/ED00284379"
   },
   "jw_title": "PSYCHO-PASS サイコパス",
   "jw_year": 2012
  },
  "4abe50941e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -4196,7 +4198,7 @@
   "jw_year": 1984
  },
  "55df618e91": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -4216,7 +4218,7 @@
   "jw_year": 2024
  },
  "30b326ea7f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -4238,7 +4240,7 @@
   "jw_year": 2026
  },
  "78d91c7be3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -4258,7 +4260,7 @@
   "jw_year": 2019
  },
  "f8b249c2de": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -4285,7 +4287,7 @@
   "jw_year": 2021
  },
  "cef78400d6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -4309,7 +4311,7 @@
   "jw_year": 2016
  },
  "c0dcbc7beb": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -4334,7 +4336,7 @@
   "jw_year": 2025
  },
  "15c0b0f379": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4359,7 +4361,7 @@
   "jw_year": 2025
  },
  "182f9e0dd1": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -4369,7 +4371,7 @@
   "jw_year": 1998
  },
  "a6dca4aaf5": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4393,7 +4395,7 @@
   "jw_year": 2025
  },
  "c85855ebab": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4428,7 +4430,7 @@
   "jw_year": 2025
  },
  "c1a57efef7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -4465,7 +4467,7 @@
   "jw_year": 2015
  },
  "b98ca7872f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -4479,7 +4481,7 @@
   "jw_year": 2026
  },
  "d1c0e1f3cd": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4506,7 +4508,7 @@
   "jw_year": 2022
  },
  "109876fe43": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -4527,7 +4529,7 @@
   "jw_year": 2023
  },
  "9344cde8fb": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -4541,7 +4543,7 @@
   "jw_year": 2021
  },
  "8f0360bd69": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4568,7 +4570,7 @@
   "jw_year": 2022
  },
  "06c19eb22f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4592,7 +4594,7 @@
   "jw_year": 2025
  },
  "dc2f9cc33e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -4663,7 +4665,7 @@
   "jw_year": 2026
  },
  "f80077a7f9": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -4684,15 +4686,15 @@
    "Hulu": "https://www.hulu.jp/watch/100023696",
    "FOD": "https://fod.fujitv.co.jp/title/5769/5769110001/",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.58cd2dd5-4857-46b4-9c74-d4c84bfdab6c",
-   "U-NEXT": "https://video.unext.jp/episode/SID0013157/ED00096097",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.88c7d746-7edb-4d22-a225-ee61eae08b39",
+   "U-NEXT": "https://video.unext.jp/episode/SID0037564/ED00214208",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.58cd2dd5-4857-46b4-9c74-d4c84bfdab6c",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.58cd2dd5-4857-46b4-9c74-d4c84bfdab6c"
   },
   "jw_title": "ソードアート・オンライン",
   "jw_year": 2012
  },
  "7e89ecd3ac": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4734,7 +4736,7 @@
   "jw_year": 2019
  },
  "0fc9bd4e38": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4761,7 +4763,7 @@
   "jw_year": 2026
  },
  "2c3babc438": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT"
   ],
@@ -4775,7 +4777,7 @@
   "jw_year": 2024
  },
  "a6898ee254": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -4798,7 +4800,7 @@
   "jw_year": 2025
  },
  "6824616d45": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [
@@ -4812,7 +4814,7 @@
   "jw_year": 2024
  },
  "b779701021": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -4836,7 +4838,7 @@
   "jw_year": 2024
  },
  "966f810e16": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "FOD",
    "U-NEXT",
@@ -4860,7 +4862,7 @@
   "jw_year": 2000
  },
  "a957a395b9": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -4888,7 +4890,7 @@
   "jw_year": 2025
  },
  "704f845f64": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -4913,7 +4915,7 @@
   "jw_year": 2024
  },
  "2cbb4684f8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -4927,7 +4929,7 @@
   "jw_year": 2024
  },
  "5214505e86": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -4943,9 +4945,9 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/80090673",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.15c13ca3-cbdc-42f2-bc26-6e6a4edac3aa",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8d44f100-4775-4e84-8426-fc8541003453",
    "Disney+": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.15c13ca3-cbdc-42f2-bc26-6e6a4edac3aa",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8d44f100-4775-4e84-8426-fc8541003453",
    "FOD": "https://fod.fujitv.co.jp/title/5415/5415120002/",
    "Hulu": "https://www.hulu.jp/watch/100054121",
    "U-NEXT": "https://video.unext.jp/episode/SID0045516/ED00266886"
@@ -4967,7 +4969,7 @@
   "jw_year": 2025
  },
  "ddf11740e3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -4990,7 +4992,7 @@
   "jw_year": 2009
  },
  "4399a6b810": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5015,7 +5017,7 @@
   "jw_year": 1998
  },
  "a9a82a2ce0": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -5038,7 +5040,7 @@
   "jw_year": 1995
  },
  "ecea120417": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5060,7 +5062,7 @@
   "jw_year": 2005
  },
  "824b8076bc": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -5085,7 +5087,7 @@
   "jw_year": 2026
  },
  "f0586a38b7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -5125,7 +5127,7 @@
   "jw_year": 2026
  },
  "2642185aab": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -5152,7 +5154,7 @@
   "jw_year": 2026
  },
  "6918f2b582": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -5177,7 +5179,7 @@
   "jw_year": 2026
  },
  "6263da22fe": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -5283,7 +5285,7 @@
   "jw_year": 2019
  },
  "fa88022374": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル",
@@ -5295,7 +5297,7 @@
   "rent_buy": [],
   "series_tried": true,
   "urls": {
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.86172116-4f08-4319-81ae-a7fa2829d625",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.29629a51-e962-4263-9334-7f0fa418a465",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.fc03ff20-ee78-4057-80aa-380f38a7f222",
    "Netflix": "https://www.netflix.com/title/80152850",
    "Hulu": "https://www.hulu.jp/watch/100261338",
@@ -5347,7 +5349,7 @@
   "jw_year": 2026
  },
  "1423e5b43d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -5364,7 +5366,7 @@
   "jw_year": 2026
  },
  "ab83250f09": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -5378,7 +5380,7 @@
   "jw_year": 2000
  },
  "83d61e9ccd": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [
@@ -5549,7 +5551,7 @@
   "jw_year": 2022
  },
  "a6d6c3a4dd": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -5566,17 +5568,17 @@
   "series_tried": true,
   "urls": {
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.23cf9379-683d-42d6-b333-a8ebc12bd86d",
-   "Hulu": "https://www.hulu.jp/watch/100272917",
+   "Hulu": "https://www.hulu.jp/watch/100272955",
    "U-NEXT": "https://video.unext.jp/episode/SID0002815/ED00124382",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.d9e7922e-a4eb-4029-880f-167fbbc5ac9e",
    "FOD": "https://fod.fujitv.co.jp/title/g0dh/g0dh110046/",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.19a2f1d1-f3fd-4023-9d46-c8fa34df6136"
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.23cf9379-683d-42d6-b333-a8ebc12bd86d"
   },
   "jw_title": "美少女戦士セーラームーン",
   "jw_year": 1992
  },
  "7e510c5f79": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5634,7 +5636,7 @@
   "jw_year": 2018
  },
  "c45375e73e": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -5662,7 +5664,7 @@
   "jw_year": 2020
  },
  "9d3008f90f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT",
@@ -5678,7 +5680,7 @@
   "urls": {
    "Netflix": "https://www.netflix.com/title/80003477",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.72cb78ce-6156-4e22-9249-9937c217cfff",
-   "U-NEXT": "https://video.unext.jp/episode/SID0003205/ED00010535",
+   "U-NEXT": "https://video.unext.jp/episode/SID0011113/ED00056538",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.72cb78ce-6156-4e22-9249-9937c217cfff",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.72cb78ce-6156-4e22-9249-9937c217cfff"
   },
@@ -5686,7 +5688,7 @@
   "jw_year": 2009
  },
  "0212155112": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5713,7 +5715,7 @@
   "jw_year": 2026
  },
  "ef2ad400ac": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5727,8 +5729,8 @@
   "urls": {
    "Netflix": "https://www.netflix.com/title/80065146",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.cf27bad2-25e9-41db-8537-359cfb0f6795",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.9416c60c-087c-45c9-9a9b-bb603439418f",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.9416c60c-087c-45c9-9a9b-bb603439418f"
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.cf27bad2-25e9-41db-8537-359cfb0f6795",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.cf27bad2-25e9-41db-8537-359cfb0f6795"
   },
   "jw_title": "コードギアス 反逆のルルーシュ",
   "jw_year": 2006
@@ -5751,7 +5753,7 @@
   "jw_year": 2012
  },
  "73a5efcc8f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5927,7 +5929,7 @@
   "jw_year": 2022
  },
  "acb2d2e142": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -5956,7 +5958,7 @@
   "jw_year": 2026
  },
  "6f34e180a0": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -5978,14 +5980,14 @@
    "FOD": "https://fod.fujitv.co.jp/title/5h61/5h61110001/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.6c20375d-76ff-45d9-b27e-7de7fa8f038a",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.6c20375d-76ff-45d9-b27e-7de7fa8f038a",
-   "Disney+": "https://www.disneyplus.com/browse/entity-771c7ccd-a1c2-433d-b96e-365fbfac4649",
+   "Disney+": "https://www.disneyplus.com/browse/entity-62a1a22a-b4d0-493c-914c-5f30af24fe4f",
    "U-NEXT": "https://video.unext.jp/episode/SID0012714/ED00022685"
   },
   "jw_title": "ダイヤのA",
   "jw_year": 2013
  },
  "b1958380df": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -6076,7 +6078,7 @@
   "jw_year": 2023
  },
  "c4daa9e702": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "U-NEXT"
@@ -6097,7 +6099,7 @@
   "jw_year": 2020
  },
  "f04bfd3f2d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -6190,7 +6192,7 @@
   "jw_year": 2024
  },
  "055c63716a": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6243,7 +6245,7 @@
   "jw_year": 2024
  },
  "56ffbe9c04": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -6289,7 +6291,7 @@
   "jw_year": 2007
  },
  "59b056a7f3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6314,7 +6316,7 @@
   "jw_year": 1995
  },
  "d35069b36a": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル",
@@ -6332,7 +6334,7 @@
   "jw_year": 1981
  },
  "31f65aadea": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6359,7 +6361,7 @@
   "jw_year": 2011
  },
  "1a270688d7": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル"
@@ -6407,7 +6409,7 @@
   "jw_year": 2015
  },
  "fad269890a": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -6434,7 +6436,7 @@
   "jw_year": 2012
  },
  "f8e822535e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT"
@@ -6457,7 +6459,7 @@
   "jw_year": 2026
  },
  "4a23d01c9b": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -6477,7 +6479,7 @@
    "Hulu": "https://www.hulu.jp/watch/100187929",
    "U-NEXT": "https://video.unext.jp/episode/SID0011447/ED00069639",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.72b0cf5b-35d0-47e9-b942-84ffe5d5ca24",
-   "FOD": "https://fod.fujitv.co.jp/title/b12m/b12m110002/",
+   "FOD": "https://fod.fujitv.co.jp/title/d0g1/d0g1110012/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.72b0cf5b-35d0-47e9-b942-84ffe5d5ca24"
   },
   "jw_title": "デジモンアドベンチャー",
@@ -6492,7 +6494,7 @@
   "jw_year": 2004
  },
  "e7990e91e8": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -6544,7 +6546,7 @@
   "jw_year": 2024
  },
  "a147cdd69d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -6573,7 +6575,7 @@
   "jw_year": 2023
  },
  "6503b0fc91": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -6598,7 +6600,7 @@
   "jw_year": 2022
  },
  "60ccd45970": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6627,7 +6629,7 @@
   "jw_year": 2024
  },
  "0be23253fe": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6643,7 +6645,7 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/80193163",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.b8bc0a65-9621-499e-8c37-0c4adbeb9d7a",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e9d247f1-eac4-406a-8a24-bc6560e6a0fe",
    "Hulu": "https://www.hulu.jp/watch/100026216",
    "U-NEXT": "https://video.unext.jp/episode/SID0070853/ED00377448",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e9d247f1-eac4-406a-8a24-bc6560e6a0fe",
@@ -6655,7 +6657,7 @@
   "jw_year": 2017
  },
  "a641e713fc": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -6672,16 +6674,16 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e363bd5a-c966-454c-9b97-efa2bb13abdd",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e363bd5a-c966-454c-9b97-efa2bb13abdd",
    "Netflix": "https://www.netflix.com/title/80179831",
-   "Hulu": "https://www.hulu.jp/watch/100002810",
+   "Hulu": "https://www.hulu.jp/watch/100136247",
    "FOD": "https://fod.fujitv.co.jp/title/5369/5369120001/",
-   "U-NEXT": "https://video.unext.jp/episode/SID0013083/ED00087646"
+   "U-NEXT": "https://video.unext.jp/episode/SID0023540/ED00113651"
   },
   "series": "ジョジョの奇妙な冒険",
   "jw_title": "ジョジョの奇妙な冒険",
   "jw_year": 2012
  },
  "8a6520c409": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6710,7 +6712,7 @@
   "jw_year": 2026
  },
  "100f09193d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -6740,7 +6742,7 @@
   "jw_year": 2023
  },
  "a9a48897ef": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6769,7 +6771,7 @@
   "jw_year": 2026
  },
  "624903e5af": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル",
@@ -6796,7 +6798,7 @@
   "jw_year": 2023
  },
  "a977c53c3b": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -6823,7 +6825,7 @@
   "jw_year": 2021
  },
  "77c3cad5c3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -6837,7 +6839,7 @@
   "jw_year": 2026
  },
  "9649f5e9ac": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6864,7 +6866,7 @@
   "jw_year": 2022
  },
  "077d41893f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6888,8 +6890,9 @@
   "jw_year": 2025
  },
  "3dc47a369f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
+   "U-NEXT",
    "Prime Video チャンネル",
    "FOD"
   ],
@@ -6897,6 +6900,7 @@
   "rent_buy": [],
   "series_tried": true,
   "urls": {
+   "U-NEXT": "https://video.unext.jp/episode/SID0316431/ED00849529",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.2d83021e-488f-4353-80f2-5fee8ca0bdc5",
    "FOD": "https://fod.fujitv.co.jp/title/20le/20le110013/"
   },
@@ -6922,7 +6926,7 @@
   "jw_year": 2025
  },
  "de6c71ab0a": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6967,7 +6971,7 @@
   "jw_year": 1989
  },
  "ec5a269152": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -6991,7 +6995,7 @@
   "jw_year": 2026
  },
  "dadd6d1239": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7008,7 +7012,7 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/80169285",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.6cb4be2d-ec0b-4160-a99a-9d215119b8f3",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.402c44d8-864a-4d08-abae-0bc8bf240cac",
    "Disney+": "https://www.disneyplus.com/browse/entity-4ffb49f5-b14d-4d4f-ae67-f93014e4e077",
    "Hulu": "https://www.hulu.jp/watch/100028174",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.6cb4be2d-ec0b-4160-a99a-9d215119b8f3",
@@ -7021,7 +7025,7 @@
   "jw_year": 2017
  },
  "1e33520a90": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7048,7 +7052,7 @@
   "jw_year": 2026
  },
  "fde199be9d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7075,7 +7079,7 @@
   "jw_year": 2026
  },
  "ed85a57cc6": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7096,7 +7100,7 @@
   "jw_year": 2026
  },
  "aca9290de7": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7123,7 +7127,7 @@
   "jw_year": 2022
  },
  "cec130e103": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -7145,7 +7149,7 @@
   "jw_year": 2025
  },
  "db230a565f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -7165,7 +7169,7 @@
   "jw_year": 2026
  },
  "2e5ef7a4b4": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7185,14 +7189,14 @@
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.1b9e83e2-e449-4d45-8073-9a6e3a6e9824",
    "FOD": "https://fod.fujitv.co.jp/title/5a34/5a34120001/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.a273321e-974e-4f23-aa58-a814cf68115b",
-   "Hulu": "https://www.hulu.jp/watch/100232544",
+   "Hulu": "https://www.hulu.jp/watch/100044015",
    "U-NEXT": "https://video.unext.jp/episode/SID0038892/ED00221582"
   },
   "jw_title": "ぐらんぶる",
   "jw_year": 2018
  },
  "2bc4d6d677": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -7215,7 +7219,7 @@
   "jw_year": 2026
  },
  "f5ddefeb76": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7242,7 +7246,7 @@
   "jw_year": 2023
  },
  "e5196c841f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -7291,7 +7295,7 @@
   "jw_year": 2015
  },
  "b553a1f1b8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -7314,7 +7318,7 @@
   "jw_year": 2026
  },
  "f9098d7611": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT"
@@ -7333,7 +7337,7 @@
   "jw_year": 2026
  },
  "a93f25b86e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -7351,7 +7355,7 @@
    "Hulu": "https://www.hulu.jp/watch/100171183",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.22d7abd9-9142-4788-a9d5-9e2b7f4befbd",
    "Netflix": "https://www.netflix.com/title/81768306",
-   "U-NEXT": "https://video.unext.jp/episode/SID0316393/ED00853341",
+   "U-NEXT": "https://video.unext.jp/episode/SID0096088/ED00496167",
    "FOD": "https://fod.fujitv.co.jp/title/c1jf/c1jf110003/"
   },
   "jw_title": "佐々木とピーちゃん",
@@ -7564,7 +7568,7 @@
   "jw_year": 2023
  },
  "c01a108837": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -7578,7 +7582,7 @@
   "jw_year": 2014
  },
  "dc2ef16a5d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7607,7 +7611,7 @@
   "jw_year": 2024
  },
  "76cb12372b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7677,7 +7681,7 @@
   "jw_year": 2025
  },
  "820e5bcde8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "Prime Video",
@@ -7700,7 +7704,7 @@
   "jw_year": 1998
  },
  "a6dcc7f9ea": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -7800,7 +7804,7 @@
   "jw_year": 2023
  },
  "a96779f2e2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT"
   ],
@@ -7821,7 +7825,7 @@
   "jw_year": 1993
  },
  "7c9a29a15f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -7869,7 +7873,7 @@
   "jw_year": 2016
  },
  "88dc77d36d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -7895,7 +7899,7 @@
   "jw_year": 2022
  },
  "644d7c9084": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル",
    "Netflix",
@@ -7919,7 +7923,7 @@
   "jw_year": 2008
  },
  "3ea502a28d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -7944,7 +7948,7 @@
   "jw_year": 2024
  },
  "1b4927390b": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -7971,7 +7975,7 @@
   "jw_year": 2000
  },
  "0a40ea8b7a": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT",
@@ -7995,7 +7999,7 @@
   "jw_year": 2015
  },
  "28ed7c7a76": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -8020,7 +8024,7 @@
   "jw_year": 2026
  },
  "871d8f54f1": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT"
   ],
@@ -8038,7 +8042,7 @@
   "jw_year": 2012
  },
  "3422f3307b": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [
    "Prime Video"
@@ -8133,7 +8137,7 @@
   "jw_year": 2019
  },
  "7bf067833e": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -8208,7 +8212,7 @@
   "jw_year": 2010
  },
  "f1596bf6b0": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8224,9 +8228,9 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/80193163",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.b8bc0a65-9621-499e-8c37-0c4adbeb9d7a",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e9d247f1-eac4-406a-8a24-bc6560e6a0fe",
    "Hulu": "https://www.hulu.jp/watch/100026216",
-   "U-NEXT": "https://video.unext.jp/episode/SID0030227/ED00165781",
+   "U-NEXT": "https://video.unext.jp/episode/SID0070853/ED00377448",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.e9d247f1-eac4-406a-8a24-bc6560e6a0fe",
    "FOD": "https://fod.fujitv.co.jp/title/5c94/5c94110001/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.65b8729c-713a-4cd0-9dbd-31ea4c67ec92"
@@ -8235,7 +8239,7 @@
   "jw_year": 2017
  },
  "dffedd3c98": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -8300,7 +8304,7 @@
   "jw_year": 2013
  },
  "2cacaf22a3": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -8428,7 +8432,7 @@
   "jw_year": 2021
  },
  "5e84996d9d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT"
   ],
@@ -8449,7 +8453,7 @@
   "jw_year": 2012
  },
  "ca6d5c4861": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル"
@@ -8469,7 +8473,7 @@
   "jw_year": 1970
  },
  "62ae2901c6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8494,7 +8498,7 @@
   "jw_year": 2015
  },
  "d27e09bb89": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -8524,7 +8528,7 @@
   "jw_year": 2026
  },
  "aec179a990": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "U-NEXT",
@@ -8545,7 +8549,7 @@
   "jw_year": 2026
  },
  "9f16324276": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -8564,14 +8568,14 @@
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.714be59a-719a-404d-b26f-bac54d91f2cd",
    "FOD": "https://fod.fujitv.co.jp/title/5j51/5j51110002/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.36ec3f01-62ac-40f8-a668-8db565070c48",
-   "U-NEXT": "https://video.unext.jp/episode/SID0066877/ED00364543"
+   "U-NEXT": "https://video.unext.jp/episode/SID0305798/ED00829602"
   },
   "series": "乙女ゲー世界はモブに厳しい世界です",
   "jw_title": "乙女ゲー世界はモブに厳しい世界です",
   "jw_year": 2022
  },
  "2ca8fa04e4": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -8596,7 +8600,7 @@
   "jw_year": 2023
  },
  "f9d5a9ad70": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8620,7 +8624,7 @@
   "jw_year": 2026
  },
  "d15966dffb": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8649,7 +8653,7 @@
   "jw_year": 2024
  },
  "94bdbe41ba": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8680,7 +8684,7 @@
   "jw_year": 2026
  },
  "f8a2a10626": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -8706,7 +8710,7 @@
   "jw_year": 2024
  },
  "b156036dd8": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "U-NEXT",
@@ -8729,7 +8733,7 @@
   "jw_year": 2026
  },
  "82e591b95f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8756,7 +8760,7 @@
   "jw_year": 2026
  },
  "5bec01acd0": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -8781,7 +8785,7 @@
   "jw_year": 2026
  },
  "e32a2d9fe0": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8806,7 +8810,7 @@
   "jw_year": 2026
  },
  "13d223d67e": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8833,7 +8837,7 @@
   "jw_year": 2026
  },
  "c4f2dce3f6": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8860,7 +8864,7 @@
   "jw_year": 2026
  },
  "75c262a150": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8885,7 +8889,7 @@
   "jw_year": 2025
  },
  "a14c4cf647": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8914,7 +8918,7 @@
   "jw_year": 2026
  },
  "0db1066c07": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -8928,7 +8932,7 @@
   "jw_year": 2026
  },
  "077caa674f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -8951,7 +8955,7 @@
   "jw_year": 2026
  },
  "31f171e5e0": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -8969,7 +8973,7 @@
   "jw_year": 2026
  },
  "ae6c52ab07": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -8987,21 +8991,26 @@
   "jw_year": 2023
  },
  "b578476d10": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
-   "Prime Video"
+   "Prime Video",
+   "Prime Video チャンネル"
   ],
   "free": [],
-  "rent_buy": [],
+  "rent_buy": [
+   "Amazon"
+  ],
   "series_tried": true,
   "urls": {
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.356f690e-7e95-4d9a-be03-f9bb66618913"
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.356f690e-7e95-4d9a-be03-f9bb66618913",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.356f690e-7e95-4d9a-be03-f9bb66618913",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.356f690e-7e95-4d9a-be03-f9bb66618913"
   },
   "jw_title": "劇場版 僕の心のヤバイやつ",
   "jw_year": 2026
  },
  "69263f017c": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9024,7 +9033,7 @@
   "jw_year": 2026
  },
  "9ef10e3620": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9049,7 +9058,7 @@
   "jw_year": 2026
  },
  "25275ef106": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Prime Video チャンネル",
@@ -9076,7 +9085,7 @@
   "jw_year": 2024
  },
  "991197e64f": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -9099,7 +9108,7 @@
   "jw_year": 2026
  },
  "d26e887af3": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Disney+",
@@ -9119,7 +9128,7 @@
    "Disney+": "https://www.disneyplus.com/browse/entity-aa29d66a-680e-48ee-910c-cf30423cd4c7",
    "Hulu": "https://www.hulu.jp/watch/100134292",
    "FOD": "https://fod.fujitv.co.jp/title/f07z/f07z110001/",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.210bf94d-5d8c-4e71-9f72-1b9ce1579ed8",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.dcb12c33-7a50-4f15-9544-e8c1891fe6fc",
    "U-NEXT": "https://video.unext.jp/episode/SID0076933/ED00399037",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.210bf94d-5d8c-4e71-9f72-1b9ce1579ed8",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.210bf94d-5d8c-4e71-9f72-1b9ce1579ed8"
@@ -9128,7 +9137,7 @@
   "jw_year": 2023
  },
  "dd583ca601": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9148,7 +9157,7 @@
   "jw_year": 2026
  },
  "3a46929f79": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9172,7 +9181,7 @@
   "jw_year": 2026
  },
  "0b2b518199": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9197,7 +9206,7 @@
   "jw_year": 2026
  },
  "443d2d5cf7": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Netflix",
@@ -9225,7 +9234,7 @@
   "jw_year": 2023
  },
  "328add8140": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9247,7 +9256,7 @@
   "jw_year": 2026
  },
  "f1d1f7d549": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Netflix",
@@ -9276,7 +9285,7 @@
   "jw_year": 2025
  },
  "b2ea4742bc": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -9303,7 +9312,7 @@
   "jw_year": 2020
  },
  "dde6a5cae5": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9326,7 +9335,7 @@
   "jw_year": 2026
  },
  "ac07e37b21": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Hulu",
@@ -9351,7 +9360,7 @@
   "jw_year": 2019
  },
  "23ae06640a": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9380,7 +9389,7 @@
   "jw_year": 2026
  },
  "ca827c0a70": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9407,7 +9416,7 @@
   "jw_year": 2026
  },
  "cd0b2da1bb": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9432,7 +9441,7 @@
   "jw_year": 2026
  },
  "e2a28e68ba": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9459,7 +9468,7 @@
   "jw_year": 2026
  },
  "12bb4677c4": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9481,7 +9490,7 @@
   "jw_year": 2026
  },
  "b11bfefa3c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix"
   ],
@@ -9526,7 +9535,7 @@
   "jw_year": 2020
  },
  "7d7618a681": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -9554,7 +9563,7 @@
   "jw_year": 2013
  },
  "a384795dcd": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9579,7 +9588,7 @@
   "jw_year": 2019
  },
  "76c816b045": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9594,7 +9603,7 @@
   ],
   "series_tried": true,
   "urls": {
-   "Netflix": "https://www.netflix.com/title/82147615",
+   "Netflix": "https://www.netflix.com/title/80018959",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
@@ -9607,7 +9616,7 @@
   "jw_year": 2006
  },
  "260af58d9e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -9635,7 +9644,7 @@
   "jw_year": 2013
  },
  "291d0e503d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -9658,7 +9667,7 @@
   "jw_year": 2005
  },
  "3f099d1de8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9684,7 +9693,7 @@
   "jw_year": 1995
  },
  "880690415d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Netflix",
@@ -9714,7 +9723,7 @@
   "jw_year": 2021
  },
  "776e30cd1b": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9742,7 +9751,7 @@
   "jw_year": 2011
  },
  "d79b75b142": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video チャンネル",
@@ -9770,7 +9779,7 @@
   "jw_year": 2019
  },
  "5cb120c6bf": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9789,11 +9798,11 @@
   "series_tried": true,
   "urls": {
    "Netflix": "https://www.netflix.com/title/81028712",
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.d8ce9f06-a683-4dc1-a285-594fc212c25f",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.046e0429-989d-47a3-9b14-293eda3f2376",
    "Disney+": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3",
-   "U-NEXT": "https://video.unext.jp/episode/SID0062106/ED00337910",
+   "U-NEXT": "https://video.unext.jp/episode/SID0094541/ED00482153",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4d06d9df-d0f6-4bee-a006-6d17bdb7e1d3",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.d8ce9f06-a683-4dc1-a285-594fc212c25f",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.146c7689-cef9-4524-b8f5-b048410a7991",
    "Hulu": "https://www.hulu.jp/watch/100025814",
    "FOD": "https://fod.fujitv.co.jp/title/d4kd/d4kd110018/"
   },
@@ -9802,7 +9811,7 @@
   "jw_year": 2018
  },
  "7a16932e00": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -9832,7 +9841,7 @@
   "jw_year": 2017
  },
  "248ada862b": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -9862,7 +9871,7 @@
   "jw_year": 2016
  },
  "6430f44686": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9870,7 +9879,7 @@
   "urls": {}
  },
  "d69de6a33b": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9878,7 +9887,7 @@
   "urls": {}
  },
  "465049d293": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9886,7 +9895,7 @@
   "urls": {}
  },
  "537ea106d2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9894,7 +9903,7 @@
   "urls": {}
  },
  "d5dca31ad8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9902,7 +9911,7 @@
   "urls": {}
  },
  "8ea2bf8da3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9910,7 +9919,7 @@
   "urls": {}
  },
  "cbcbb74a0f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9918,7 +9927,7 @@
   "urls": {}
  },
  "6c5d49e9ee": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9926,7 +9935,7 @@
   "urls": {}
  },
  "7c88540832": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9934,7 +9943,7 @@
   "urls": {}
  },
  "20da6204c8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9942,7 +9951,7 @@
   "urls": {}
  },
  "12cf119f50": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9950,7 +9959,7 @@
   "urls": {}
  },
  "b691d9607e": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9958,7 +9967,7 @@
   "urls": {}
  },
  "da2813a902": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9966,7 +9975,7 @@
   "urls": {}
  },
  "627bb5ff4d": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9974,7 +9983,7 @@
   "urls": {}
  },
  "6fb8c7cf84": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9982,7 +9991,7 @@
   "urls": {}
  },
  "9f05aa4202": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -9991,7 +10000,7 @@
   "no_match": true
  },
  "6ebf0d87d7": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10007,7 +10016,7 @@
   "urls": {}
  },
  "4d76fa22e4": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10031,7 +10040,7 @@
   "urls": {}
  },
  "daf2290f57": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10039,7 +10048,7 @@
   "urls": {}
  },
  "bdc82479e3": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10047,7 +10056,7 @@
   "urls": {}
  },
  "15ce0203cf": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10055,7 +10064,7 @@
   "urls": {}
  },
  "b80a7c9d91": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10063,7 +10072,7 @@
   "urls": {}
  },
  "6d85a15f8d": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10079,7 +10088,7 @@
   "urls": {}
  },
  "12146b0ea3": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10087,7 +10096,7 @@
   "urls": {}
  },
  "dd5057c322": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10095,7 +10104,7 @@
   "urls": {}
  },
  "9281d5cc17": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10103,7 +10112,7 @@
   "urls": {}
  },
  "1c7e6f87af": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10111,7 +10120,7 @@
   "urls": {}
  },
  "35417c2810": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10119,7 +10128,7 @@
   "urls": {}
  },
  "b24a9181b3": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10127,7 +10136,7 @@
   "urls": {}
  },
  "53841d86e4": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10135,7 +10144,7 @@
   "urls": {}
  },
  "504a2d06f7": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10143,7 +10152,7 @@
   "urls": {}
  },
  "7b8cc82135": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10151,7 +10160,7 @@
   "urls": {}
  },
  "cda35c5e8a": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10159,7 +10168,7 @@
   "urls": {}
  },
  "f9daff23bc": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -10184,7 +10193,7 @@
   "jw_year": 2024
  },
  "342b649a31": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10209,7 +10218,7 @@
   "jw_year": 2011
  },
  "c72a1e859c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル"
@@ -10231,7 +10240,7 @@
   "jw_year": 1983
  },
  "9e72ece437": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル"
@@ -10250,7 +10259,7 @@
   "jw_year": 2026
  },
  "4963fcbca8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Prime Video チャンネル"
@@ -10269,7 +10278,7 @@
   "jw_year": 1970
  },
  "6b2e68d41f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10299,7 +10308,7 @@
   "jw_year": 2017
  },
  "0d267e4996": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10307,7 +10316,7 @@
   "urls": {}
  },
  "2f46d8cb15": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -10326,7 +10335,7 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
    "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
-   "Hulu": "https://www.hulu.jp/watch/100256654",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
    "Netflix": "https://www.netflix.com/title/81278456",
    "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
    "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
@@ -10336,7 +10345,7 @@
   "jw_year": 2020
  },
  "e5c207227c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10344,7 +10353,7 @@
   "urls": {}
  },
  "9a3a5e77ab": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Disney+",
@@ -10363,7 +10372,7 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
    "Disney+": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.82262d0a-9095-43ac-b385-609d8bb306b0",
-   "Hulu": "https://www.hulu.jp/watch/100256654",
+   "Hulu": "https://www.hulu.jp/watch/100252750",
    "Netflix": "https://www.netflix.com/title/81278456",
    "U-NEXT": "https://video.unext.jp/episode/SID0050925/ED00294388",
    "FOD": "https://fod.fujitv.co.jp/title/5f35/5f35110001/",
@@ -10374,7 +10383,7 @@
   "jw_year": 2020
  },
  "98c703e196": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10384,7 +10393,7 @@
   "jw_year": 2021
  },
  "48e95ab36c": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -10407,7 +10416,7 @@
   "jw_year": 2009
  },
  "d8118699d8": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10432,7 +10441,7 @@
   "jw_year": 2026
  },
  "de28afde0f": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video"
   ],
@@ -10446,7 +10455,7 @@
   "jw_year": 2026
  },
  "8e7ab45214": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Prime Video チャンネル"
@@ -10465,7 +10474,7 @@
   "jw_year": 2002
  },
  "31875dd152": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+",
    "Prime Video チャンネル"
@@ -10481,7 +10490,7 @@
   "jw_year": 2015
  },
  "1fa61d3ed2": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Disney+"
   ],
@@ -10495,7 +10504,7 @@
   "jw_year": 2012
  },
  "2ab320e1ce": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10524,7 +10533,7 @@
   "jw_year": 2022
  },
  "a6fe9a6bf5": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT"
@@ -10547,7 +10556,7 @@
   "jw_year": 2019
  },
  "05c764ea85": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -10564,16 +10573,16 @@
   "urls": {
    "Netflix": "https://www.netflix.com/title/70308190",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.de1e6711-21c7-46fd-9b9f-9bd7a1bb1d12",
-   "Hulu": "https://www.hulu.jp/watch/100105126",
-   "U-NEXT": "https://video.unext.jp/episode/SID0013218/ED00096169",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.8a5c1a54-d075-4786-a2fb-cbcdbc0b5620",
+   "Hulu": "https://www.hulu.jp/watch/100103097",
+   "U-NEXT": "https://video.unext.jp/episode/SID0015839/ED00194935",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.de1e6711-21c7-46fd-9b9f-9bd7a1bb1d12",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.02bce14d-e9dd-4322-9369-c5196538472f"
   },
   "jw_title": "とある科学の超電磁砲",
   "jw_year": 2009
  },
  "abe759ac7a": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -10596,7 +10605,7 @@
   "jw_year": 2011
  },
  "56c1252eef": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
@@ -10610,7 +10619,7 @@
   "jw_year": 2016
  },
  "313b596388": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10620,7 +10629,7 @@
   "jw_year": 1997
  },
  "152caa0a02": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10635,7 +10644,7 @@
   ],
   "series_tried": true,
   "urls": {
-   "Netflix": "https://www.netflix.com/title/82147615",
+   "Netflix": "https://www.netflix.com/title/80018959",
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.eb475e4b-ef22-42b8-a6d0-3973bf39d333",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f6bb45f8-96cd-4f11-a6ad-66d14d9dc498",
@@ -10647,7 +10656,7 @@
   "jw_year": 2006
  },
  "b346e294ca": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -10667,7 +10676,7 @@
   "jw_year": 2021
  },
  "ed39417185": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "FOD",
    "Hulu",
@@ -10679,7 +10688,7 @@
   "series_tried": true,
   "urls": {
    "FOD": "https://fod.fujitv.co.jp/title/5j60/5j60110001/",
-   "Hulu": "https://www.hulu.jp/watch/100105293",
+   "Hulu": "https://www.hulu.jp/watch/100108485",
    "U-NEXT": "https://video.unext.jp/episode/SID0011081/ED00064633",
    "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.69c734f7-9706-4f4e-9644-457ac3f9b963"
   },
@@ -10687,7 +10696,7 @@
   "jw_year": 1997
  },
  "78ca311313": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10704,13 +10713,13 @@
    "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.66c3ac06-d6ba-42fd-9ac5-1a3807bb6420",
    "FOD": "https://fod.fujitv.co.jp/title/5522/5522110001/",
    "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.7475973b-6882-4740-8b3a-4dfb9327ff4a",
-   "Hulu": "https://www.hulu.jp/watch/100052110"
+   "Hulu": "https://www.hulu.jp/watch/100166003"
   },
   "jw_title": "モブサイコ100",
   "jw_year": 2016
  },
  "370a2b0602": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Hulu",
@@ -10733,7 +10742,7 @@
   "jw_year": 2020
  },
  "9611b6e667": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル",
    "Netflix",
@@ -10756,7 +10765,7 @@
   "jw_year": 2023
  },
  "100ea9786c": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "FOD",
    "Netflix",
@@ -10784,7 +10793,7 @@
   "jw_year": 2014
  },
  "ef2f1339b2": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10811,7 +10820,7 @@
   "jw_year": 2009
  },
  "f9d29c4efa": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [],
   "free": [],
   "rent_buy": [],
@@ -10819,7 +10828,7 @@
   "urls": {}
  },
  "976aee8152": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "U-NEXT",
    "Hulu",
@@ -10837,7 +10846,7 @@
   "jw_year": 2018
  },
  "fc32b574d6": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "Prime Video",
@@ -10861,7 +10870,7 @@
   "jw_year": 2025
  },
  "e3afa00a96": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Netflix",
    "U-NEXT"
@@ -10884,7 +10893,7 @@
   "jw_year": 2012
  },
  "cc77e29bad": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Hulu",
    "U-NEXT",
@@ -10904,7 +10913,7 @@
   "jw_year": 2026
  },
  "d0d0372353": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video",
    "Hulu",
@@ -10929,7 +10938,7 @@
   "jw_year": 2024
  },
  "318f200ef9": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "flatrate": [
    "Prime Video チャンネル"
   ],
