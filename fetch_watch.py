@@ -87,7 +87,7 @@ todo = []
 FORCE = "--all" in sys.argv   # 毎月の配信ボタン確認では全作品を取り直す（2026-11-07）
 ONLY = {a.split("=", 1)[1] for a in sys.argv if a.startswith("--key=")}   # --key=<key> で指定した作品だけ取り直す（2026-11-10）
 # JustWatch で別作品（実写映画など）にしか結びつかない作品。空の記録にしてボタンを出さない（2026-11-09 Spider-Man → 実写映画）
-NO_MATCH = {"Spider-Man"}
+NO_MATCH = {"Spider-Man", "アイドル"}   # アイドル = 2023 年の MV（動画工房）。JustWatch の 2018 年の同名作品に結びつく（2026-12-16）
 for it in idx:
     c = cache.get(it["key"])
     if ONLY and it["key"] not in ONLY: continue
