@@ -88,6 +88,8 @@ FORCE = "--all" in sys.argv   # 毎月の配信ボタン確認では全作品を
 ONLY = {a.split("=", 1)[1] for a in sys.argv if a.startswith("--key=")}   # --key=<key> で指定した作品だけ取り直す（2026-11-10）
 # JustWatch で別作品（実写映画など）にしか結びつかない作品。空の記録にしてボタンを出さない（2026-11-09 Spider-Man → 実写映画）
 NO_MATCH = {"Spider-Man", "アイドル"}   # アイドル = 2023 年の MV（動画工房）。JustWatch の 2018 年の同名作品に結びつく（2026-12-16）
+# 同じ名前の別の版があり、検索の順番しだいで結びつく先が変わる作品。JustWatch の年を固定する（2026-12-17 ドラえもんが 1979 年版に入れ替わった）
+YEAR_FIX = {"ecea120417": 2005}
 for it in idx:
     c = cache.get(it["key"])
     if ONLY and it["key"] not in ONLY: continue
@@ -101,7 +103,7 @@ for n, it in enumerate(todo[:MAX_PER_RUN], 1):
     if it["title"] in NO_MATCH:
         cache[it["key"]] = {"date": TODAY.isoformat(), "flatrate": [], "free": [], "rent_buy": [], "series_tried": True, "urls": {}, "no_match": True}; continue
     for q in dict.fromkeys([strip_extra(it["title"]) or it["title"]] + [a for a in it.get("alts", []) if a][:1]):
-        node = pick(query(q), names, it.get("year"))
+        node = pick(query(q), names, YEAR_FIX.get(it["key"]) or it.get("year"))
         time.sleep(0.4)
         if node: break
     series = None

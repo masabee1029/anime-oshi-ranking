@@ -1,6 +1,50 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "items": [
+  {
+   "url": "https://abema.tv/video/title/25-254",
+   "names": [
+    "佐々木とピーちゃん",
+    "佐々木とピーちゃん シーズン２"
+   ],
+   "episodes": 12,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/593-18",
+   "names": [
+    "凶乱令嬢ニア・リストン",
+    "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
+   ],
+   "episodes": 11,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/210-21",
+   "names": [
+    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
+   ],
+   "episodes": 11,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/675-14",
+   "names": [
+    "PSYREN -サイレン-"
+   ],
+   "episodes": 1,
+   "ok": true
+  },
+  {
+   "url": "https://abema.tv/video/title/194-30",
+   "names": [
+    "冰剣の魔術師が世界を統べる",
+    "冰剣の魔術師が世界を統べるⅡ"
+   ],
+   "episodes": 13,
+   "ok": true
+  },
   {
    "url": "https://abema.tv/video/title/26-272",
    "names": [
@@ -71,36 +115,9 @@
    "ok": true
   },
   {
-   "url": "https://abema.tv/video/title/25-254",
-   "names": [
-    "佐々木とピーちゃん",
-    "佐々木とピーちゃん シーズン２"
-   ],
-   "episodes": 13,
-   "ok": true
-  },
-  {
    "url": "https://abema.tv/video/title/149-35",
    "names": [
     "転生ゴブリンだけど質問ある？"
-   ],
-   "episodes": 13,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/593-18",
-   "names": [
-    "凶乱令嬢ニア・リストン",
-    "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
-   ],
-   "episodes": 12,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/210-21",
-   "names": [
-    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
-    "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
    ],
    "episodes": 12,
    "ok": true
@@ -114,20 +131,11 @@
    "ok": true
   },
   {
-   "url": "https://abema.tv/video/title/194-30",
-   "names": [
-    "冰剣の魔術師が世界を統べる",
-    "冰剣の魔術師が世界を統べるⅡ"
-   ],
-   "episodes": 13,
-   "ok": true
-  },
-  {
    "url": "https://abema.tv/video/title/189-92",
    "names": [
     "世界最強の魔女、始めました"
    ],
-   "episodes": 10,
+   "episodes": 11,
    "ok": true
   },
   {
@@ -146,14 +154,6 @@
     "転生したら剣でした 第2期"
    ],
    "episodes": 12,
-   "ok": true
-  },
-  {
-   "url": "https://abema.tv/video/title/675-14",
-   "names": [
-    "PSYREN -サイレン-"
-   ],
-   "episodes": 9,
    "ok": true
   },
   {
@@ -177,7 +177,7 @@
    "names": [
     "貸した魔力は【リボ払い】で強制徴収"
    ],
-   "episodes": 12,
+   "episodes": 11,
    "ok": true
   },
   {
@@ -185,7 +185,7 @@
    "names": [
     "塩対応の佐藤さんが俺にだけ甘い"
    ],
-   "episodes": 11,
+   "episodes": 10,
    "ok": true
   },
   {
@@ -193,7 +193,7 @@
    "names": [
     "生徒会にも穴はある！"
    ],
-   "episodes": 11,
+   "episodes": 1,
    "ok": true
   },
   {
