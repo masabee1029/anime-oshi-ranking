@@ -368,8 +368,8 @@
   },
   "DMM TV": {
    "date": "2026-12-18",
-   "id": "6aujz6ier9km95i7stbcjnqoh",
-   "name": "杖と剣のウィストリア"
+   "id": "u4nmd6p2bk6teqh32ot4p69g1",
+   "name": "杖と剣のウィストリア Season2"
   }
  },
  "257510bfe3": {
@@ -1204,15 +1204,10 @@
   }
  },
  "7c05a49116": {
-  "ABEMA": {
-   "date": "2026-12-18",
-   "id": "26-24agzukmebpc",
-   "name": "鋼の錬金術師 FULLMETAL ALCHEMIST"
-  },
   "DMM TV": {
    "date": "2026-12-18",
-   "id": "18ciuvd33toh6phwae3iesqrj",
-   "name": "鋼の錬金術師 FULLMETAL ALCHEMIST"
+   "id": "batkfsjao6y2f2yxqb00baokx",
+   "name": "鋼の錬金術師"
   }
  },
  "7c1c4bb955": {
@@ -1692,8 +1687,8 @@
  "a384795dcd": {
   "DMM TV": {
    "date": "2026-12-18",
-   "id": "7as2xjhyg1hui5afoh2e5qg0q",
-   "name": "ヴィンランド・サガ"
+   "id": "py2pj7wis2597duq66pbe513u",
+   "name": "ヴィンランド・サガ SEASON 2"
   }
  },
  "a3c773c529": {
@@ -2169,8 +2164,8 @@
  "ca6d5c4861": {
   "DMM TV": {
    "date": "2026-12-18",
-   "id": "my7c4z3ip3ubx7e2br1ajugen",
-   "name": "あしたのジョー"
+   "id": "16obmhahuhajnnpbat1p3kttm",
+   "name": "あしたのジョー2"
   }
  },
  "ca827c0a70": {
@@ -2793,8 +2788,8 @@
  "f1ed7d7b20": {
   "DMM TV": {
    "date": "2026-12-18",
-   "id": "8qedz0fbh8zbvuw2bguztd1fm",
-   "name": "僕の心のヤバイやつ"
+   "id": "kssy7kx7in93jd3k6o8ztsg7y",
+   "name": "僕の心のヤバイやつ 第２期"
   }
  },
  "f24151a2ee": {
@@ -2850,6 +2845,11 @@
   "ABEMA": {
    "date": "2026-12-18",
    "id": "25-19naihwytenh",
+   "name": "STEINS;GATE"
+  },
+  "DMM TV": {
+   "date": "2026-12-18",
+   "id": "hse369gsfnyunuhz99gfu68r9",
    "name": "STEINS;GATE"
   }
  },
@@ -2965,6 +2965,27 @@
    "date": "2026-12-18",
    "id": "r30o0139j7d3oayigxg038qxg",
    "name": "黄泉のツガイ"
+  }
+ },
+ "3a32930935": {
+  "DMM TV": {
+   "date": "2026-12-18",
+   "id": "2uqzmkwfkhj8rgmmndum7nrpz",
+   "name": "劇場版 呪術廻戦 0"
+  }
+ },
+ "f8b249c2de": {
+  "DMM TV": {
+   "date": "2026-12-18",
+   "id": "2uqzmkwfkhj8rgmmndum7nrpz",
+   "name": "劇場版 呪術廻戦 0"
+  }
+ },
+ "a10cb1be2f": {
+  "DMM TV": {
+   "date": "2026-12-18",
+   "id": "br2f9ds6tog8174whcwj5oak9",
+   "name": "劇場版少女☆歌劇レヴュースタァライト"
   }
  }
 }
