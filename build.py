@@ -599,11 +599,16 @@ body = """<h1>国内いま人気のアニメ TOP30（全配信サービス合算
                      "chg": chg_badge(r["rank"], r["title"], PREV_F)} for r in flm[:20]], label="Filmarks 話題のアニメ", href="now-japan.html"))
 write("now-japan.html", page("国内いま人気のアニメ TOP30", body, "日本の配信サービス全体で今月人気のアニメランキング", banner="now-japan", hero=True))
 
+# 2026-12-23: 「世界で一番人気のアニメ」「世界 アニメランキング 1位は」で探す人に、題・説明文・冒頭で先に 1〜3 位を答える（毎月の集計で自動で入れ替わる）
+_top3 = [i["title"] for i in now_items(now_w, n=3)]
+_w_title = ("世界で一番人気のアニメは？いま1位は%s｜世界の人気アニメランキング TOP30" % _top3[0]) if _top3 else "世界の人気アニメランキング TOP30｜いま世界一人気なアニメは？"
+_w_ans = ("いま世界で一番人気のアニメは「%s」。2位は「%s」、3位は「%s」です（27か国の配信ランキングを合算、%s 集計）。" % (_top3[0], _top3[1], _top3[2], snap)) if len(_top3) == 3 else "いまの1位がひと目でわかります。"
 body = """<h1>世界の人気アニメランキング TOP30（いま・27か国の配信を合算）</h1>
-<p class="lead">世界のファンがいま夢中な作品が、ひと目でわかります。世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。</p>
+<p class="lead">""" + esc(_w_ans) + """</p>
+<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。</p>
 %s%s""" % (esc(snap), trend_chart(now_w, PREV_W, h2="人気の大きさ（TOP10）", more=""), rank_list(now_items(now_w, prev=PREV_W), label="世界いま人気（27か国合算）", href="now-world.html"))
 # 2026-12-08: 題と説明を、実際に検索された言葉（世界の人気アニメランキング・世界一人気なアニメ・1位は）に合わせた
-write("now-world.html", page("世界の人気アニメランキング TOP30｜いま世界一人気なアニメは？", body, "世界の人気アニメランキング。27か国の配信ランキングを合算した今月の TOP30 です。%s" % (("いまの1位は「%s」。" % now_w[0]["title_ja"]) if (now_w and now_w[0].get("title_ja")) else "いまの1位がひと目でわかります。"), banner="now-world", hero=True))
+write("now-world.html", page(_w_title, body, _w_ans + "今月の世界の人気アニメランキング TOP30 と、先月からの順位の動きも見られます。", banner="now-world", hero=True))
 
 # ---------- 歴代・世界評価 ----------
 def anilist_items(rows, n=100):
