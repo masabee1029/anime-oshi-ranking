@@ -244,10 +244,11 @@ PROFILE = ("見に来てくださって、ありがとうございます。あ�
 # 2026-12-04 本人指示: 配信サービスの正規バナー画像（A8.net の広告リンクコードそのまま）をボタンの下に 1 枚
 SVC_BANNER = ('<div class="adimg">%s</div>' % CFG["streaming_banner_html"]) if CFG.get("streaming_banner_html") else ""
 
-def sidebar(rel):
+def sidebar(rel, abema=True):
+    """abema=False: ABEMA で観られない作品のページ。「ABEMAで観る」を出すと行っても観られないので、枠ごと出さない（2026-12-23）"""
     rank = "".join('<li><a href="%s%s">%s</a></li>' % (rel, h, t) for h, t in NAV[1:])
     svc = "".join('<a class="sbtn" rel="nofollow sponsored noopener" target="_blank" href="%s" style="--bc:%s">%s</a>'
-                  % (esc(x["url"]), esc(x.get("color", "#ff6b9d")), esc(x["name"])) for x in CFG.get("streaming", []) if x.get("url"))
+                  % (esc(x["url"]), esc(x.get("color", "#ff6b9d")), esc(x["name"])) for x in CFG.get("streaming", []) if x.get("url") and (abema or not x["name"].startswith("ABEMA")))
     sis = "".join('<li><a href="https://masabee1029.github.io/%s/" target="_blank" rel="noopener">%s</a></li>' % (p, esc(n)) for n, p in SISTER_SITES)
     return ('<aside class="side">'
             '<div class="sbox"><div class="sh">運営者</div><div class="prof"><div class="avatar">推</div><p>%s</p></div>'
@@ -281,7 +282,7 @@ def share_box():
             '<a class="sl" rel="noopener" target="_blank" href="https://social-plugins.line.me/lineit/share?url=\x00URLQ\x00">LINEで送る</a>'
             '<a class="sb" rel="noopener" target="_blank" href="https://b.hatena.ne.jp/entry/panel/?url=\x00URLQ\x00">はてブ</a></div>')
 
-def page(title, body, desc="", path_depth=0, banner=None, hero=False):
+def page(title, body, desc="", path_depth=0, banner=None, hero=False, abema=True):
     """banner: ページ用サムネイル名（assets/banner/<name>.jpg）。hero=True でページ上部にも表示"""
     rel = "../" * path_depth
     og_img = ("banner/%s.jpg" % banner) if banner in BANNERS else "thumbnail.jpg"
@@ -301,7 +302,7 @@ def page(title, body, desc="", path_depth=0, banner=None, hero=False):
         body = '<p class="crumb"><a href="%sindex.html">トップ</a> › %s</p>' % (rel, esc(title)) + body
     if not is_fixed:
         body += share_box() + author_box(rel)
-    body = '<div class="layout"><main>%s</main>%s</div>' % (body, sidebar(rel))
+    body = '<div class="layout"><main>%s</main>%s</div>' % (body, sidebar(rel, abema))
     if "data-anim" in body: body += ANIM_JS
     if '<ol class="rank">' in body: body += RANK_JS
     ld_tag = '<script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False)
@@ -1284,7 +1285,7 @@ for k, d in TITLE_DB.items():
             '<h2>Blu-ray・原作・グッズ</h2>' + shop_buttons(t) +
             next_block(k))
     desc = "%sはどこで観られる？配信サービス・ランキング順位・%sまとめ" % (t, "名言・" if kg else "")
-    write("anime/%s.html" % k, page("%sはどこで観られる？配信・ランキングまとめ" % t, body, desc, 1))
+    write("anime/%s.html" % k, page("%sはどこで観られる？配信・ランキングまとめ" % t, body, desc, 1, abema="ABEMA" in (vod_buttons(t) or "")))
 json.dump(index_out, open(os.path.join(HERE, "titles_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---------- 固定ページ ----------
