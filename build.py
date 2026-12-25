@@ -282,7 +282,7 @@ def share_box():
             '<a class="sl" rel="noopener" target="_blank" href="https://social-plugins.line.me/lineit/share?url=\x00URLQ\x00">LINEで送る</a>'
             '<a class="sb" rel="noopener" target="_blank" href="https://b.hatena.ne.jp/entry/panel/?url=\x00URLQ\x00">はてブ</a></div>')
 
-def page(title, body, desc="", path_depth=0, banner=None, hero=False, abema=True):
+def page(title, body, desc="", path_depth=0, banner=None, hero=False, abema=True, seo=""):
     """banner: ページ用サムネイル名（assets/banner/<name>.jpg）。hero=True でページ上部にも表示"""
     rel = "../" * path_depth
     og_img = ("banner/%s.jpg" % banner) if banner in BANNERS else "thumbnail.jpg"
@@ -328,7 +328,7 @@ def page(title, body, desc="", path_depth=0, banner=None, hero=False, abema=True
 <p>本サイトはアフィリエイト広告（Amazonアソシエイト・楽天アフィリエイト等）を利用しています。</p>
 <p><a href="%sabout.html">このサイトについて</a> ・ <a href="%sprivacy.html">プライバシーポリシー</a> ・ <a href="%s">お問い合わせ</a></p>
 <p>&copy; %s</p>
-</footer></body></html>""" % (esc(title), esc(site), esc(desc or title), esc(site), esc(title), esc(CFG["site_url"]), og_img,
+</footer></body></html>""" % (esc(seo or title), esc(site), esc(desc or title), esc(site), esc(seo or title), esc(CFG["site_url"]), og_img,
        ('<meta name="google-site-verification" content="%s">\n' % esc(CFG["google_site_verification"])) if CFG.get("google_site_verification") else "",
        GA_TAG, ld_tag, rel, rel, esc(site).replace("推し", "<b>推し</b>", 1), nav, body, TODAY,
                               rel, rel, esc(contact), esc(site))
@@ -588,8 +588,13 @@ def now_items(rows, n=30, prev=None):
                     "alts": (r.get("title"), r.get("title_ja"), r.get("original_title"))})
     return out
 
-body = """<h1>国内いま人気のアニメ TOP30（全配信サービス合算）</h1>
-<p class="lead">いま日本で観られているアニメが、ひと目でわかります。Netflix・Prime Video・U-NEXT・dアニメストア・Disney+・Hulu などの国内ランキングを合算しました（集計日 %s、毎月更新）。</p>
+# 2026-12-26: 「アニメランキング 今」「最近 アニメ 人気」「アニメ 人気ランキング 日本」で探す人に、題・説明文・冒頭で先に 1〜3 位を答える
+_top3j = [(i["title"] if len(i["title"]) <= 24 else i["title"][:20] + "…") for i in now_items(now_j, n=3)]
+_j_ans = ("いま日本で一番人気のアニメは「%s」。2位は「%s」、3位は「%s」です（国内の配信ランキングを合算、%s 集計）。" % (_top3j[0], _top3j[1], _top3j[2], snap)) if len(_top3j) == 3 else "いま日本で観られているアニメが、ひと目でわかります。"
+_j_title = "いま人気のアニメランキング 日本 TOP30" + ("｜最近の1位は%s" % _top3j[0] if _top3j else "")
+body = """<h1>いま人気のアニメランキング 日本 TOP30（全配信サービス合算）</h1>
+<p class="lead">""" + esc(_j_ans) + """</p>
+<p class="lead">Netflix・Prime Video・U-NEXT・dアニメストア・Disney+・Hulu などの国内ランキングを合算しました（集計日 %s、毎月更新）。</p>
 %s%s
 <h2>Filmarks で話題のアニメ</h2>
 <p class="lead">観た人の声で選びたいあなたに。レビューサイト Filmarks の「話題のアニメ」です。数字は5点満点の平均評価。</p>
@@ -598,7 +603,7 @@ body = """<h1>国内いま人気のアニメ TOP30（全配信サービス合算
          rank_list(now_items(now_j, prev=PREV_J), label="国内いま人気（全配信合算）", href="now-japan.html"),
          rank_list([{"rank": r["rank"], "title": r["title"], "sub": "評価 %s / 5.0" % r["score_5"], "img": cover(r["title"]),
                      "chg": chg_badge(r["rank"], r["title"], PREV_F)} for r in flm[:20]], label="Filmarks 話題のアニメ", href="now-japan.html"))
-write("now-japan.html", page("国内いま人気のアニメ TOP30", body, "日本の配信サービス全体で今月人気のアニメランキング", banner="now-japan", hero=True))
+write("now-japan.html", page(_j_title, body, _j_ans + "最近人気のアニメ TOP30 と、先月からの順位の動きも見られます。", banner="now-japan", hero=True))
 
 # 2026-12-23: 「世界で一番人気のアニメ」「世界 アニメランキング 1位は」で探す人に、題・説明文・冒頭で先に 1〜3 位を答える（毎月の集計で自動で入れ替わる）
 _top3 = [i["title"] for i in now_items(now_w, n=3)]
@@ -606,7 +611,7 @@ _w_title = ("世界で一番人気のアニメは？いま1位は%s｜世界の�
 _w_ans = ("いま世界で一番人気のアニメは「%s」。2位は「%s」、3位は「%s」です（27か国の配信ランキングを合算、%s 集計）。" % (_top3[0], _top3[1], _top3[2], snap)) if len(_top3) == 3 else "いまの1位がひと目でわかります。"
 body = """<h1>世界の人気アニメランキング TOP30（いま・27か国の配信を合算）</h1>
 <p class="lead">""" + esc(_w_ans) + """</p>
-<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。</p>
+<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。日本だけの順位は<a href="now-japan.html">いま人気のアニメランキング 日本 TOP30</a>で見られます。</p>
 %s%s""" % (esc(snap), trend_chart(now_w, PREV_W, h2="人気の大きさ（TOP10）", more=""), rank_list(now_items(now_w, prev=PREV_W), label="世界いま人気（27か国合算）", href="now-world.html"))
 # 2026-12-08: 題と説明を、実際に検索された言葉（世界の人気アニメランキング・世界一人気なアニメ・1位は）に合わせた
 write("now-world.html", page(_w_title, body, _w_ans + "今月の世界の人気アニメランキング TOP30 と、先月からの順位の動きも見られます。", banner="now-world", hero=True))
@@ -1094,8 +1099,12 @@ body = (("""<section class="hero hero-img"><h1 class="vh">%s</h1>
        mini(anilist_items(world), "best-world.html", "歴代・世界評価"),
        mini([{"rank": r["rank"], "title": r["title"], "chg": chg_badge(r["rank"], r["title"], PREV_F)} for r in flm], "now-japan.html", "Filmarks 話題"),
        svc_cards, esc(season_label))
-body = body.replace('<div class="grid">', trend_chart(now_w, PREV_W) + '<div class="grid">', 1)
-write("index.html", page("トップ", body, "あなたが今夜観る1本が見つかる。配信ランキングと歴代評価でえらぶおすすめアニメ"))
+# 2026-12-26: 題が「トップ」のままだったので、検索された言葉（推しアニメ・アニメランキング・歴代 人気アニメ）に合わせ、冒頭で 1 位を先に答える（毎月の集計で自動で入れ替わる）
+_best1 = [i["title"] for i in anilist_items(world)[:1]]
+_i_ans = ("いま1位のアニメは、日本が「%s」、世界が「%s」、歴代の世界評価が「%s」です。" % (_top3j[0], _top3[0], _best1[0])) if (_top3j and _top3 and _best1) else ""
+body = body.replace('<div class="grid">', ('<p class="lead">%s</p>' % esc(_i_ans) if _i_ans else "") + trend_chart(now_w, PREV_W) + '<div class="grid">', 1)
+write("index.html", page("トップ", body, "推しアニメが見つかる人気アニメランキング。" + _i_ans + "いまの日本・世界、歴代、配信サービス別、ジャンル別、年別の順位を毎月更新で見られます。",
+                         seo="人気アニメランキング【いま・歴代・配信サービス別】あなたの推しアニメが見つかる"))
 
 # ---------- 作品の個別ページ ----------
 def pv_block(k):
