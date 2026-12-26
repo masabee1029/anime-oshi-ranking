@@ -611,7 +611,7 @@ _w_title = ("世界で一番人気のアニメは？いま1位は%s｜世界の�
 _w_ans = ("いま世界で一番人気のアニメは「%s」。2位は「%s」、3位は「%s」です（27か国の配信ランキングを合算、%s 集計）。" % (_top3[0], _top3[1], _top3[2], snap)) if len(_top3) == 3 else "いまの1位がひと目でわかります。"
 body = """<h1>世界の人気アニメランキング TOP30（いま・27か国の配信を合算）</h1>
 <p class="lead">""" + esc(_w_ans) + """</p>
-<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。日本だけの順位は<a href="now-japan.html">いま人気のアニメランキング 日本 TOP30</a>で見られます。</p>
+<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。日本だけの順位は<a href="now-japan.html">いま人気のアニメランキング 日本 TOP30</a>で、歴代の評価順は<a href="best-world.html">世界アニメランキング 歴代TOP100</a>で見られます。</p>
 %s%s""" % (esc(snap), trend_chart(now_w, PREV_W, h2="人気の大きさ（TOP10）", more=""), rank_list(now_items(now_w, prev=PREV_W), label="世界いま人気（27か国合算）", href="now-world.html"))
 # 2026-12-08: 題と説明を、実際に検索された言葉（世界の人気アニメランキング・世界一人気なアニメ・1位は）に合わせた
 write("now-world.html", page(_w_title, body, _w_ans + "今月の世界の人気アニメランキング TOP30 と、先月からの順位の動きも見られます。", banner="now-world", hero=True))
@@ -627,12 +627,17 @@ def anilist_items(rows, n=100):
                     "alts": (r.get("title_romaji"), r.get("title_english"))})
     return out
 
-body = """<h1>歴代アニメ 世界評価ランキング TOP100</h1>
-<p class="lead">長く愛される名作から、あなたの次の1本を選べます。世界最大級のアニメデータベース AniList の平均スコア順で、海外ファンからの評価の高さを示します。</p>
+# 2026-12-27: 「世界アニメランキング 歴代」で探す人に、題・説明文・冒頭で先に 1〜3 位を答える（毎月の集計で自動で入れ替わる）
+_b3 = [(i["title"], world[k].get("average_score") or world[k].get("mean_score")) for k, i in enumerate(anilist_items(world, n=3))]
+_b_title = ("世界アニメランキング 歴代TOP100｜評価1位は%s" % _b3[0][0]) if _b3 else "世界アニメランキング 歴代TOP100"
+_b_ans = ("歴代アニメの世界ランキング1位は「%s」（%s点）。2位は「%s」（%s点）、3位は「%s」（%s点）です。世界最大級のアニメデータベース AniList の平均スコア順（100点満点、同じ点数もあります）。" % (_b3[0] + _b3[1] + _b3[2])) if len(_b3) == 3 else "世界最大級のアニメデータベース AniList の平均スコア順です。"
+body = """<h1>世界アニメランキング 歴代TOP100（海外ファンの評価順）</h1>
+<p class="lead">""" + esc(_b_ans) + """</p>
+<p class="lead">長く愛される名作から、あなたの次の1本を選べます。いま配信で観られている順は<a href="now-world.html">世界の人気アニメランキング TOP30</a>で見られます。</p>
 %s%s""" % (decade_chart("名作TOP100は、いつの作品？", [int(r["season_year"]) if str(r.get("season_year") or "").isdigit() else None for r in world[:100]],
                        "歴代・世界評価 TOP100 の作品を、放送・公開された年代ごとに数えました。"),
            rank_list(anilist_items(world), label="歴代・世界評価", href="best-world.html"))
-write("best-world.html", page("歴代アニメ 世界評価ランキング TOP100", body, "AniList 平均スコアによる歴代アニメ世界評価TOP100", banner="best-world", hero=True))
+write("best-world.html", page(_b_title, body, _b_ans + "4位から100位までと、いつの時代の作品が多いかも見られます。", banner="best-world", hero=True))
 
 # ---------- Netflix ----------
 def nf_items(rows, n=30, views=True, prev=None):
