@@ -249,7 +249,9 @@ def sidebar(rel, abema=True):
     rank = "".join('<li><a href="%s%s">%s</a></li>' % (rel, h, t) for h, t in NAV[1:])
     svc = "".join('<a class="sbtn" rel="nofollow sponsored noopener" target="_blank" href="%s" style="--bc:%s">%s</a>'
                   % (esc(x["url"]), esc(x.get("color", "#ff6b9d")), esc(x["name"])) for x in CFG.get("streaming", []) if x.get("url") and (abema or not x["name"].startswith("ABEMA")))
-    sis = "".join('<li><a href="https://masabee1029.github.io/%s/" target="_blank" rel="noopener">%s</a></li>' % (p, esc(n)) for n, p in SISTER_SITES)
+    # 2026-12-28 本人指示: ヒロイン図鑑・漫画さがしナビと相互リンク（住所が別なので URL をそのまま書く）
+    sis = "".join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (u, esc(n)) for n, u in (('勝ち負けなんてどうでもいい。あなたの推しは必ずいる（アニメヒロイン図鑑）', 'https://oshi-heroine.github.io/'), ('次に読む漫画さがしナビ', 'https://manga-sagaso.github.io/')))
+    sis += "".join('<li><a href="https://masabee1029.github.io/%s/" target="_blank" rel="noopener">%s</a></li>' % (p, esc(n)) for n, p in SISTER_SITES)
     return ('<aside class="side">'
             '<div class="sbox"><div class="sh">運営者</div><div class="prof"><div class="avatar">推</div><p>%s</p></div>'
             '<a class="more" href="%sabout.html">このサイトについて</a></div>'
