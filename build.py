@@ -613,7 +613,7 @@ _w_title = ("世界で一番人気のアニメは？いま1位は%s｜世界の�
 _w_ans = ("いま世界で一番人気のアニメは「%s」。2位は「%s」、3位は「%s」です（27か国の配信ランキングを合算、%s 集計）。" % (_top3[0], _top3[1], _top3[2], snap)) if len(_top3) == 3 else "いまの1位がひと目でわかります。"
 body = """<h1>世界の人気アニメランキング TOP30（いま・27か国の配信を合算）</h1>
 <p class="lead">""" + esc(_w_ans) + """</p>
-<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。日本だけの順位は<a href="now-japan.html">いま人気のアニメランキング 日本 TOP30</a>で、歴代の評価順は<a href="best-world.html">世界アニメランキング 歴代TOP100</a>で見られます。</p>
+<p class="lead">世界27か国の Netflix・Prime Video・Disney+・Crunchyroll・Hulu・HBO Max・Apple TV+ のランキングを合算しました（集計日 %s）。日本だけの順位は<a href="now-japan.html">いま人気のアニメランキング 日本 TOP30</a>で、歴代の評価順は<a href="best-world.html">世界アニメランキング 歴代TOP100</a>で、Netflix だけの順位は<a href="netflix.html">Netflix アニメランキング 世界・日本</a>で見られます。</p>
 %s%s""" % (esc(snap), trend_chart(now_w, PREV_W, h2="人気の大きさ（TOP10）", more=""), rank_list(now_items(now_w, prev=PREV_W), label="世界いま人気（27か国合算）", href="now-world.html"))
 # 2026-12-08: 題と説明を、実際に検索された言葉（世界の人気アニメランキング・世界一人気なアニメ・1位は）に合わせた
 write("now-world.html", page(_w_title, body, _w_ans + "今月の世界の人気アニメランキング TOP30 と、先月からの順位の動きも見られます。", banner="now-world", hero=True))
@@ -653,7 +653,14 @@ def nf_items(rows, n=30, views=True, prev=None):
                     "chg": chg_badge(r["rank"], r["show_title"], prev), "alts": (r["show_title"],)})
     return out
 
-body = """<h1>Netflix アニメランキング</h1>
+# 2026-12-29: 題・説明・冒頭を、検索された言葉（ネットフリックス アニメランキング 世界）に合わせ、先に1〜3位を答える（自動で入れ替わる）
+def _nf_t(r): return r.get("anime_title_ja") or r["show_title"]
+_n_title = ("Netflix アニメランキング 世界・日本｜世界1位は%s" % _nf_t(nf_g[0])) if nf_g else "Netflix アニメランキング 世界・日本"
+_n_ans = ("Netflix（ネットフリックス）のアニメ世界ランキング1位は「%s」（累計%s万回再生）、2位は「%s」、3位は「%s」です。日本でTOP10に入った週がいちばん多いのは%s（%s週）。" % (
+    _nf_t(nf_g[0]), format(int(float(nf_g[0]["views"] or 0)) // 10000, ","), _nf_t(nf_g[1]), _nf_t(nf_g[2]),
+    "と".join("「%s」" % _nf_t(r) for r in nf_c if r["weeks"] == nf_c[0]["weeks"]), nf_c[0]["weeks"])) if len(nf_g) > 2 and nf_c else ""
+body = """<h1>Netflix アニメランキング 世界・日本</h1>
+<p class="lead">""" + esc(_n_ans) + """</p>
 <h2>世界 TOP30（公式週間TOP10の累計）</h2>
 <p class="lead">Netflix 公式「Tudum Top 10」の世界集計。再生回数は Netflix が公表している唯一の公式数字です。</p>
 %s%s
@@ -666,7 +673,7 @@ body = """<h1>Netflix アニメランキング</h1>
          bar_chart("日本でTOP10に入った週の数（TOP10）", [(tlink(r.get("anime_title_ja") or r["show_title"]), int(r["weeks"] or 0), "%s週" % r["weeks"], "") for r in nf_c[:10]],
                    "日本の Netflix 週間TOP10に入った週の数です。長いほど、長く観られ続けています。"),
          rank_list(nf_items(nf_c, views=False, prev=PREV_NJ), label="Netflix 日本", href="netflix.html"))
-write("netflix.html", page("Netflix アニメランキング 世界・日本", body, "Netflix公式Top10に基づくアニメの世界・日本ランキング", banner="netflix", hero=True))
+write("netflix.html", page(_n_title, body, _n_ans + "Netflix 公式の週間TOP10を合計した、世界と日本のTOP30です。", banner="netflix", hero=True))
 
 
 # ---------- 配信サービス別・国別 ----------
