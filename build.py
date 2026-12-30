@@ -223,7 +223,7 @@ def goods_block(t, item, why):
             % (esc(q), esc(why), esc(q), "".join(shops)))
 
 # ---------- ページ枠 ----------
-NAV = [("index.html", "トップ"), ("season.html", "今季アニメ"), ("prev-season.html", "前季アニメ"), ("seasons.html", "シーズン別"), ("now-japan.html", "国内いま人気"), ("now-world.html", "世界いま人気"),
+NAV = [("index.html", "トップ"), ("season.html", "今季アニメ"), ("prev-season.html", "前季アニメ"), ("seasons.html", "シーズン別"), ("forecast.html", "次に来る予想"), ("now-japan.html", "国内いま人気"), ("now-world.html", "世界いま人気"),
        ("best-world.html", "歴代・世界評価"), ("netflix.html", "Netflix"), ("services.html", "配信サービス別"), ("country.html", "国別"), ("genre.html", "ジャンル別"),
        ("year.html", "年別")]
 
@@ -1067,6 +1067,59 @@ body = ("<h1>シーズン別アニメランキング</h1><p class=\"lead\">あ�
         + "<h2>過去のシーズン</h2>" + rows_html)
 SEASONS_BODY = body
 
+# ---------- 次に来るアニメ予想と答え合わせ（2026-12-30 本人指示「公開して」） ----------
+# 予想は forecast.json に固定して書き換えない。毎週の数字は forecast_weekly.py が forecast_log.json にためる
+FC = read_json(os.path.join(HERE, "forecast.json")) if os.path.exists(os.path.join(HERE, "forecast.json")) else {"seasons": []}
+FC_LOG = read_json(os.path.join(HERE, "forecast_log.json")) if os.path.exists(os.path.join(HERE, "forecast_log.json")) else {}
+def jday(d): return "%d年%d月%d日" % tuple(int(x) for x in d.split("-"))
+def man(n): return "%s" % format(n, ",") if n < 10000 else "約%s万" % format(round(n / 10000), ",")
+def forecast_season(s):
+    y, c = s["key"].split("-"); items = s["items"]; top = items[:10]; n_all = len(items); res = s.get("result")
+    m0 = {"冬": 1, "春": 4, "夏": 7, "秋": 10}[c]
+    after = {d: v for d, v in FC_LOG.get("after:" + s["key"], {}).items() if d >= "%s-%02d-15" % (y, m0)}   # 放送が始まってから見せる
+    last = res["date"] if res else (max(after) if after else None)
+    rk = {}
+    if res: rk = res["rank"]
+    elif last: rk = {k: i for i, k in enumerate(sorted(after[last], key=lambda k: -after[last][k]), 1)}
+    rows = []
+    for i, x in enumerate(top, 1):
+        r = rk.get(str(x["id"]))
+        now = ('<div class="meta"><b>%s %d位</b>（予想%d位）%s</div>' % ("答え合わせ" if res else "いまの順位", r, i, "｜トップ10に入りました" if res and r <= 10 else "")) if r else ""
+        sub = "放送前に登録した人 %s人（%d作品中%d位）" % (format(x["p"], ","), n_all, x["popr"])
+        ht = "ピッコマのハート %s" % man(x["pic"]) if x.get("pic") else "漫画サービスの数字なし"
+        shop = shop_buttons(x["shop"]).split('<div class="shop"><span class="shop-lb">この作品を配信で観る')[0]
+        rows.append('<li><span class="rk">%d</span>%s<div class="body"><div class="tt">%s</div><div class="sub">%s</div><div class="meta">%s</div>%s%s</div></li>'
+                    % (i, img(x.get("cover"), x["title"]), tlink(x["title"]), sub, ht, now, shop))
+    if res: st = "<b>%sに答え合わせをしました。トップ10のうち %d 作品が当たりました。</b>" % (jday(res["date"]), res["hit"])
+    elif last: st = "%sの時点で、トップ10のうち %d 作品がトップ10に入っています。答え合わせは%sです。" % (jday(last), sum(1 for x in top if rk.get(str(x["id"]), 99) <= 10), jday(s["final"]))
+    else: st = "答え合わせは%sです。放送が始まったら、いまの順位を毎週土曜に足していきます。" % jday(s["final"])
+    miss = ""
+    if res:
+        t10 = sorted(res["rank"], key=lambda k: res["rank"][k])[:10]; mine = {str(x["id"]) for x in top}; nm = {str(x["id"]): x["title"] for x in items}
+        miss = '<p>予想できなかった作品: %s</p>' % ("、".join("%s（%d位）" % (tlink(nm[k]), res["rank"][k]) for k in t10 if k not in mine) or "なし")
+    ch = bar_chart("ピッコマのハート数くらべ", [(tlink(x["title"]), x["pic"], man(x["pic"]), "") for x in sorted(top, key=lambda x: -(x.get("pic") or 0)) if x.get("pic")],
+                   "予想トップ10のうち、原作の漫画がピッコマにある作品の、作品ページのハート数です（%s時点）。話数が多い作品ほど、たまりやすい数字です。" % jday(s["fixed"]), ranked=False)
+    return ('<h2>%s年%sアニメの予想トップ10</h2><p>%sに固定した予想です。結果が出ても、順位は書き換えません。</p><p class="fc-st">%s</p>%s<ol class="rank">%s</ol>'
+            '<p class="note">次点: %s。%s年%sに始まるテレビ・配信アニメのうち、AniList の登録人数が多い%d作品から選びました。開始時期も AniList の登録によります。</p>%s'
+            % (y, c, jday(s["fixed"]), st, miss, "".join(rows), "、".join("%s（%d位）" % (tlink(x["title"]), i) for i, x in enumerate(items[10:13], 11)), y, c, n_all, ch))
+if FC["seasons"]:
+    _s = FC["seasons"][-1]; _y, _c = _s["key"].split("-"); _n = [x["title"] for x in _s["items"][:3]]
+    _w = int(round(_s["w"] * 100))
+    _how = ("<h2>予想の決め方</h2><ul><li><b>%d割</b>: AniList（海外の利用者が多いアニメの記録サイト）で、放送前に作品をリストに入れた人の数の順位</li>%s</ul>"
+            "<p>漫画サービスの数字は、そのまま足していません。利用者の数も数え方も違うので、サービスごとの順位に直してから平均しています。数字のない作品は、あるものだけで計算しました。</p>"
+            % ((100 - _w) // 10, "<li><b>%d割</b>: %sの、それぞれの中での順位の平均</li>" % (_w // 10, "・".join(esc(x) for x in _s["services"])) if _w else ""))
+    _trust = ("<h2>どのくらい当たる？</h2><p>2026年の夏アニメと秋アニメで、同じ考え方を試しました（ピッコマにハート数がある作品だけで、漫画の数字もピッコマだけを使用）。トップ10のうち当たったのは、<b>夏が7作品、秋が8作品</b>です。ハート数を混ぜないと、夏は7作品、秋は6作品でした。</p>"
+              "<ul><li><b>ハート数だけでは、ほとんど当たりません。</b>最終順位との結びつきは、夏はほぼなし、秋も弱いものでした。だから少しだけ混ぜています。</li>"
+              "<li><b>この結果は、良く出すぎているかもしれません。</b>ハート数には放送後に増えた分も入っていて、混ぜる割合は5通りの中で一番良かったものです。</li>"
+              "<li><b>日本での人気とは違うことがあります。</b>答え合わせも AniList の登録人数の順位で行います。</li></ul>"
+              "<h2>予想が外れやすいのは？</h2><ul><li>放送前は知られていなくて、1話の評判で一気に広がる作品</li><li>放送が延期になったり、時期が変わったりする作品</li><li>日本で人気でも、海外ではまだ知られていない作品</li></ul>"
+              "<h2>次の季節の予想は？</h2><p>次からは、毎週土曜に順位を確かめて記録し、その動きを見てから予想を出します。</p>")
+    _body = ("<h1>次に来るアニメ予想と答え合わせ</h1><p class=\"lead\">%s年%sアニメ、どれから観るか迷ったときの候補が10本見つかります。予想の1位は「%s」、2位は「%s」、3位は「%s」です。</p>" % (_y, _c, esc(_n[0]), esc(_n[1]), esc(_n[2]))
+             + forecast_season(_s) + _how + _trust + "".join(forecast_season(s) for s in reversed(FC["seasons"][:-1]))
+             + "<p>最後まで読んでくださり、ありがとうございます。気になる作品は、原作の1話を読んでおくと、放送がもっと楽しみになります。あなたの予想の1位は、どの作品ですか？</p>" + nav_cards(""))
+    write("forecast.html", page("%s年%sアニメ 次に来る予想と答え合わせ" % (_y, _c), _body, "%s年%sアニメで人気になりそうな10作品の予想。1位は%s、2位は%s、3位は%s。放送後に、当たったかどうかも載せます。" % (_y, _c, _n[0], _n[1], _n[2]),
+                                banner="forecast", hero=True, seo="%s年%sアニメ 人気予想ランキングTOP10【答え合わせつき】" % (_y, _c)))
+
 # ---------- トップ ----------
 
 
@@ -1104,7 +1157,7 @@ body = (("""<section class="hero hero-img"><h1 class="vh">%s</h1>
 <p>あなたが今夜観る1本が見つかります。世界27か国・国内13サービスの配信ランキングと歴代の評価データから、いま人気のアニメを毎月更新で紹介します。</p></section>""") + """
 <div class="grid">%s%s%s%s%s%s</div>
 <h2>配信サービス別 世界TOP5 <a class="h2more" href="services.html">すべてのサービス →</a></h2><div class="svcgrid">%s</div>
-<h2>探す</h2><p class="find"><a href="season.html">%s 人気ランキング →</a></p><p class="find"><a href="prev-season.html">前季アニメ 人気ランキング →</a></p><p class="find"><a href="seasons.html">シーズン別ランキング（1970年〜）→</a></p><p class="find"><a href="genre.html">ジャンル別のおすすめ →</a></p><p class="find"><a href="year.html">年別のおすすめ（1970年〜）→</a></p><p class="find"><a href="services.html">配信サービス別ランキング（13サービス）→</a></p><p class="find"><a href="country.html">国別ランキング（27か国）→</a></p>
+<h2>探す</h2><p class="find"><a href="season.html">%s 人気ランキング →</a></p><p class="find"><a href="prev-season.html">前季アニメ 人気ランキング →</a></p><p class="find"><a href="forecast.html">次に来るアニメ予想と答え合わせ →</a></p><p class="find"><a href="seasons.html">シーズン別ランキング（1970年〜）→</a></p><p class="find"><a href="genre.html">ジャンル別のおすすめ →</a></p><p class="find"><a href="year.html">年別のおすすめ（1970年〜）→</a></p><p class="find"><a href="services.html">配信サービス別ランキング（13サービス）→</a></p><p class="find"><a href="country.html">国別ランキング（27か国）→</a></p>
 """) % (esc(CFG["site_name"]),
        mini(season_items(cur_rows), "season.html", season_label),
        mini(now_items(now_j, prev=PREV_J), "now-japan.html", "国内いま人気"),

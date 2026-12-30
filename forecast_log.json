@@ -1,0 +1,525 @@
+{
+ "after:2027-冬": {
+  "2026-12-30": {
+   "169579": 37350,
+   "171630": 37000,
+   "174427": 5236,
+   "177704": 53741,
+   "181951": 21462,
+   "183960": 10064,
+   "186741": 12939,
+   "186822": 49469,
+   "187303": 5317,
+   "188892": 12391,
+   "189121": 5954,
+   "189323": 48013,
+   "194030": 5119,
+   "196333": 13161,
+   "197095": 5770,
+   "197619": 9754,
+   "197620": 29217,
+   "198728": 4900,
+   "199590": 4635,
+   "200578": 8689,
+   "202564": 20897,
+   "204363": 38123,
+   "204579": 18608,
+   "204747": 23777,
+   "205130": 9760,
+   "205430": 3926,
+   "206798": 5428,
+   "206874": 11543,
+   "207251": 8106,
+   "207782": 6008,
+   "208766": 11355,
+   "209221": 4199,
+   "209661": 7349,
+   "209980": 17594,
+   "210199": 5953,
+   "213052": 6118,
+   "213360": 9796,
+   "213752": 19974,
+   "213877": 7343,
+   "216624": 15014,
+   "217011": 4006,
+   "217070": 15144
+  }
+ },
+ "before:2027-春": {
+  "2026-12-30": {
+   "211496": {
+    "p": 41409,
+    "t": "カグラバチ",
+    "s": [
+     4,
+     3
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211496-zBucCHCPFFgy.png",
+    "pic": 29374,
+    "nico": null
+   },
+   "185657": {
+    "p": 23312,
+    "t": "スキップとローファー 2nd season",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185657-Kff82v3RiKl2.jpg",
+    "pic": 480918,
+    "nico": 525
+   },
+   "200927": {
+    "p": 22113,
+    "t": "薬屋のひとりごと 第3期 第2クール",
+    "s": [
+     4,
+     2
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200927-8YuuHUNauU45.jpg",
+    "pic": 18580988,
+    "nico": 39677
+   },
+   "209247": {
+    "p": 17071,
+    "t": "僕の心のヤバイやつ 第3期",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209247-PAwWUmhyvBuJ.jpg",
+    "pic": 10334634,
+    "nico": 39289
+   },
+   "185543": {
+    "p": 17025,
+    "t": "望まぬ不死の冒険者 第2期",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185543-p4mCVhzEn8Gd.jpg",
+    "pic": 13946739,
+    "nico": 175687
+   },
+   "211495": {
+    "p": 12643,
+    "t": "暴食のベルセルク第2期",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211495-7y66zYmcVgc9.jpg",
+    "pic": 13163299,
+    "nico": 158313
+   },
+   "199597": {
+    "p": 12415,
+    "t": "幼稚園WARS",
+    "s": [
+     4,
+     10
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199597-meLNcHRyqMR6.jpg",
+    "pic": 22955,
+    "nico": 1029
+   },
+   "213131": {
+    "p": 11219,
+    "t": "恋せよまやかし天使ども",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213131-8Kksqofy66fL.jpg",
+    "pic": 131651,
+    "nico": 508
+   },
+   "184072": {
+    "p": 10827,
+    "t": "ゆるキャン△ SEASON４",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184072-moOrAranX6vj.png",
+    "pic": 5500646,
+    "nico": 129505
+   },
+   "211304": {
+    "p": 9617,
+    "t": "メガネ、時々、ヤンキーくん",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211304-PItzmt5h2yMC.jpg",
+    "pic": 604953,
+    "nico": null
+   },
+   "214368": {
+    "p": 6199,
+    "t": "楠木さんは高校デビューに失敗している",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214368-w9xdosmlcsV7.jpg",
+    "pic": 1478468,
+    "nico": 19447
+   },
+   "210945": {
+    "p": 5889,
+    "t": "魔女と傭兵",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210945-uVcWtO8UYiOv.jpg",
+    "pic": 228602,
+    "nico": 40298
+   },
+   "213655": {
+    "p": 5857,
+    "t": "LONA",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213655-DVYMaIH4YtEV.jpg",
+    "pic": null,
+    "nico": null
+   },
+   "98476": {
+    "p": 4587,
+    "t": "ビブリア古書堂の事件手帖",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx98476-humj2ScdtAj3.jpg",
+    "pic": 867763,
+    "nico": null
+   },
+   "221350": {
+    "p": 4560,
+    "t": "アオアシ 第2期第2クール",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221350-hmQWMqWWKQdH.jpg",
+    "pic": 12470842,
+    "nico": null
+   },
+   "187918": {
+    "p": 4479,
+    "t": "放課後帰宅びより",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187918-LFFlYD1rMutc.jpg",
+    "pic": 278829,
+    "nico": 9348
+   },
+   "217330": {
+    "p": 4255,
+    "t": "転生したらスライムだった件 クレイマンREVENGE",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217330-myGLhUCRbyfm.jpg",
+    "pic": 51125,
+    "nico": 21843
+   },
+   "215791": {
+    "p": 3652,
+    "t": "Maiden Blood",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx215791-VYBlCVJV5P94.jpg",
+    "pic": null,
+    "nico": null
+   },
+   "219243": {
+    "p": 3470,
+    "t": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219243-o9iT7Rl7vB4k.png",
+    "pic": 3505378,
+    "nico": 25765
+   },
+   "184141": {
+    "p": 3423,
+    "t": "忘却バッテリー (TV) 第2期",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184141-MDS46wH6VhRV.jpg",
+    "pic": 1421822,
+    "nico": null
+   },
+   "217457": {
+    "p": 3230,
+    "t": "放課後のアイドルには秘密がある",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217457-6ULbOL7Wg4pU.jpg",
+    "pic": 1713363,
+    "nico": null
+   },
+   "195787": {
+    "p": 3225,
+    "t": "運命の巻戻士",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195787-Ct3WxeyXouhh.png",
+    "pic": 32747,
+    "nico": 229
+   },
+   "213106": {
+    "p": 3169,
+    "t": "最強魔法師の隠遁計画",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213106-4tm8bhuSP0Yz.jpg",
+    "pic": 1257007,
+    "nico": null
+   },
+   "207692": {
+    "p": 3007,
+    "t": "涙雨とセレナーデ",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207692-Zvrn2flEjaTW.jpg",
+    "pic": 130893,
+    "nico": null
+   },
+   "221292": {
+    "p": 2793,
+    "t": "桃源暗鬼 日光・華厳の滝編 二クール",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221292-wWLi2MUTD980.jpg",
+    "pic": 32286044,
+    "nico": 1414
+   },
+   "208369": {
+    "p": 2678,
+    "t": "税金で買った本",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208369-rQlTQ6DxKOEu.png",
+    "pic": 418890,
+    "nico": 1235
+   },
+   "216312": {
+    "p": 2499,
+    "t": "ぼくの好きな人が好きな人",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216312-gbIA5ujUIr37.jpg",
+    "pic": 310248,
+    "nico": null
+   },
+   "214380": {
+    "p": 2330,
+    "t": "機動戦士ガンダムRG XARX-ZERO",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214380-s4oDV8jyL1zQ.png",
+    "pic": null,
+    "nico": null
+   },
+   "218439": {
+    "p": 1911,
+    "t": "幸せカナコの殺し屋生活",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218439-deyWUlrU5uk4.jpg",
+    "pic": 178684,
+    "nico": 111073
+   },
+   "213929": {
+    "p": 1855,
+    "t": "7人の眠り姫",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213929-Bdnd6nUcLlFU.jpg",
+    "pic": 46300,
+    "nico": null
+   },
+   "193296": {
+    "p": 1803,
+    "t": "テンカイチ　日本最強武芸者決定戦",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx193296-jbZOdDKmrIVO.jpg",
+    "pic": 304314,
+    "nico": 1617
+   },
+   "214725": {
+    "p": 1643,
+    "t": "デジモンアオノアカシ",
+    "s": [
+     4,
+     4
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214725-vWbUFya3zza8.jpg",
+    "pic": null,
+    "nico": null
+   },
+   "179088": {
+    "p": 1577,
+    "t": "みなみけ これから",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx179088-Lh6Xh2PmW0LC.jpg",
+    "pic": 2437,
+    "nico": null
+   },
+   "188889": {
+    "p": 1511,
+    "t": "魔のものたちは企てる",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx188889-uvUhltk5pcuX.jpg",
+    "pic": 90620,
+    "nico": 87582
+   },
+   "213020": {
+    "p": 1234,
+    "t": "重兵装型女子高生",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213020-e1kHimTTBtfH.jpg",
+    "pic": null,
+    "nico": null
+   },
+   "221650": {
+    "p": 1060,
+    "t": "朱色の仮面 第2クール",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221650-7Cudg32jYdF8.jpg",
+    "pic": 218318,
+    "nico": 10
+   },
+   "214484": {
+    "p": 972,
+    "t": "千恋＊万花",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214484-zkK91kcsHSN7.png",
+    "pic": 14537,
+    "nico": null
+   },
+   "141922": {
+    "p": 917,
+    "t": "尚善",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx141922-rAUruFupO3Jz.jpg",
+    "pic": null,
+    "nico": null
+   },
+   "214246": {
+    "p": 657,
+    "t": "ゆらゆらＱ",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214246-m8CGI76m0Szh.png",
+    "pic": 4762,
+    "nico": null
+   },
+   "221444": {
+    "p": 497,
+    "t": "推しの一途すぎる執着を、私はまだ知らない",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221444-em65TZNnEBlp.jpg",
+    "pic": 2126854,
+    "nico": null
+   },
+   "214483": {
+    "p": 472,
+    "t": "踊る千年家族",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214483-NV4TuIJBSFjv.jpg",
+    "pic": 555614,
+    "nico": 1173
+   },
+   "204361": {
+    "p": 442,
+    "t": "新こちら葛飾区亀有公園前派出所",
+    "s": [
+     4,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204361-QRJdH3RHoqXk.jpg",
+    "pic": null,
+    "nico": null
+   },
+   "221491": {
+    "p": 415,
+    "t": "これってぷろせか？",
+    "s": [
+     null,
+     null
+    ],
+    "c": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221491-BP9ZAsJJPCCJ.png",
+    "pic": null,
+    "nico": null
+   }
+  }
+ }
+}
