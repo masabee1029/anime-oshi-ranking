@@ -90,6 +90,8 @@ ONLY = {a.split("=", 1)[1] for a in sys.argv if a.startswith("--key=")}   # --ke
 NO_MATCH = {"Spider-Man", "アイドル"}   # アイドル = 2023 年の MV（動画工房）。JustWatch の 2018 年の同名作品に結びつく（2026-12-16）
 # 同じ名前の別の版があり、検索の順番しだいで結びつく先が変わる作品。JustWatch の年を固定する（2026-12-17 ドラえもんが 1979 年版に入れ替わった）
 YEAR_FIX = {"ecea120417": 2005}
+# JustWatch 側の作品名が変わり、サイトの題名・別名と一致しなくなった作品（2027-01-02 俺だけレベルアップな件 → 「俺レベ2期」）
+JW_ALIAS = {"a09e0504f0": ["俺レベ2期"]}
 for it in idx:
     c = cache.get(it["key"])
     if ONLY and it["key"] not in ONLY: continue
@@ -97,7 +99,7 @@ for it in idx:
     todo.append(it)
 print("titles", len(idx), "to fetch", len(todo[:MAX_PER_RUN]))
 for n, it in enumerate(todo[:MAX_PER_RUN], 1):
-    names = [it["title"]] + it.get("alts", [])
+    names = [it["title"]] + it.get("alts", []) + JW_ALIAS.get(it["key"], [])
     node = None
     NET_FAIL = False
     if it["title"] in NO_MATCH:
