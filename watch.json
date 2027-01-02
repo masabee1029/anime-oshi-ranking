@@ -11114,19 +11114,12 @@
  },
  "f4ba2a9852": {
   "date": "2027-01-02",
-  "flatrate": [
-   "Prime Video",
-   "Prime Video チャンネル"
-  ],
+  "flatrate": [],
   "free": [],
   "rent_buy": [],
   "series_tried": true,
-  "urls": {
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.f5a203d2-d5d3-4766-873b-18e890bb8b39",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.0d4eec4a-e15a-41e2-8177-3c954c59f142"
-  },
-  "jw_title": "ひらやすみ",
-  "jw_year": 2025
+  "urls": {},
+  "no_match": true
  },
  "2340a17097": {
   "date": "2027-01-02",
@@ -11728,7 +11721,13 @@
  "9882956e09": {
   "date": "2027-01-02",
   "flatrate": [
-   "Prime Video"
+   "Netflix",
+   "Prime Video",
+   "Disney+",
+   "Hulu",
+   "U-NEXT",
+   "Prime Video チャンネル",
+   "FOD"
   ],
   "free": [],
   "rent_buy": [
@@ -11736,11 +11735,17 @@
   ],
   "series_tried": true,
   "urls": {
-   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.98071567-66e9-4a61-aadf-dc2a5c9069d9",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.98071567-66e9-4a61-aadf-dc2a5c9069d9"
+   "Netflix": "https://www.netflix.com/title/81663325",
+   "Prime Video": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.0cec81ad-0d70-488d-adae-a3c154964491",
+   "Disney+": "https://www.disneyplus.com/browse/entity-f1a8e719-49f6-421b-a25b-70dc4eb2e610",
+   "Hulu": "https://www.hulu.jp/watch/100208547",
+   "U-NEXT": "https://video.unext.jp/episode/SID0163171/ED00613783",
+   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.0cec81ad-0d70-488d-adae-a3c154964491",
+   "FOD": "https://fod.fujitv.co.jp/title/00sr/00sr110001/",
+   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.0cec81ad-0d70-488d-adae-a3c154964491"
   },
   "jw_title": "SAKAMOTO DAYS",
-  "jw_year": 2026
+  "jw_year": 2025
  },
  "2574589e30": {
   "date": "2027-01-02",
@@ -11998,26 +12003,12 @@
  },
  "7af539b75e": {
   "date": "2027-01-02",
-  "flatrate": [
-   "Hulu",
-   "FOD",
-   "Prime Video チャンネル"
-  ],
+  "flatrate": [],
   "free": [],
-  "rent_buy": [
-   "Amazon",
-   "Apple TV"
-  ],
+  "rent_buy": [],
   "series_tried": true,
-  "urls": {
-   "Hulu": "https://www.hulu.jp/watch/100241284",
-   "FOD": "https://fod.fujitv.co.jp/title/20m0/",
-   "Prime Video チャンネル": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.026b9d71-c533-48be-b426-699f6039cd73",
-   "Amazon": "https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.026b9d71-c533-48be-b426-699f6039cd73",
-   "Apple TV": "https://tv.apple.com/jp/movie/%E3%83%95%E3%83%AC%E3%82%B9/umc.cmc.3ojfrsf63j307xdaudespe228?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1847853583"
-  },
-  "jw_title": "ブレス",
-  "jw_year": 2024
+  "urls": {},
+  "no_match": true
  },
  "a75547807a": {
   "date": "2027-01-02",
